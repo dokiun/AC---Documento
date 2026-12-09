@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.12.9)  9 DEC 2026 16:23
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.12.9)  9 DEC 2026 16:31
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -711,6 +711,31 @@ Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
 \@thisruleclass=\count360
 \@lastruleclass=\count361
 \@thisrulewidth=\dimen320
+) (C:\Program Files\MiKTeX\tex/latex/tools\tabularx.sty
+Package: tabularx 2026-06-01 v2.12a `tabularx' package (DPC)
+ (C:\Program Files\MiKTeX\tex/latex/tools\array.sty
+Package: array 2026/06/26 v2.7b Tabular extension package (FMi)
+\col@sep=\dimen321
+\ar@mcellbox=\box75
+\extrarowheight=\dimen322
+\NC@list=\toks48
+\extratabsurround=\skip82
+\backup@length=\skip83
+\ar@cellbox=\box76
+)
+\TX@col@width=\dimen323
+\TX@old@table=\dimen324
+\TX@old@col=\dimen325
+\TX@target=\dimen326
+\TX@delta=\dimen327
+\TX@cols=\count362
+\TX@ftn=\toks49
+) (C:\Users\Mateo\AppData\Roaming\MiKTeX\tex/latex/colortbl\colortbl.sty
+Package: colortbl 2026/05/01 v1.0l Color table columns (DPC)
+
+new hooks used!!
+\minrowclearance=\skip84
+\rownum=\count363
 ) (C:\Users\Mateo\AppData\Roaming\MiKTeX\tex/latex/stmaryrd\stmaryrd.sty
 Package: stmaryrd 1994/03/03 St Mary's Road symbol package
 \symstmry=\mathgroup10
@@ -724,28 +749,28 @@ Package: subcaption 2023/07/28 v1.6b Sub-captions (AR)
 Package: caption 2023/08/05 v3.6o Customizing captions (AR)
  (C:\Users\Mateo\AppData\Roaming\MiKTeX\tex/latex/caption\caption3.sty
 Package: caption3 2023/07/31 v2.4d caption3 kernel (AR)
-\caption@tempdima=\dimen321
-\captionmargin=\dimen322
-\caption@leftmargin=\dimen323
-\caption@rightmargin=\dimen324
-\caption@width=\dimen325
-\caption@indent=\dimen326
-\caption@parindent=\dimen327
-\caption@hangindent=\dimen328
+\caption@tempdima=\dimen328
+\captionmargin=\dimen329
+\caption@leftmargin=\dimen330
+\caption@rightmargin=\dimen331
+\caption@width=\dimen332
+\caption@indent=\dimen333
+\caption@parindent=\dimen334
+\caption@hangindent=\dimen335
 Package caption Info: Standard document class detected.
 )
-\c@caption@flags=\count362
-\c@continuedfloat=\count363
+\c@caption@flags=\count364
+\c@continuedfloat=\count365
 Package caption Info: float package is loaded.
 Package caption Info: hyperref package is loaded.
 )
 Package caption Info: New subtype `subfigure' on input line 238.
-\c@subfigure=\count364
+\c@subfigure=\count366
 Package caption Info: New subtype `subtable' on input line 238.
-\c@subtable=\count365
+\c@subtable=\count367
 )
 ==> First Aid for subcaption.sty applied!
-LaTeX Font Info:    Trying to load font information for OT1+lmr on input line 72.
+LaTeX Font Info:    Trying to load font information for OT1+lmr on input line 75.
 (C:\Program Files\MiKTeX\tex/latex/lm\ot1lmr.fd
 File: ot1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
@@ -761,39 +786,39 @@ Package babel Info: 'spanish' activates 'spanish' shorthands.
 )
 \openout1 = `main.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 72.
-LaTeX Font Info:    ... okay on input line 72.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 72.
-LaTeX Font Info:    ... okay on input line 72.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 72.
-LaTeX Font Info:    ... okay on input line 72.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 72.
-LaTeX Font Info:    ... okay on input line 72.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 72.
-LaTeX Font Info:    ... okay on input line 72.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 72.
-LaTeX Font Info:    ... okay on input line 72.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 72.
-LaTeX Font Info:    ... okay on input line 72.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 72.
-LaTeX Font Info:    ... okay on input line 72.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 72.
-LaTeX Font Info:    ... okay on input line 72.
-LaTeX Info: Redefining \. on input line 72.
-LaTeX Info: Redefining \% on input line 72.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 75.
+LaTeX Font Info:    ... okay on input line 75.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 75.
+LaTeX Font Info:    ... okay on input line 75.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 75.
+LaTeX Font Info:    ... okay on input line 75.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 75.
+LaTeX Font Info:    ... okay on input line 75.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 75.
+LaTeX Font Info:    ... okay on input line 75.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 75.
+LaTeX Font Info:    ... okay on input line 75.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 75.
+LaTeX Font Info:    ... okay on input line 75.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 75.
+LaTeX Font Info:    ... okay on input line 75.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 75.
+LaTeX Font Info:    ... okay on input line 75.
+LaTeX Info: Redefining \. on input line 75.
+LaTeX Info: Redefining \% on input line 75.
  (C:\Program Files\MiKTeX\tex/context/base/mkii\supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
-\scratchcounter=\count366
-\scratchdimen=\dimen329
-\scratchbox=\box75
-\nofMPsegments=\count367
-\nofMParguments=\count368
-\everyMPshowfont=\toks48
-\MPscratchCnt=\count369
-\MPscratchDim=\dimen330
-\MPnumerator=\count370
-\makeMPintoPDFobject=\count371
-\everyMPtoPDFconversion=\toks49
+\scratchcounter=\count368
+\scratchdimen=\dimen336
+\scratchbox=\box77
+\nofMPsegments=\count369
+\nofMParguments=\count370
+\everyMPshowfont=\toks50
+\MPscratchCnt=\count371
+\MPscratchDim=\dimen337
+\MPnumerator=\count372
+\makeMPintoPDFobject=\count373
+\everyMPtoPDFconversion=\toks51
 ) (C:\Program Files\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-base.sty
 Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
 Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 485.
@@ -834,7 +859,7 @@ File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-Package hyperref Info: Link coloring OFF on input line 72.
+Package hyperref Info: Link coloring OFF on input line 75.
 (main.out) (main.out)
 \@outlinefile=\write5
 \openout5 = `main.out'.
@@ -842,146 +867,161 @@ Package hyperref Info: Link coloring OFF on input line 72.
 Package caption Info: Begin \AtBeginDocument code.
 Package caption Info: End \AtBeginDocument code.
 Package babel Info: Main language set to 'spanish'.
-<img/UN.png, id=98, 803.0pt x 803.0pt>
+<img/UN.png, id=94, 803.0pt x 803.0pt>
 File: img/UN.png Graphic file (type png)
 <use img/UN.png>
-Package pdftex.def Info: img/UN.png  used on input line 76.
+Package pdftex.def Info: img/UN.png  used on input line 79.
 (pdftex.def)             Requested size: 100.09526pt x 100.09294pt.
-LaTeX Font Info:    Trying to load font information for OML+lmm on input line 77.
+LaTeX Font Info:    Trying to load font information for OML+lmm on input line 80.
  (C:\Program Files\MiKTeX\tex/latex/lm\omllmm.fd
 File: omllmm.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
-LaTeX Font Info:    Trying to load font information for OMS+lmsy on input line 77.
+LaTeX Font Info:    Trying to load font information for OMS+lmsy on input line 80.
  (C:\Program Files\MiKTeX\tex/latex/lm\omslmsy.fd
 File: omslmsy.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
-LaTeX Font Info:    Trying to load font information for OMX+lmex on input line 77.
+LaTeX Font Info:    Trying to load font information for OMX+lmex on input line 80.
  (C:\Program Files\MiKTeX\tex/latex/lm\omxlmex.fd
 File: omxlmex.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <10> on input line 77.
+(Font)              <10> on input line 80.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <7> on input line 77.
+(Font)              <7> on input line 80.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <5> on input line 77.
-LaTeX Font Info:    Trying to load font information for U+msa on input line 77.
+(Font)              <5> on input line 80.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 80.
  (C:\Program Files\MiKTeX\tex/latex/amsfonts\umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 77.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 80.
  (C:\Program Files\MiKTeX\tex/latex/amsfonts\umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
-LaTeX Font Info:    Trying to load font information for U+rsfs on input line 77.
+LaTeX Font Info:    Trying to load font information for U+rsfs on input line 80.
  (C:\Users\Mateo\AppData\Roaming\MiKTeX\tex/latex/jknappen\ursfs.fd
 File: ursfs.fd 1998/03/24 rsfs font definition file (jk)
 )
-LaTeX Font Info:    Trying to load font information for U+stmry on input line 77.
+LaTeX Font Info:    Trying to load font information for U+stmry on input line 80.
  (C:\Users\Mateo\AppData\Roaming\MiKTeX\tex/latex/stmaryrd\ustmry.fd)
-Underfull \hbox (badness 10000) in paragraph at lines 79--80
+Underfull \hbox (badness 10000) in paragraph at lines 82--83
 
  []
 
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <12> on input line 85.
+(Font)              <12> on input line 88.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <8> on input line 85.
+(Font)              <8> on input line 88.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <6> on input line 85.
-<img/ubicación.png, id=100, 1092.08pt x 1284.8pt>
+(Font)              <6> on input line 88.
+<img/ubicación.png, id=96, 1092.08pt x 1284.8pt>
 File: img/ubicación.png Graphic file (type png)
 <use img/ubicación.png>
-Package pdftex.def Info: img/ubicación.png  used on input line 102.
+Package pdftex.def Info: img/ubicación.png  used on input line 105.
 (pdftex.def)             Requested size: 165.16063pt x 194.29964pt.
-<img/lapaz.png, id=101, 582.175pt x 345.29pt>
+<img/lapaz.png, id=97, 582.175pt x 345.29pt>
 File: img/lapaz.png Graphic file (type png)
 <use img/lapaz.png>
-Package pdftex.def Info: img/lapaz.png  used on input line 109.
+Package pdftex.def Info: img/lapaz.png  used on input line 112.
 (pdftex.def)             Requested size: 330.32126pt x 195.91638pt.
-<img/temperaturas.png, id=103, 818.05624pt x 302.12875pt>
+<img/temperaturas.png, id=99, 818.05624pt x 302.12875pt>
 File: img/temperaturas.png Graphic file (type png)
 <use img/temperaturas.png>
-Package pdftex.def Info: img/temperaturas.png  used on input line 123.
+Package pdftex.def Info: img/temperaturas.png  used on input line 126.
 (pdftex.def)             Requested size: 500.484pt x 184.84225pt.
 
-Underfull \vbox (badness 10000) has occurred while \output is active []
+LaTeX Warning: `h' float specifier changed to `ht'.
 
- [1{C:/Users/Mateo/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Program Files/MiKTeX/fonts/enc/dvips/lm/lm-rm.enc}
-
- <./img/UN.png> <./img/ubicación.png> <./img/lapaz.png>]
-<img/prycroapp.png, id=126, 852.18375pt x 653.44125pt>
+<img/prycroapp.png, id=105, 852.18375pt x 653.44125pt>
 File: img/prycroapp.png Graphic file (type png)
 <use img/prycroapp.png>
-Package pdftex.def Info: img/prycroapp.png  used on input line 159.
-(pdftex.def)             Requested size: 375.36299pt x 287.82413pt.
+Package pdftex.def Info: img/prycroapp.png  used on input line 170.
+(pdftex.def)             Requested size: 500.484pt x 383.77216pt.
 
-Underfull \vbox (badness 10000) has occurred while \output is active []
+LaTeX Warning: `h' float specifier changed to `ht'.
 
- [2{C:/Program Files/MiKTeX/fonts/enc/dvips/lm/lm-mathit.enc}{C:/Program Files/MiKTeX/fonts/enc/dvips/lm/lm-mathsy.enc} <./img/temperaturas.png>]
-<img/imagen.png, id=137, 1142.2675pt x 879.285pt>
+[1{C:/Users/Mateo/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Program Files/MiKTeX/fonts/enc/dvips/lm/lm-rm.enc}
+
+{C:/Program Files/MiKTeX/fonts/enc/dvips/lm/lm-mathit.enc}{C:/Program Files/MiKTeX/fonts/enc/dvips/lm/lm-mathsy.enc} <./img/UN.png> <./img/ubicación.png> <./img/lapaz.png>]
+<img/imagen.png, id=127, 1142.2675pt x 879.285pt>
 File: img/imagen.png Graphic file (type png)
 <use img/imagen.png>
-Package pdftex.def Info: img/imagen.png  used on input line 172.
-(pdftex.def)             Requested size: 375.36299pt x 288.94402pt.
+Package pdftex.def Info: img/imagen.png  used on input line 183.
+(pdftex.def)             Requested size: 500.484pt x 385.26317pt.
 
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+LaTeX Font Info:    Trying to load font information for OT1+lmtt on input line 191.
+(C:\Program Files\MiKTeX\tex/latex/lm\ot1lmtt.fd
+File: ot1lmtt.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
+) [2{C:/Program Files/MiKTeX/fonts/enc/dvips/lm/lm-rmtt.enc} <./img/temperaturas.png>]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [3 <./img/prycroapp.png>]
-LaTeX Font Info:    Trying to load font information for OT1+lmtt on input line 180.
- (C:\Program Files\MiKTeX\tex/latex/lm\ot1lmtt.fd
-File: ot1lmtt.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
-) [4{C:/Program Files/MiKTeX/fonts/enc/dvips/lm/lm-rmtt.enc} <./img/imagen.png>]
-<img/planta_1_areas.png, id=157, 1111.3155pt x 619.551pt>
+<img/planta_1_areas.png, id=147, 1111.3155pt x 619.551pt>
 File: img/planta_1_areas.png Graphic file (type png)
 <use img/planta_1_areas.png>
-Package pdftex.def Info: img/planta_1_areas.png  used on input line 205.
+Package pdftex.def Info: img/planta_1_areas.png  used on input line 216.
 (pdftex.def)             Requested size: 500.484pt x 279.0128pt.
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <9> on input line 213.
 
-Underfull \vbox (badness 10000) has occurred while \output is active []
+Underfull \vbox (badness 3679) has occurred while \output is active []
 
- [5{C:/Program Files/MiKTeX/fonts/enc/dvips/lm/lm-mathex.enc} <./img/planta_1_areas.png>]
+ [4{C:/Program Files/MiKTeX/fonts/enc/dvips/lm/lm-mathex.enc} <./img/imagen.png>] [5 <./img/planta_1_areas.png>]
 <img/planta_2_areas.png, id=171, 1034.4465pt x 620.208pt>
 File: img/planta_2_areas.png Graphic file (type png)
 <use img/planta_2_areas.png>
-Package pdftex.def Info: img/planta_2_areas.png  used on input line 246.
+Package pdftex.def Info: img/planta_2_areas.png  used on input line 269.
 (pdftex.def)             Requested size: 500.484pt x 300.06235pt.
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [6]
-<img/planta_2_modulos.png, id=183, 1034.4465pt x 619.551pt>
+ [6 <./img/planta_2_areas.png>]
+<img/planta_2_modulos.png, id=181, 1034.4465pt x 619.551pt>
 File: img/planta_2_modulos.png Graphic file (type png)
 <use img/planta_2_modulos.png>
-Package pdftex.def Info: img/planta_2_modulos.png  used on input line 277.
+Package pdftex.def Info: img/planta_2_modulos.png  used on input line 307.
 (pdftex.def)             Requested size: 500.484pt x 299.74449pt.
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [7 <./img/planta_2_areas.png>] [8 <./img/planta_2_modulos.png>]
-<img/geometria_p2_cotas.png, id=203, 1054.1565pt x 620.865pt>
+ [7 <./img/planta_2_modulos.png>]
+<img/geometria_p2_cotas.png, id=195, 1054.1565pt x 620.865pt>
 File: img/geometria_p2_cotas.png Graphic file (type png)
 <use img/geometria_p2_cotas.png>
-Package pdftex.def Info: img/geometria_p2_cotas.png  used on input line 321.
+Package pdftex.def Info: img/geometria_p2_cotas.png  used on input line 356.
 (pdftex.def)             Requested size: 500.484pt x 294.77184pt.
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [9 <./img/geometria_p2_cotas.png>]
-Underfull \vbox (badness 2126) has occurred while \output is active []
+ [8]
+Underfull \hbox (badness 10000) in alignment at lines 415--415
+[][][][] 
+ []
 
- [10]
-<img/geometria_corte_referencia.png, id=220, 1119.528pt x 408.654pt>
-File: img/geometria_corte_referencia.png Graphic file (type png)
-<use img/geometria_corte_referencia.png>
-Package pdftex.def Info: img/geometria_corte_referencia.png  used on input line 401.
-(pdftex.def)             Requested size: 500.484pt x 182.68913pt.
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [11] [12 <./img/geometria_corte_referencia.png>] [13] [14] (main.bbl) [15
+ [9 <./img/geometria_p2_cotas.png>]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [10]
+<img/geometria_corte_referencia.png, id=218, 1119.528pt x 408.654pt>
+File: img/geometria_corte_referencia.png Graphic file (type png)
+<use img/geometria_corte_referencia.png>
+Package pdftex.def Info: img/geometria_corte_referencia.png  used on input line 460.
+(pdftex.def)             Requested size: 500.484pt x 182.68913pt.
+
+Overfull \hbox (46.46263pt too wide) in alignment at lines 481--481
+[][][][] 
+ []
+
+[11 <./img/geometria_corte_referencia.png>]
+Underfull \hbox (badness 10000) in alignment at lines 517--517
+[][][][] 
+ []
+
+[12] [13] [14] (main.bbl) [15
 
 ] (main.aux
 LaTeX Info: Redefining \. on input line 14.
@@ -992,20 +1032,20 @@ LaTeX2e <2026-11-01>
 L3 programming layer <2026-11-26>
  ***********
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: A9AE03A418AF971A0209A0BBD1C4AD93;5546.
+(rerunfilecheck)             Checksum: B668C3923DFC41420BCAE68647757CB2;5235.
  ) 
 Here is how much of TeX's memory you used:
- 29353 strings out of 467432
- 553544 string characters out of 5413929
- 965625 words of memory out of 5000000
- 58276 multiletter control sequences out of 15000+600000
+ 29582 strings out of 467432
+ 557034 string characters out of 5413929
+ 977725 words of memory out of 5000000
+ 58497 multiletter control sequences out of 15000+600000
  702468 words of font info for 118 fonts, out of 8000000 for 9000
  956 hyphenation exceptions out of 8191
  92i,13n,131p,924b,642s stack positions out of 10000i,1000n,20000p,200000b,200000s
-<C:/Program Files/MiKTeX/fonts/type1/public/lm/lmbx10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmbx12.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmex10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmmi10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmmi7.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmr10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmr12.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmr6.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmr7.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmr9.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmri10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmri12.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmsy10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmsy7.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmtt10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmtt9.pfb>
-Output written on main.pdf (15 pages, 6081714 bytes).
+<C:/Program Files/MiKTeX/fonts/type1/public/lm/lmbx10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmbx12.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmbx9.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmex10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmmi10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmmi7.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmr10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmr12.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmr6.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmr7.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmr9.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmri10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmri12.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmsy10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmsy7.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmtt10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmtt9.pfb>
+Output written on main.pdf (15 pages, 6115099 bytes).
 PDF statistics:
- 347 PDF objects out of 1000 (max. 8388607)
- 64 named destinations out of 1000 (max. 500000)
- 252 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 348 PDF objects out of 1000 (max. 8388607)
+ 63 named destinations out of 1000 (max. 500000)
+ 244 words of extra memory for PDF output out of 10000 (max. 10000000)
 
