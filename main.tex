@@ -1,0 +1,196 @@
+\documentclass[14pt,twoside]{article}
+
+% Paquetes a utilizar
+\usepackage[utf8]{inputenc}
+\usepackage[spanish]{babel}
+\usepackage{amsmath, amssymb}
+\usepackage{graphicx}
+\usepackage{geometry}
+\usepackage{fancyhdr}
+\usepackage{hyperref}
+\usepackage{enumitem}
+\usepackage{mathrsfs}
+\usepackage{float}
+\usepackage{setspace}
+\usepackage{parskip}
+\usepackage{tikz} % Tikz
+\usepackage{lmodern}
+\usepackage{datetime2}  % ISO8601
+\usepackage{breqn}   % Para que las ecuaciones largas se partan automáticamente
+\usepackage{bm} % Para negrita en símbolos
+\usepackage{tikz}
+\usepackage{booktabs}
+\usepackage{stmaryrd}
+\usepackage{comment}
+\usepackage{subcaption}
+
+% Márgenes
+\geometry{
+  top=2.5cm,
+  bottom=2.5cm,
+  left=2cm,
+  right=2cm
+}
+
+% Espaciado
+\singlespacing
+
+% Definir formato de fecha ISO 8601 (YYYY-MM-DD)
+\newcommand{\mydate}{\DTMtoday}
+
+% Definir título
+\newcommand{\documenttitle}{BOD: Laboratorio UNAL sede la Paz}
+
+% Materia o proyecto
+\newcommand{\materia}{Ventilación y aire acondicionado}
+
+% aumenta el espacio entre filas
+\renewcommand{\arraystretch}{1.5} 
+
+% Encabezado y pie de página
+\pagestyle{fancy}
+\fancyhf{}
+
+% Encabezado
+\fancyhead[RO]{\textbf{\materia}}         % derecha en páginas pares
+\fancyhead[LO]{\textit{\documenttitle}}   % izquierda en páginas pares
+
+\fancyhead[RE]{\textit{\documenttitle}}   % derecha en páginas impares
+\fancyhead[LE]{\textbf{\materia}}         % izquierda en páginas impares
+
+% Pie de página
+\fancyfoot[LE,RO]{\textit{Universidad Nacional de Colombia}}
+\fancyfoot[RE,LO]{\textbf{\thepage}}
+
+% Línea superior activada
+\renewcommand{\headrulewidth}{0.4pt}
+% Línea inferior activada
+\renewcommand{\footrulewidth}{0.4pt} 
+
+% Título
+\begin{document}
+\noindent
+\begin{minipage}[c]{0.20\textwidth}
+    \centering
+    \includegraphics[width=\linewidth]{img/UN.png}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.75\textwidth}
+    \textbf{\LARGE{\documenttitle}} \\[0.1cm]
+    \hrule
+    \vspace{0.1cm}
+    \textbf{\materia} \\[0.3cm]
+    \large{Julián Mateo Vargas Riveros, \textit{jvargasri@unal.edu.co}} \\
+    \large{Samuel Valderrama Gomez, \textit{savalderramag@unal.edu.co}} \\[0.3cm]
+    $\boxed{\text{\DTMtoday}}$ % Fecha
+\end{minipage}
+
+
+% Portada con título y autores
+
+
+% Contenido del documento:
+
+\section{Introducción}
+
+El presente documento establece la base de diseño del sistema de aire acondicionado para el Módulo 1 de la Sede de La Paz de la Universidad Nacional de Colombia, ubicada en el departamento del Cesar, a aproximadamente unos 5 km del municipio de La Paz. Se consideran las condiciones climáticas del municipio cercano de Valledupar, los materiales constructivos y la orientación del edificio.
+
+\begin{figure}[H]
+    \centering
+    \begin{subfigure}[b]{0.30\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{img/ubicación.png}
+        \caption{Ubicación de la Sede de La Paz.}
+        \label{fig:earth_la_paz}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.60\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{img/lapaz.png}
+        \caption{Edificio de la Sede de La Paz.}
+        \label{fig:edificio_la_paz}
+    \end{subfigure}
+    \caption{Localización y edificio de estudio de la Sede de La Paz.}
+    \label{fig:sede_la_paz}
+\end{figure}
+
+\section{Condiciones de temperatura}
+
+Para la estimación preliminar de las cargas térmicas del
+Módulo 1, se toman como referencia los registros históricos publicados por el IDEAM para la estación del aeropuerto Alfonso López, en Valledupar \cite{ideam_valledupar}. Su aplicación a la Sede de La Paz constituye una aproximación.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.75\linewidth]{img/temperaturas.png}
+    \caption{CARTAS CLIMATOLÓGICAS - MEDIAS MENSUALES \cite{ideam_valledupar}}
+    \label{fig:cartas_climatologicas}
+\end{figure}
+
+\subsection{Caracterización psicrométrica del aire exterior}
+
+A partir de una temperatura de bulbo seco de $39.12\,^\circ\mathrm{C}$ y una humedad relativa del $67\,\%$, a una presión de $101.325\,\mathrm{kPa}$, (obetnidas de la figura \ref{fig:cartas_climatologicas}) se obtuvieron las propiedades psicrométricas presentadas en el Cuadro ~\ref{tab:propiedades_exteriores}.
+
+\begin{table}[htbp]
+    \centering
+    \begin{tabular}{lc}
+        \hline
+        Propiedad & Valor \\
+        \hline
+        Temperatura de bulbo seco & $39.12\,^\circ\mathrm{C}$ \\
+        Temperatura de bulbo húmedo & $33.23\,^\circ\mathrm{C}$ \\
+        Humedad relativa & $67.0\,\%$ \\
+        Temperatura de punto de rocío & $31.8\,^\circ\mathrm{C}$ \\
+        Razón de humedad & $0.030398\,\mathrm{kg_{agua}/kg_{aire\,seco}}$ \\
+        Entalpía específica & $117.5264\,\mathrm{kJ/kg_{aire\,seco}}$ \\
+        Volumen específico & $0.92790\,\mathrm{m^3/kg_{aire\,seco}}$ \\
+        \hline
+    \end{tabular}
+    \caption{Propiedades del estado exterior adoptado, calculadas mediante Psychrometric Analyzer.}
+    \label{tab:propiedades_exteriores}
+\end{table}
+
+El estado adoptado corresponde a aire caliente con un contenido de humedad de aproximadamente $30.4\,\mathrm{g}$ de vapor de agua por kilogramo de aire seco. Estas condiciones implican que el tratamiento del aire exterior puede requerir tanto enfriamiento sensible como deshumidificación, dependiendo de las condiciones de suministro que se establezcan.
+
+El punto de rocío de $31.8\,^\circ\mathrm{C}$ indica que puede producirse condensación sobre superficies cuya temperatura sea inferior a este valor y que estén en contacto con dicho aire. Por tanto, este parámetro resulta relevante para evaluar el aislamiento térmico y la barrera de vapor de ductos y tuberías frías.
+
+La temperatura de bulbo seco y la humedad relativa empleadas proceden de promedios independientes de la información climatológica de referencia de la figura \ref{fig:cartas_climatologicas}. 
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.75\linewidth]{img/prycroapp.png}
+    \caption{PsycroApp.}
+    \label{fig:PsycroApp}
+\end{figure}
+
+\section{Materiales asumidos}
+
+Para la elaboración de la base de diseño del sistema de aire acondicionado, se consideran los siguientes materiales de la edificación:
+
+\begin{itemize}
+    \item \textbf{Concreto:} concreto con resistencia especificada a la compresión de $f'_c = 3000\,\mathrm{psi}$ (aproximadamente $20.7\,\mathrm{MPa}$), para los elementos constructivos que correspondan según los planos.
+
+    \item \textbf{Cristalería:} vidrio templado para las ventanas y demás superficies acristaladas. Su espesor, composición y propiedades solares se encuentran pendientes de definición.
+
+    \item \textbf{Placas de acero:} se consideran dos espesores nominales, de $0.15$ y $0.25$, cuyas unidades deberán confirmarse antes de realizar los cálculos térmicos.
+\end{itemize}
+
+La conductividad térmica, la densidad y el calor específico de estos materiales se establecerán a partir de fichas técnicas o referencias documentadas. La resistencia a la compresión del concreto y la condición de templado del vidrio no determinan, por sí solas, sus propiedades térmicas. Para calcular la transmitancia térmica de los cerramientos, se deberán definir también los espesores y la composición de cada elemento.
+
+\section{Orientación del edificio}
+
+El Módulo 1 de la Sede de La Paz de la Universidad Nacional de Colombia se encuentra aproximadamente en las coordenadas $10.38999^\circ$ de latitud norte y $73.20042^\circ$ de longitud oeste. De acuerdo con la orientación del mapa de referencia, con el norte hacia la parte superior, el edificio presenta su eje longitudinal aproximadamente en dirección este--oeste. En consecuencia, sus fachadas longitudinales se orientan hacia el norte y el sur, mientras que sus fachadas transversales se orientan hacia el este y el oeste.
+
+Para el análisis de las cargas térmicas del sistema de aire acondicionado, se adoptan estas orientaciones como referencia para evaluar la radiación solar incidente sobre los cerramientos y las superficies acristaladas. Las fachadas este y oeste reciben exposición solar directa durante la mañana y la tarde, respectivamente. 
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.75\linewidth]{img/imagen.png}
+    \caption{OpenStreetMap con Compass.}
+    \label{fig:placeholder}
+\end{figure}
+
+
+
+\bibliography{bibliografia}
+\bibliographystyle{IEEEtran}
+
+\end{document}
