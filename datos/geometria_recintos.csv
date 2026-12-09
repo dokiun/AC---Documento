@@ -1,0 +1,17 @@
+﻿ID,Ancho m,Fondo m,Area m2,Perimetro m,Altura ocupada m,Volumen m3,Fachada exterior,Longitud fachada exterior m,Fachada galeria,Longitud fachada galeria m,Lindero oeste,Longitud oeste m,Lindero este,Longitud este m,Vidrio exterior longitud neta m,Vidrio galeria longitud neta m,Puerta ID,Puerta ancho m,Altura puerta referencia m,Altura puerta estado
+P2-L01,7.44,10.7,79.608,36.28,2.5,199.02,N,7.44,S,7.44,exterior oeste,10.7,núcleo/vestíbulo,10.7,7.11,7.08,D12,1.8,2.15,Referencia de alzado por confirmar
+P2-L02,7.44,10.7,79.608,36.28,2.5,199.02,N,7.44,S,7.44,núcleo/vestíbulo,10.7,P2-L03,10.7,7.17,7.14,D13,1.8,2.15,Referencia de alzado por confirmar
+P2-L03,7.44,10.7,79.608,36.28,2.5,199.02,N,7.44,S,7.44,P2-L02,10.7,núcleo/vestíbulo,10.7,7.17,7.14,D05,1.8,2.15,Referencia de alzado por confirmar
+P2-C1,7.44,10.7,79.608,36.28,2.5,199.02,N,7.44,S,7.44,núcleo/vestíbulo,10.7,P2-C2,10.7,7.17,7.14,D04,1.8,2.15,Referencia de alzado por confirmar
+P2-C2,7.44,10.7,79.608,36.28,2.5,199.02,N,7.44,S,7.44,P2-C1,10.7,núcleo/vestíbulo,10.7,7.17,7.14,D09,1.8,2.15,Referencia de alzado por confirmar
+P2-L04,7.44,10.7,79.608,36.28,2.5,199.02,N,7.44,S,7.44,núcleo/vestíbulo,10.7,P2-L05,10.7,7.17,7.14,D10,1.8,2.15,Referencia de alzado por confirmar
+P2-L05,7.44,10.7,79.608,36.28,2.5,199.02,N,7.44,S,7.44,P2-L04,10.7,núcleo/vestíbulo,10.7,7.17,7.14,D16,1.8,2.15,Referencia de alzado por confirmar
+P2-L06,7.44,10.7,79.608,36.28,2.5,199.02,N,7.44,S,7.44,núcleo/vestíbulo,10.7,exterior este,10.7,7.11,7.08,D15,1.8,2.15,Referencia de alzado por confirmar
+P2-L07,7.44,10.7,79.608,36.28,2.5,199.02,S,7.44,N,7.44,exterior oeste,10.7,núcleo/vestíbulo,10.7,7.11,7.08,D18,1.8,2.15,Referencia de alzado por confirmar
+P2-L08,7.44,10.7,79.608,36.28,2.5,199.02,S,7.44,N,7.44,núcleo/vestíbulo,10.7,P2-L09,10.7,7.17,7.14,D19,1.8,2.15,Referencia de alzado por confirmar
+P2-L09,7.44,10.7,79.608,36.28,2.5,199.02,S,7.44,N,7.44,P2-L08,10.7,núcleo/vestíbulo,10.7,7.17,7.14,D02,1.8,2.15,Referencia de alzado por confirmar
+P2-L10,7.44,10.7,79.608,36.28,2.5,199.02,S,7.44,N,7.44,núcleo/vestíbulo,10.7,P2-L11,10.7,7.17,7.14,D01,1.8,2.15,Referencia de alzado por confirmar
+P2-L11,7.44,10.7,79.608,36.28,2.5,199.02,S,7.44,N,7.44,P2-L10,10.7,núcleo/vestíbulo,10.7,7.17,7.14,D06,1.8,2.15,Referencia de alzado por confirmar
+P2-L12,7.44,10.7,79.608,36.28,2.5,199.02,S,7.44,N,7.44,núcleo/vestíbulo,10.7,P2-L13,10.7,7.17,7.14,D07,1.8,2.15,Referencia de alzado por confirmar
+P2-L13,7.44,10.7,79.608,36.28,2.5,199.02,S,7.44,N,7.44,P2-L12,10.7,núcleo/vestíbulo,10.7,7.17,7.14,D22,1.8,2.15,Referencia de alzado por confirmar
+P2-L14,7.44,10.7,79.608,36.28,2.5,199.02,S,7.44,N,7.44,núcleo/vestíbulo,10.7,exterior este,10.7,7.11,7.08,D21,1.8,2.15,Referencia de alzado por confirmar

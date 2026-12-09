@@ -1,0 +1,2323 @@
+{
+  "source": "LABS LA PAZ MÓDULO 1.50m.dwg",
+  "sha256": "1793256fbb5ce4a126aa31e7e4eff7a17816e927a5fec915ebc582e03a5890d6",
+  "unit": "m",
+  "north": "parte superior de planta P2; confirmado por el usuario el 2026-12-09",
+  "priority": "planta P2 prioritaria; cortes solo referencia de alturas por confirmar, decisión del usuario el 2026-12-09",
+  "planStrips": [
+    10.8,
+    12,
+    10.8
+  ],
+  "sectionStrips": [
+    13.8,
+    9,
+    10.8
+  ],
+  "levelReferences": {
+    "openLower": -1.4,
+    "referenceDatum": 0,
+    "p2": 3.5,
+    "roof": 7.8
+  },
+  "nominalStoreys": [
+    3.5,
+    4.3
+  ],
+  "ceilings": [
+    2.5,
+    2.5
+  ],
+  "plenumReferences": {
+    "p1ToSlabUnderside": 0.83,
+    "p1ToBeamUnderside": 0.43,
+    "p2ToRoofUnderside": 1.45,
+    "p2ToBeamUnderside": 1.05,
+    "status": "referencias locales de corte, con piso P1 en datum 0; no mínimos garantizados"
+  },
+  "windowSectionReference": {
+    "lowerOpening": [
+      1.2,
+      2.35
+    ],
+    "upperOpening": [
+      2.45,
+      2.95
+    ],
+    "lowerClearGlassHeight": 1.03,
+    "upperClearGlassHeight": 0.38,
+    "ceilingHeight": 2.5,
+    "status": "patrón del corte exterior; no extrapolado a todos los vanos"
+  },
+  "doorReference": {
+    "block": "P-20",
+    "width": 1.8,
+    "elevationBlock": "PUERTA LABS ALZADO",
+    "height": 2.15,
+    "heightStatus": "correspondencia de patrón por confirmar"
+  },
+  "modules": [
+    {
+      "id": "P2-L01",
+      "width": 7.44,
+      "depth": 10.7,
+      "area": 79.60800000000093,
+      "perimeter": 36.28,
+      "occupiedHeight": 2.5,
+      "volume": 199.0200000000023,
+      "outerFacade": "N",
+      "galleryFacade": "S",
+      "outerFacadeLength": 7.44,
+      "galleryFacadeLength": 7.44,
+      "westLength": 10.7,
+      "eastLength": 10.7,
+      "westAdjacent": "exterior oeste",
+      "eastAdjacent": "núcleo/vestíbulo",
+      "roofPlanArea": 79.60800000000093,
+      "floorPlanArea": 79.60800000000093,
+      "glassOuterLinear": 7.109999975383744,
+      "glassGalleryLinear": 7.079999976920362,
+      "glassOuterParts": [
+        [
+          1569.2798563034296,
+          1570.6298562627942,
+          "2710C"
+        ],
+        [
+          1570.6898562587894,
+          1572.1298562627942,
+          "26BED"
+        ],
+        [
+          1572.1898562587894,
+          1573.6298562627942,
+          "26BED"
+        ],
+        [
+          1573.6898562587894,
+          1575.1298562627942,
+          "26BED"
+        ],
+        [
+          1575.1898562587894,
+          1576.6298562627942,
+          "26BED"
+        ]
+      ],
+      "glassGalleryParts": [
+        [
+          1569.2798563034296,
+          1570.6298562627942,
+          "2710C"
+        ],
+        [
+          1570.6898562587894,
+          1572.1298562627942,
+          "26BED"
+        ],
+        [
+          1572.1898562587894,
+          1573.6298562627942,
+          "26BED"
+        ],
+        [
+          1573.6898562587894,
+          1575.1298562627942,
+          "26BED"
+        ],
+        [
+          1575.1898562587894,
+          1576.5998562643308,
+          "272B6"
+        ]
+      ],
+      "door": {
+        "id": "D12",
+        "block": "P-20",
+        "handle": "39090",
+        "center": [
+          1576.6598562605589,
+          -1426.9491452837808
+        ],
+        "ends": [
+          [
+            1576.6598562605589,
+            -1426.0491452837807
+          ],
+          [
+            1576.6598562605589,
+            -1427.849145283781
+          ]
+        ],
+        "width": 1.800000000000182,
+        "modules": [
+          "P2-L01"
+        ],
+        "heightReference": 2.15,
+        "heightStatus": "patrón de alzado, pendiente de correspondencia por vano"
+      },
+      "windowHeightStatus": "No asignada por recinto; cortes transversales no coinciden con planta"
+    },
+    {
+      "id": "P2-L02",
+      "width": 7.44,
+      "depth": 10.7,
+      "area": 79.60800000000093,
+      "perimeter": 36.28,
+      "occupiedHeight": 2.5,
+      "volume": 199.0200000000023,
+      "outerFacade": "N",
+      "galleryFacade": "S",
+      "outerFacadeLength": 7.44,
+      "galleryFacadeLength": 7.44,
+      "westLength": 10.7,
+      "eastLength": 10.7,
+      "westAdjacent": "núcleo/vestíbulo",
+      "eastAdjacent": "P2-L03",
+      "roofPlanArea": 79.60800000000093,
+      "floorPlanArea": 79.60800000000093,
+      "glassOuterLinear": 7.170000017729535,
+      "glassGalleryLinear": 7.140000019732042,
+      "glassOuterParts": [
+        [
+          1580.0898562587895,
+          1581.5298562627943,
+          "26BED"
+        ],
+        [
+          1581.5898562587895,
+          1583.0298562627943,
+          "26BED"
+        ],
+        [
+          1583.0898562587895,
+          1584.5298562627943,
+          "26BED"
+        ],
+        [
+          1584.5898562587895,
+          1586.0298562627943,
+          "26BED"
+        ],
+        [
+          1586.0898562587895,
+          1587.4998562604999,
+          "26BED"
+        ]
+      ],
+      "glassGalleryParts": [
+        [
+          1580.119856256787,
+          1581.5298562627943,
+          "27365"
+        ],
+        [
+          1581.5898562587895,
+          1583.0298562627943,
+          "26BED"
+        ],
+        [
+          1583.0898562587895,
+          1584.5298562627943,
+          "26BED"
+        ],
+        [
+          1584.5898562587895,
+          1586.0298562627943,
+          "26BED"
+        ],
+        [
+          1586.0898562587895,
+          1587.4998562604999,
+          "26BED"
+        ]
+      ],
+      "door": {
+        "id": "D13",
+        "block": "P-20",
+        "handle": "39091",
+        "center": [
+          1580.059856259162,
+          -1426.9491452837808
+        ],
+        "ends": [
+          [
+            1580.059856259162,
+            -1426.0491452837807
+          ],
+          [
+            1580.059856259162,
+            -1427.849145283781
+          ]
+        ],
+        "width": 1.800000000000182,
+        "modules": [
+          "P2-L02"
+        ],
+        "heightReference": 2.15,
+        "heightStatus": "patrón de alzado, pendiente de correspondencia por vano"
+      },
+      "windowHeightStatus": "No asignada por recinto; cortes transversales no coinciden con planta"
+    },
+    {
+      "id": "P2-L03",
+      "width": 7.44,
+      "depth": 10.7,
+      "area": 79.60799999999848,
+      "perimeter": 36.28,
+      "occupiedHeight": 2.5,
+      "volume": 199.0199999999962,
+      "outerFacade": "N",
+      "galleryFacade": "S",
+      "outerFacadeLength": 7.44,
+      "galleryFacadeLength": 7.44,
+      "westLength": 10.7,
+      "eastLength": 10.7,
+      "westAdjacent": "P2-L02",
+      "eastAdjacent": "núcleo/vestíbulo",
+      "roofPlanArea": 79.60799999999848,
+      "floorPlanArea": 79.60799999999848,
+      "glassOuterLinear": 7.170000018313431,
+      "glassGalleryLinear": 7.140000020315938,
+      "glassOuterParts": [
+        [
+          1587.6198562605,
+          1589.0298562627943,
+          "26BED"
+        ],
+        [
+          1589.0898562587895,
+          1590.5298562627943,
+          "26BED"
+        ],
+        [
+          1590.5898562587895,
+          1592.0298562627943,
+          "26BED"
+        ],
+        [
+          1592.0898562587895,
+          1593.5298562627943,
+          "26BED"
+        ],
+        [
+          1593.5898562587895,
+          1595.0298562627943,
+          "26BED"
+        ]
+      ],
+      "glassGalleryParts": [
+        [
+          1587.6198562605,
+          1589.0298562627943,
+          "26BED"
+        ],
+        [
+          1589.0898562587895,
+          1590.5298562627943,
+          "26BED"
+        ],
+        [
+          1590.5898562587895,
+          1592.0298562627943,
+          "26BED"
+        ],
+        [
+          1592.0898562587895,
+          1593.5298562627943,
+          "26BED"
+        ],
+        [
+          1593.5898562585564,
+          1594.9998562645637,
+          "27365"
+        ]
+      ],
+      "door": {
+        "id": "D05",
+        "block": "P-20",
+        "handle": "26A1D",
+        "center": [
+          1595.0598562623054,
+          -1426.6291452837809
+        ],
+        "ends": [
+          [
+            1595.0598562623054,
+            -1425.7291452837808
+          ],
+          [
+            1595.0598562623054,
+            -1427.529145283781
+          ]
+        ],
+        "width": 1.800000000000182,
+        "modules": [
+          "P2-L03"
+        ],
+        "heightReference": 2.15,
+        "heightStatus": "patrón de alzado, pendiente de correspondencia por vano"
+      },
+      "windowHeightStatus": "No asignada por recinto; cortes transversales no coinciden con planta"
+    },
+    {
+      "id": "P2-C1",
+      "width": 7.44,
+      "depth": 10.7,
+      "area": 79.60800000000093,
+      "perimeter": 36.28,
+      "occupiedHeight": 2.5,
+      "volume": 199.0200000000023,
+      "outerFacade": "N",
+      "galleryFacade": "S",
+      "outerFacadeLength": 7.44,
+      "galleryFacadeLength": 7.44,
+      "westLength": 10.7,
+      "eastLength": 10.7,
+      "westAdjacent": "núcleo/vestíbulo",
+      "eastAdjacent": "P2-C2",
+      "roofPlanArea": 79.60800000000093,
+      "floorPlanArea": 79.60800000000093,
+      "glassOuterLinear": 7.170000017729535,
+      "glassGalleryLinear": 7.140000019732042,
+      "glassOuterParts": [
+        [
+          1599.5898562587895,
+          1601.0298562627943,
+          "26BED"
+        ],
+        [
+          1601.0898562587895,
+          1602.5298562627943,
+          "26BED"
+        ],
+        [
+          1602.5898562587895,
+          1604.0298562627943,
+          "26BED"
+        ],
+        [
+          1604.0898562587895,
+          1605.5298562627943,
+          "26BED"
+        ],
+        [
+          1605.5898562587895,
+          1606.9998562604999,
+          "26BED"
+        ]
+      ],
+      "glassGalleryParts": [
+        [
+          1599.619856256787,
+          1601.0298562627943,
+          "27365"
+        ],
+        [
+          1601.0898562587895,
+          1602.5298562627943,
+          "26BED"
+        ],
+        [
+          1602.5898562587895,
+          1604.0298562627943,
+          "26BED"
+        ],
+        [
+          1604.0898562587895,
+          1605.5298562627943,
+          "26BED"
+        ],
+        [
+          1605.5898562587895,
+          1606.9998562604999,
+          "26BED"
+        ]
+      ],
+      "door": {
+        "id": "D04",
+        "block": "P-20",
+        "handle": "26A1C",
+        "center": [
+          1599.5598562607918,
+          -1426.6291452837809
+        ],
+        "ends": [
+          [
+            1599.5598562607918,
+            -1425.7291452837808
+          ],
+          [
+            1599.5598562607918,
+            -1427.529145283781
+          ]
+        ],
+        "width": 1.800000000000182,
+        "modules": [
+          "P2-C1"
+        ],
+        "heightReference": 2.15,
+        "heightStatus": "patrón de alzado, pendiente de correspondencia por vano"
+      },
+      "windowHeightStatus": "No asignada por recinto; cortes transversales no coinciden con planta"
+    },
+    {
+      "id": "P2-C2",
+      "width": 7.44,
+      "depth": 10.7,
+      "area": 79.60799999999848,
+      "perimeter": 36.28,
+      "occupiedHeight": 2.5,
+      "volume": 199.0199999999962,
+      "outerFacade": "N",
+      "galleryFacade": "S",
+      "outerFacadeLength": 7.44,
+      "galleryFacadeLength": 7.44,
+      "westLength": 10.7,
+      "eastLength": 10.7,
+      "westAdjacent": "P2-C1",
+      "eastAdjacent": "núcleo/vestíbulo",
+      "roofPlanArea": 79.60799999999848,
+      "floorPlanArea": 79.60799999999848,
+      "glassOuterLinear": 7.170000018313431,
+      "glassGalleryLinear": 7.140000020315938,
+      "glassOuterParts": [
+        [
+          1607.1198562605,
+          1608.5298562627943,
+          "26BED"
+        ],
+        [
+          1608.5898562587895,
+          1610.0298562627943,
+          "26BED"
+        ],
+        [
+          1610.0898562587895,
+          1611.5298562627943,
+          "26BED"
+        ],
+        [
+          1611.5898562587895,
+          1613.0298562627943,
+          "26BED"
+        ],
+        [
+          1613.0898562587895,
+          1614.5298562627943,
+          "26BED"
+        ]
+      ],
+      "glassGalleryParts": [
+        [
+          1607.1198562605,
+          1608.5298562627943,
+          "26BED"
+        ],
+        [
+          1608.5898562587895,
+          1610.0298562627943,
+          "26BED"
+        ],
+        [
+          1610.0898562587895,
+          1611.5298562627943,
+          "26BED"
+        ],
+        [
+          1611.5898562587895,
+          1613.0298562627943,
+          "26BED"
+        ],
+        [
+          1613.0898562585564,
+          1614.4998562645637,
+          "27365"
+        ]
+      ],
+      "door": {
+        "id": "D09",
+        "block": "P-20",
+        "handle": "1C97C",
+        "center": [
+          1614.5598562577309,
+          -1426.6291452837809
+        ],
+        "ends": [
+          [
+            1614.5598562577309,
+            -1425.7291452837808
+          ],
+          [
+            1614.5598562577309,
+            -1427.529145283781
+          ]
+        ],
+        "width": 1.800000000000182,
+        "modules": [
+          "P2-C2"
+        ],
+        "heightReference": 2.15,
+        "heightStatus": "patrón de alzado, pendiente de correspondencia por vano"
+      },
+      "windowHeightStatus": "No asignada por recinto; cortes transversales no coinciden con planta"
+    },
+    {
+      "id": "P2-L04",
+      "width": 7.44,
+      "depth": 10.7,
+      "area": 79.60800000000093,
+      "perimeter": 36.28,
+      "occupiedHeight": 2.5,
+      "volume": 199.0200000000023,
+      "outerFacade": "N",
+      "galleryFacade": "S",
+      "outerFacadeLength": 7.44,
+      "galleryFacadeLength": 7.44,
+      "westLength": 10.7,
+      "eastLength": 10.7,
+      "westAdjacent": "núcleo/vestíbulo",
+      "eastAdjacent": "P2-L05",
+      "roofPlanArea": 79.60800000000093,
+      "floorPlanArea": 79.60800000000093,
+      "glassOuterLinear": 7.170000017729535,
+      "glassGalleryLinear": 7.140000022676759,
+      "glassOuterParts": [
+        [
+          1619.0898562587895,
+          1620.5298562627943,
+          "26BED"
+        ],
+        [
+          1620.5898562587895,
+          1622.0298562627943,
+          "26BED"
+        ],
+        [
+          1622.0898562587895,
+          1623.5298562627943,
+          "26BED"
+        ],
+        [
+          1623.5898562587895,
+          1625.0298562627943,
+          "26BED"
+        ],
+        [
+          1625.0898562587895,
+          1626.4998562604999,
+          "26BED"
+        ]
+      ],
+      "glassGalleryParts": [
+        [
+          1619.1198562538423,
+          1620.5298562627943,
+          "27400"
+        ],
+        [
+          1620.5898562587895,
+          1622.0298562627943,
+          "26BED"
+        ],
+        [
+          1622.0898562587895,
+          1623.5298562627943,
+          "26BED"
+        ],
+        [
+          1623.5898562587895,
+          1625.0298562627943,
+          "26BED"
+        ],
+        [
+          1625.0898562587895,
+          1626.4998562604999,
+          "26BED"
+        ]
+      ],
+      "door": {
+        "id": "D10",
+        "block": "P-20",
+        "handle": "1C97D",
+        "center": [
+          1619.0598562562172,
+          -1426.6291452837809
+        ],
+        "ends": [
+          [
+            1619.0598562562172,
+            -1425.7291452837808
+          ],
+          [
+            1619.0598562562172,
+            -1427.529145283781
+          ]
+        ],
+        "width": 1.800000000000182,
+        "modules": [
+          "P2-L04"
+        ],
+        "heightReference": 2.15,
+        "heightStatus": "patrón de alzado, pendiente de correspondencia por vano"
+      },
+      "windowHeightStatus": "No asignada por recinto; cortes transversales no coinciden con planta"
+    },
+    {
+      "id": "P2-L05",
+      "width": 7.44,
+      "depth": 10.7,
+      "area": 79.60799999999848,
+      "perimeter": 36.28,
+      "occupiedHeight": 2.5,
+      "volume": 199.0199999999962,
+      "outerFacade": "N",
+      "galleryFacade": "S",
+      "outerFacadeLength": 7.44,
+      "galleryFacadeLength": 7.44,
+      "westLength": 10.7,
+      "eastLength": 10.7,
+      "westAdjacent": "P2-L04",
+      "eastAdjacent": "núcleo/vestíbulo",
+      "roofPlanArea": 79.60799999999848,
+      "floorPlanArea": 79.60799999999848,
+      "glassOuterLinear": 7.170000018313431,
+      "glassGalleryLinear": 7.14000002008288,
+      "glassOuterParts": [
+        [
+          1626.6198562605,
+          1628.0298562627943,
+          "26BED"
+        ],
+        [
+          1628.0898562587895,
+          1629.5298562627943,
+          "26BED"
+        ],
+        [
+          1629.5898562587895,
+          1631.0298562627943,
+          "26BED"
+        ],
+        [
+          1631.0898562587895,
+          1632.5298562627943,
+          "26BED"
+        ],
+        [
+          1632.5898562587895,
+          1634.0298562627943,
+          "26BED"
+        ]
+      ],
+      "glassGalleryParts": [
+        [
+          1626.6198562605,
+          1628.0298562627943,
+          "26BED"
+        ],
+        [
+          1628.0898562587895,
+          1629.5298562627943,
+          "26BED"
+        ],
+        [
+          1629.5898562587895,
+          1631.0298562627943,
+          "26BED"
+        ],
+        [
+          1631.0898562587895,
+          1632.5298562627943,
+          "26BED"
+        ],
+        [
+          1632.5898562587895,
+          1633.9998562645637,
+          "273F1"
+        ]
+      ],
+      "door": {
+        "id": "D16",
+        "block": "P-20",
+        "handle": "39091",
+        "center": [
+          1634.0598562624216,
+          -1426.9491452837808
+        ],
+        "ends": [
+          [
+            1634.0598562624216,
+            -1426.0491452837807
+          ],
+          [
+            1634.0598562624216,
+            -1427.849145283781
+          ]
+        ],
+        "width": 1.800000000000182,
+        "modules": [
+          "P2-L05"
+        ],
+        "heightReference": 2.15,
+        "heightStatus": "patrón de alzado, pendiente de correspondencia por vano"
+      },
+      "windowHeightStatus": "No asignada por recinto; cortes transversales no coinciden con planta"
+    },
+    {
+      "id": "P2-L06",
+      "width": 7.44,
+      "depth": 10.7,
+      "area": 79.60800000000093,
+      "perimeter": 36.28,
+      "occupiedHeight": 2.5,
+      "volume": 199.0200000000023,
+      "outerFacade": "N",
+      "galleryFacade": "S",
+      "outerFacadeLength": 7.44,
+      "galleryFacadeLength": 7.44,
+      "westLength": 10.7,
+      "eastLength": 10.7,
+      "westAdjacent": "núcleo/vestíbulo",
+      "eastAdjacent": "exterior este",
+      "roofPlanArea": 79.60800000000093,
+      "floorPlanArea": 79.60800000000093,
+      "glassOuterLinear": 7.10999997415297,
+      "glassGalleryLinear": 7.079999975689589,
+      "glassOuterParts": [
+        [
+          1637.4898562587896,
+          1638.9298562627944,
+          "26BED"
+        ],
+        [
+          1638.9898562587896,
+          1640.4298562627944,
+          "26BED"
+        ],
+        [
+          1640.4898562587896,
+          1641.9298562627944,
+          "26BED"
+        ],
+        [
+          1641.9898562587896,
+          1643.4298562627944,
+          "26BED"
+        ],
+        [
+          1643.4898562587896,
+          1644.8398562169234,
+          "26D9D"
+        ]
+      ],
+      "glassGalleryParts": [
+        [
+          1637.5198562570129,
+          1638.9298562625543,
+          "272B6"
+        ],
+        [
+          1638.9898562585495,
+          1640.4298562625543,
+          "26BED"
+        ],
+        [
+          1640.4898562585495,
+          1641.9298562625543,
+          "26BED"
+        ],
+        [
+          1641.9898562585495,
+          1643.4298562625543,
+          "26BED"
+        ],
+        [
+          1643.4898562585495,
+          1644.8398562166833,
+          "26D9D"
+        ]
+      ],
+      "door": {
+        "id": "D15",
+        "block": "P-20",
+        "handle": "39090",
+        "center": [
+          1637.4598562610247,
+          -1426.9491452837808
+        ],
+        "ends": [
+          [
+            1637.4598562610247,
+            -1426.0491452837807
+          ],
+          [
+            1637.4598562610247,
+            -1427.849145283781
+          ]
+        ],
+        "width": 1.800000000000182,
+        "modules": [
+          "P2-L06"
+        ],
+        "heightReference": 2.15,
+        "heightStatus": "patrón de alzado, pendiente de correspondencia por vano"
+      },
+      "windowHeightStatus": "No asignada por recinto; cortes transversales no coinciden con planta"
+    },
+    {
+      "id": "P2-L07",
+      "width": 7.44,
+      "depth": 10.7,
+      "area": 79.60799999999924,
+      "perimeter": 36.28,
+      "occupiedHeight": 2.5,
+      "volume": 199.0199999999981,
+      "outerFacade": "S",
+      "galleryFacade": "N",
+      "outerFacadeLength": 7.44,
+      "galleryFacadeLength": 7.44,
+      "westLength": 10.7,
+      "eastLength": 10.7,
+      "westAdjacent": "exterior oeste",
+      "eastAdjacent": "núcleo/vestíbulo",
+      "roofPlanArea": 79.60799999999924,
+      "floorPlanArea": 79.60799999999924,
+      "glassOuterLinear": 7.109999975383744,
+      "glassGalleryLinear": 7.079999976920362,
+      "glassOuterParts": [
+        [
+          1569.2798563034296,
+          1570.6298562627942,
+          "2710C"
+        ],
+        [
+          1570.6898562587894,
+          1572.1298562627942,
+          "26BED"
+        ],
+        [
+          1572.1898562587894,
+          1573.6298562627942,
+          "26BED"
+        ],
+        [
+          1573.6898562587894,
+          1575.1298562627942,
+          "26BED"
+        ],
+        [
+          1575.1898562587894,
+          1576.6298562627942,
+          "26BED"
+        ]
+      ],
+      "glassGalleryParts": [
+        [
+          1569.2798563034296,
+          1570.6298562627942,
+          "2710C"
+        ],
+        [
+          1570.6898562587894,
+          1572.1298562627942,
+          "26BED"
+        ],
+        [
+          1572.1898562587894,
+          1573.6298562627942,
+          "26BED"
+        ],
+        [
+          1573.6898562587894,
+          1575.1298562627942,
+          "26BED"
+        ],
+        [
+          1575.1898562587894,
+          1576.5998562643308,
+          "272B6"
+        ]
+      ],
+      "door": {
+        "id": "D18",
+        "block": "P-20",
+        "handle": "39090",
+        "center": [
+          1576.6598562605589,
+          -1442.7491453077457
+        ],
+        "ends": [
+          [
+            1576.6598562605589,
+            -1443.6491453077458
+          ],
+          [
+            1576.6598562605589,
+            -1441.8491453077456
+          ]
+        ],
+        "width": 1.800000000000182,
+        "modules": [
+          "P2-L07"
+        ],
+        "heightReference": 2.15,
+        "heightStatus": "patrón de alzado, pendiente de correspondencia por vano"
+      },
+      "windowHeightStatus": "No asignada por recinto; cortes transversales no coinciden con planta"
+    },
+    {
+      "id": "P2-L08",
+      "width": 7.44,
+      "depth": 10.7,
+      "area": 79.60799999999924,
+      "perimeter": 36.28,
+      "occupiedHeight": 2.5,
+      "volume": 199.0199999999981,
+      "outerFacade": "S",
+      "galleryFacade": "N",
+      "outerFacadeLength": 7.44,
+      "galleryFacadeLength": 7.44,
+      "westLength": 10.7,
+      "eastLength": 10.7,
+      "westAdjacent": "núcleo/vestíbulo",
+      "eastAdjacent": "P2-L09",
+      "roofPlanArea": 79.60799999999924,
+      "floorPlanArea": 79.60799999999924,
+      "glassOuterLinear": 7.170000017729535,
+      "glassGalleryLinear": 7.140000019732042,
+      "glassOuterParts": [
+        [
+          1580.0898562587895,
+          1581.5298562627943,
+          "26BED"
+        ],
+        [
+          1581.5898562587895,
+          1583.0298562627943,
+          "26BED"
+        ],
+        [
+          1583.0898562587895,
+          1584.5298562627943,
+          "26BED"
+        ],
+        [
+          1584.5898562587895,
+          1586.0298562627943,
+          "26BED"
+        ],
+        [
+          1586.0898562587895,
+          1587.4998562604999,
+          "26BED"
+        ]
+      ],
+      "glassGalleryParts": [
+        [
+          1580.119856256787,
+          1581.5298562627943,
+          "27365"
+        ],
+        [
+          1581.5898562587895,
+          1583.0298562627943,
+          "26BED"
+        ],
+        [
+          1583.0898562587895,
+          1584.5298562627943,
+          "26BED"
+        ],
+        [
+          1584.5898562587895,
+          1586.0298562627943,
+          "26BED"
+        ],
+        [
+          1586.0898562587895,
+          1587.4998562604999,
+          "26BED"
+        ]
+      ],
+      "door": {
+        "id": "D19",
+        "block": "P-20",
+        "handle": "39091",
+        "center": [
+          1580.059856259162,
+          -1442.7491453077457
+        ],
+        "ends": [
+          [
+            1580.059856259162,
+            -1443.6491453077458
+          ],
+          [
+            1580.059856259162,
+            -1441.8491453077456
+          ]
+        ],
+        "width": 1.800000000000182,
+        "modules": [
+          "P2-L08"
+        ],
+        "heightReference": 2.15,
+        "heightStatus": "patrón de alzado, pendiente de correspondencia por vano"
+      },
+      "windowHeightStatus": "No asignada por recinto; cortes transversales no coinciden con planta"
+    },
+    {
+      "id": "P2-L09",
+      "width": 7.44,
+      "depth": 10.7,
+      "area": 79.60799999999679,
+      "perimeter": 36.28,
+      "occupiedHeight": 2.5,
+      "volume": 199.01999999999197,
+      "outerFacade": "S",
+      "galleryFacade": "N",
+      "outerFacadeLength": 7.44,
+      "galleryFacadeLength": 7.44,
+      "westLength": 10.7,
+      "eastLength": 10.7,
+      "westAdjacent": "P2-L08",
+      "eastAdjacent": "núcleo/vestíbulo",
+      "roofPlanArea": 79.60799999999679,
+      "floorPlanArea": 79.60799999999679,
+      "glassOuterLinear": 7.170000018313431,
+      "glassGalleryLinear": 7.140000020315938,
+      "glassOuterParts": [
+        [
+          1587.6198562605,
+          1589.0298562627943,
+          "26BED"
+        ],
+        [
+          1589.0898562587895,
+          1590.5298562627943,
+          "26BED"
+        ],
+        [
+          1590.5898562587895,
+          1592.0298562627943,
+          "26BED"
+        ],
+        [
+          1592.0898562587895,
+          1593.5298562627943,
+          "26BED"
+        ],
+        [
+          1593.5898562587895,
+          1595.0298562627943,
+          "26BED"
+        ]
+      ],
+      "glassGalleryParts": [
+        [
+          1587.6198562605,
+          1589.0298562627943,
+          "26BED"
+        ],
+        [
+          1589.0898562587895,
+          1590.5298562627943,
+          "26BED"
+        ],
+        [
+          1590.5898562587895,
+          1592.0298562627943,
+          "26BED"
+        ],
+        [
+          1592.0898562587895,
+          1593.5298562627943,
+          "26BED"
+        ],
+        [
+          1593.5898562585564,
+          1594.9998562645637,
+          "27365"
+        ]
+      ],
+      "door": {
+        "id": "D02",
+        "block": "P-20",
+        "handle": "1C97D",
+        "center": [
+          1595.0598562623054,
+          -1443.0691453077457
+        ],
+        "ends": [
+          [
+            1595.0598562623054,
+            -1443.9691453077457
+          ],
+          [
+            1595.0598562623054,
+            -1442.1691453077456
+          ]
+        ],
+        "width": 1.800000000000182,
+        "modules": [
+          "P2-L09"
+        ],
+        "heightReference": 2.15,
+        "heightStatus": "patrón de alzado, pendiente de correspondencia por vano"
+      },
+      "windowHeightStatus": "No asignada por recinto; cortes transversales no coinciden con planta"
+    },
+    {
+      "id": "P2-L10",
+      "width": 7.44,
+      "depth": 10.7,
+      "area": 79.60799999999924,
+      "perimeter": 36.28,
+      "occupiedHeight": 2.5,
+      "volume": 199.0199999999981,
+      "outerFacade": "S",
+      "galleryFacade": "N",
+      "outerFacadeLength": 7.44,
+      "galleryFacadeLength": 7.44,
+      "westLength": 10.7,
+      "eastLength": 10.7,
+      "westAdjacent": "núcleo/vestíbulo",
+      "eastAdjacent": "P2-L11",
+      "roofPlanArea": 79.60799999999924,
+      "floorPlanArea": 79.60799999999924,
+      "glassOuterLinear": 7.170000017729535,
+      "glassGalleryLinear": 7.140000019732042,
+      "glassOuterParts": [
+        [
+          1599.5898562587895,
+          1601.0298562627943,
+          "26BED"
+        ],
+        [
+          1601.0898562587895,
+          1602.5298562627943,
+          "26BED"
+        ],
+        [
+          1602.5898562587895,
+          1604.0298562627943,
+          "26BED"
+        ],
+        [
+          1604.0898562587895,
+          1605.5298562627943,
+          "26BED"
+        ],
+        [
+          1605.5898562587895,
+          1606.9998562604999,
+          "26BED"
+        ]
+      ],
+      "glassGalleryParts": [
+        [
+          1599.619856256787,
+          1601.0298562627943,
+          "27365"
+        ],
+        [
+          1601.0898562587895,
+          1602.5298562627943,
+          "26BED"
+        ],
+        [
+          1602.5898562587895,
+          1604.0298562627943,
+          "26BED"
+        ],
+        [
+          1604.0898562587895,
+          1605.5298562627943,
+          "26BED"
+        ],
+        [
+          1605.5898562587895,
+          1606.9998562604999,
+          "26BED"
+        ]
+      ],
+      "door": {
+        "id": "D01",
+        "block": "P-20",
+        "handle": "1C97C",
+        "center": [
+          1599.5598562607918,
+          -1443.0691453077457
+        ],
+        "ends": [
+          [
+            1599.5598562607918,
+            -1443.9691453077457
+          ],
+          [
+            1599.5598562607918,
+            -1442.1691453077456
+          ]
+        ],
+        "width": 1.800000000000182,
+        "modules": [
+          "P2-L10"
+        ],
+        "heightReference": 2.15,
+        "heightStatus": "patrón de alzado, pendiente de correspondencia por vano"
+      },
+      "windowHeightStatus": "No asignada por recinto; cortes transversales no coinciden con planta"
+    },
+    {
+      "id": "P2-L11",
+      "width": 7.44,
+      "depth": 10.7,
+      "area": 79.60799999999679,
+      "perimeter": 36.28,
+      "occupiedHeight": 2.5,
+      "volume": 199.01999999999197,
+      "outerFacade": "S",
+      "galleryFacade": "N",
+      "outerFacadeLength": 7.44,
+      "galleryFacadeLength": 7.44,
+      "westLength": 10.7,
+      "eastLength": 10.7,
+      "westAdjacent": "P2-L10",
+      "eastAdjacent": "núcleo/vestíbulo",
+      "roofPlanArea": 79.60799999999679,
+      "floorPlanArea": 79.60799999999679,
+      "glassOuterLinear": 7.170000018313431,
+      "glassGalleryLinear": 7.140000020315938,
+      "glassOuterParts": [
+        [
+          1607.1198562605,
+          1608.5298562627943,
+          "26BED"
+        ],
+        [
+          1608.5898562587895,
+          1610.0298562627943,
+          "26BED"
+        ],
+        [
+          1610.0898562587895,
+          1611.5298562627943,
+          "26BED"
+        ],
+        [
+          1611.5898562587895,
+          1613.0298562627943,
+          "26BED"
+        ],
+        [
+          1613.0898562587895,
+          1614.5298562627943,
+          "26BED"
+        ]
+      ],
+      "glassGalleryParts": [
+        [
+          1607.1198562605,
+          1608.5298562627943,
+          "26BED"
+        ],
+        [
+          1608.5898562587895,
+          1610.0298562627943,
+          "26BED"
+        ],
+        [
+          1610.0898562587895,
+          1611.5298562627943,
+          "26BED"
+        ],
+        [
+          1611.5898562587895,
+          1613.0298562627943,
+          "26BED"
+        ],
+        [
+          1613.0898562585564,
+          1614.4998562645637,
+          "27365"
+        ]
+      ],
+      "door": {
+        "id": "D06",
+        "block": "P-20",
+        "handle": "1C97C",
+        "center": [
+          1614.5598562606756,
+          -1443.0691452962328
+        ],
+        "ends": [
+          [
+            1614.5598562606756,
+            -1443.969145296233
+          ],
+          [
+            1614.5598562606756,
+            -1442.1691452962327
+          ]
+        ],
+        "width": 1.800000000000182,
+        "modules": [
+          "P2-L11"
+        ],
+        "heightReference": 2.15,
+        "heightStatus": "patrón de alzado, pendiente de correspondencia por vano"
+      },
+      "windowHeightStatus": "No asignada por recinto; cortes transversales no coinciden con planta"
+    },
+    {
+      "id": "P2-L12",
+      "width": 7.44,
+      "depth": 10.7,
+      "area": 79.60799999999924,
+      "perimeter": 36.28,
+      "occupiedHeight": 2.5,
+      "volume": 199.0199999999981,
+      "outerFacade": "S",
+      "galleryFacade": "N",
+      "outerFacadeLength": 7.44,
+      "galleryFacadeLength": 7.44,
+      "westLength": 10.7,
+      "eastLength": 10.7,
+      "westAdjacent": "núcleo/vestíbulo",
+      "eastAdjacent": "P2-L13",
+      "roofPlanArea": 79.60799999999924,
+      "floorPlanArea": 79.60799999999924,
+      "glassOuterLinear": 7.170000017729535,
+      "glassGalleryLinear": 7.140000022676759,
+      "glassOuterParts": [
+        [
+          1619.0898562587895,
+          1620.5298562627943,
+          "26BED"
+        ],
+        [
+          1620.5898562587895,
+          1622.0298562627943,
+          "26BED"
+        ],
+        [
+          1622.0898562587895,
+          1623.5298562627943,
+          "26BED"
+        ],
+        [
+          1623.5898562587895,
+          1625.0298562627943,
+          "26BED"
+        ],
+        [
+          1625.0898562587895,
+          1626.4998562604999,
+          "26BED"
+        ]
+      ],
+      "glassGalleryParts": [
+        [
+          1619.1198562538423,
+          1620.5298562627943,
+          "27400"
+        ],
+        [
+          1620.5898562587895,
+          1622.0298562627943,
+          "26BED"
+        ],
+        [
+          1622.0898562587895,
+          1623.5298562627943,
+          "26BED"
+        ],
+        [
+          1623.5898562587895,
+          1625.0298562627943,
+          "26BED"
+        ],
+        [
+          1625.0898562587895,
+          1626.4998562604999,
+          "26BED"
+        ]
+      ],
+      "door": {
+        "id": "D07",
+        "block": "P-20",
+        "handle": "1C97D",
+        "center": [
+          1619.059856259162,
+          -1443.0691452962328
+        ],
+        "ends": [
+          [
+            1619.059856259162,
+            -1443.969145296233
+          ],
+          [
+            1619.059856259162,
+            -1442.1691452962327
+          ]
+        ],
+        "width": 1.800000000000182,
+        "modules": [
+          "P2-L12"
+        ],
+        "heightReference": 2.15,
+        "heightStatus": "patrón de alzado, pendiente de correspondencia por vano"
+      },
+      "windowHeightStatus": "No asignada por recinto; cortes transversales no coinciden con planta"
+    },
+    {
+      "id": "P2-L13",
+      "width": 7.44,
+      "depth": 10.7,
+      "area": 79.60799999999679,
+      "perimeter": 36.28,
+      "occupiedHeight": 2.5,
+      "volume": 199.01999999999197,
+      "outerFacade": "S",
+      "galleryFacade": "N",
+      "outerFacadeLength": 7.44,
+      "galleryFacadeLength": 7.44,
+      "westLength": 10.7,
+      "eastLength": 10.7,
+      "westAdjacent": "P2-L12",
+      "eastAdjacent": "núcleo/vestíbulo",
+      "roofPlanArea": 79.60799999999679,
+      "floorPlanArea": 79.60799999999679,
+      "glassOuterLinear": 7.170000018313431,
+      "glassGalleryLinear": 7.14000002008288,
+      "glassOuterParts": [
+        [
+          1626.6198562605,
+          1628.0298562627943,
+          "26BED"
+        ],
+        [
+          1628.0898562587895,
+          1629.5298562627943,
+          "26BED"
+        ],
+        [
+          1629.5898562587895,
+          1631.0298562627943,
+          "26BED"
+        ],
+        [
+          1631.0898562587895,
+          1632.5298562627943,
+          "26BED"
+        ],
+        [
+          1632.5898562587895,
+          1634.0298562627943,
+          "26BED"
+        ]
+      ],
+      "glassGalleryParts": [
+        [
+          1626.6198562605,
+          1628.0298562627943,
+          "26BED"
+        ],
+        [
+          1628.0898562587895,
+          1629.5298562627943,
+          "26BED"
+        ],
+        [
+          1629.5898562587895,
+          1631.0298562627943,
+          "26BED"
+        ],
+        [
+          1631.0898562587895,
+          1632.5298562627943,
+          "26BED"
+        ],
+        [
+          1632.5898562587895,
+          1633.9998562645637,
+          "273F1"
+        ]
+      ],
+      "door": {
+        "id": "D22",
+        "block": "P-20",
+        "handle": "39091",
+        "center": [
+          1634.0598562624216,
+          -1442.7491453077457
+        ],
+        "ends": [
+          [
+            1634.0598562624216,
+            -1443.6491453077458
+          ],
+          [
+            1634.0598562624216,
+            -1441.8491453077456
+          ]
+        ],
+        "width": 1.800000000000182,
+        "modules": [
+          "P2-L13"
+        ],
+        "heightReference": 2.15,
+        "heightStatus": "patrón de alzado, pendiente de correspondencia por vano"
+      },
+      "windowHeightStatus": "No asignada por recinto; cortes transversales no coinciden con planta"
+    },
+    {
+      "id": "P2-L14",
+      "width": 7.44,
+      "depth": 10.7,
+      "area": 79.60799999999924,
+      "perimeter": 36.28,
+      "occupiedHeight": 2.5,
+      "volume": 199.0199999999981,
+      "outerFacade": "S",
+      "galleryFacade": "N",
+      "outerFacadeLength": 7.44,
+      "galleryFacadeLength": 7.44,
+      "westLength": 10.7,
+      "eastLength": 10.7,
+      "westAdjacent": "núcleo/vestíbulo",
+      "eastAdjacent": "exterior este",
+      "roofPlanArea": 79.60799999999924,
+      "floorPlanArea": 79.60799999999924,
+      "glassOuterLinear": 7.10999997415297,
+      "glassGalleryLinear": 7.079999975689589,
+      "glassOuterParts": [
+        [
+          1637.4898562587896,
+          1638.9298562627944,
+          "26BED"
+        ],
+        [
+          1638.9898562587896,
+          1640.4298562627944,
+          "26BED"
+        ],
+        [
+          1640.4898562587896,
+          1641.9298562627944,
+          "26BED"
+        ],
+        [
+          1641.9898562587896,
+          1643.4298562627944,
+          "26BED"
+        ],
+        [
+          1643.4898562587896,
+          1644.8398562169234,
+          "26D9D"
+        ]
+      ],
+      "glassGalleryParts": [
+        [
+          1637.5198562570129,
+          1638.9298562625543,
+          "272B6"
+        ],
+        [
+          1638.9898562585495,
+          1640.4298562625543,
+          "26BED"
+        ],
+        [
+          1640.4898562585495,
+          1641.9298562625543,
+          "26BED"
+        ],
+        [
+          1641.9898562585495,
+          1643.4298562625543,
+          "26BED"
+        ],
+        [
+          1643.4898562585495,
+          1644.8398562166833,
+          "26D9D"
+        ]
+      ],
+      "door": {
+        "id": "D21",
+        "block": "P-20",
+        "handle": "39090",
+        "center": [
+          1637.4598562610247,
+          -1442.7491453077457
+        ],
+        "ends": [
+          [
+            1637.4598562610247,
+            -1443.6491453077458
+          ],
+          [
+            1637.4598562610247,
+            -1441.8491453077456
+          ]
+        ],
+        "width": 1.800000000000182,
+        "modules": [
+          "P2-L14"
+        ],
+        "heightReference": 2.15,
+        "heightStatus": "patrón de alzado, pendiente de correspondencia por vano"
+      },
+      "windowHeightStatus": "No asignada por recinto; cortes transversales no coinciden con planta"
+    }
+  ],
+  "doors": [
+    {
+      "id": "D01",
+      "block": "P-20",
+      "handle": "1C97C",
+      "center": [
+        1599.5598562607918,
+        -1443.0691453077457
+      ],
+      "ends": [
+        [
+          1599.5598562607918,
+          -1443.9691453077457
+        ],
+        [
+          1599.5598562607918,
+          -1442.1691453077456
+        ]
+      ],
+      "width": 1.800000000000182,
+      "modules": [
+        "P2-L10"
+      ],
+      "heightReference": 2.15,
+      "heightStatus": "patrón de alzado, pendiente de correspondencia por vano"
+    },
+    {
+      "id": "D02",
+      "block": "P-20",
+      "handle": "1C97D",
+      "center": [
+        1595.0598562623054,
+        -1443.0691453077457
+      ],
+      "ends": [
+        [
+          1595.0598562623054,
+          -1443.9691453077457
+        ],
+        [
+          1595.0598562623054,
+          -1442.1691453077456
+        ]
+      ],
+      "width": 1.800000000000182,
+      "modules": [
+        "P2-L09"
+      ],
+      "heightReference": 2.15,
+      "heightStatus": "patrón de alzado, pendiente de correspondencia por vano"
+    },
+    {
+      "id": "D03",
+      "block": "P-20",
+      "handle": "1C97E",
+      "center": [
+        1597.6598562811425,
+        -1442.1691453077483
+      ],
+      "ends": [
+        [
+          1596.7598562811424,
+          -1442.1691453077483
+        ],
+        [
+          1598.5598562811426,
+          -1442.1691453077483
+        ]
+      ],
+      "width": 1.800000000000182,
+      "modules": [],
+      "heightReference": 2.15,
+      "heightStatus": "patrón de alzado, pendiente de correspondencia por vano"
+    },
+    {
+      "id": "D04",
+      "block": "P-20",
+      "handle": "26A1C",
+      "center": [
+        1599.5598562607918,
+        -1426.6291452837809
+      ],
+      "ends": [
+        [
+          1599.5598562607918,
+          -1425.7291452837808
+        ],
+        [
+          1599.5598562607918,
+          -1427.529145283781
+        ]
+      ],
+      "width": 1.800000000000182,
+      "modules": [
+        "P2-C1"
+      ],
+      "heightReference": 2.15,
+      "heightStatus": "patrón de alzado, pendiente de correspondencia por vano"
+    },
+    {
+      "id": "D05",
+      "block": "P-20",
+      "handle": "26A1D",
+      "center": [
+        1595.0598562623054,
+        -1426.6291452837809
+      ],
+      "ends": [
+        [
+          1595.0598562623054,
+          -1425.7291452837808
+        ],
+        [
+          1595.0598562623054,
+          -1427.529145283781
+        ]
+      ],
+      "width": 1.800000000000182,
+      "modules": [
+        "P2-L03"
+      ],
+      "heightReference": 2.15,
+      "heightStatus": "patrón de alzado, pendiente de correspondencia por vano"
+    },
+    {
+      "id": "D06",
+      "block": "P-20",
+      "handle": "1C97C",
+      "center": [
+        1614.5598562606756,
+        -1443.0691452962328
+      ],
+      "ends": [
+        [
+          1614.5598562606756,
+          -1443.969145296233
+        ],
+        [
+          1614.5598562606756,
+          -1442.1691452962327
+        ]
+      ],
+      "width": 1.800000000000182,
+      "modules": [
+        "P2-L11"
+      ],
+      "heightReference": 2.15,
+      "heightStatus": "patrón de alzado, pendiente de correspondencia por vano"
+    },
+    {
+      "id": "D07",
+      "block": "P-20",
+      "handle": "1C97D",
+      "center": [
+        1619.059856259162,
+        -1443.0691452962328
+      ],
+      "ends": [
+        [
+          1619.059856259162,
+          -1443.969145296233
+        ],
+        [
+          1619.059856259162,
+          -1442.1691452962327
+        ]
+      ],
+      "width": 1.800000000000182,
+      "modules": [
+        "P2-L12"
+      ],
+      "heightReference": 2.15,
+      "heightStatus": "patrón de alzado, pendiente de correspondencia por vano"
+    },
+    {
+      "id": "D08",
+      "block": "P-20",
+      "handle": "1C97E",
+      "center": [
+        1616.4598562403248,
+        -1442.1691452962355
+      ],
+      "ends": [
+        [
+          1617.359856240325,
+          -1442.1691452962355
+        ],
+        [
+          1615.5598562403247,
+          -1442.1691452962355
+        ]
+      ],
+      "width": 1.800000000000182,
+      "modules": [],
+      "heightReference": 2.15,
+      "heightStatus": "patrón de alzado, pendiente de correspondencia por vano"
+    },
+    {
+      "id": "D09",
+      "block": "P-20",
+      "handle": "1C97C",
+      "center": [
+        1614.5598562577309,
+        -1426.6291452837809
+      ],
+      "ends": [
+        [
+          1614.5598562577309,
+          -1425.7291452837808
+        ],
+        [
+          1614.5598562577309,
+          -1427.529145283781
+        ]
+      ],
+      "width": 1.800000000000182,
+      "modules": [
+        "P2-C2"
+      ],
+      "heightReference": 2.15,
+      "heightStatus": "patrón de alzado, pendiente de correspondencia por vano"
+    },
+    {
+      "id": "D10",
+      "block": "P-20",
+      "handle": "1C97D",
+      "center": [
+        1619.0598562562172,
+        -1426.6291452837809
+      ],
+      "ends": [
+        [
+          1619.0598562562172,
+          -1425.7291452837808
+        ],
+        [
+          1619.0598562562172,
+          -1427.529145283781
+        ]
+      ],
+      "width": 1.800000000000182,
+      "modules": [
+        "P2-L04"
+      ],
+      "heightReference": 2.15,
+      "heightStatus": "patrón de alzado, pendiente de correspondencia por vano"
+    },
+    {
+      "id": "D11",
+      "block": "P-20",
+      "handle": "1C97E",
+      "center": [
+        1616.45985623738,
+        -1427.5291452837782
+      ],
+      "ends": [
+        [
+          1617.3598562373802,
+          -1427.5291452837782
+        ],
+        [
+          1615.55985623738,
+          -1427.5291452837782
+        ]
+      ],
+      "width": 1.800000000000182,
+      "modules": [],
+      "heightReference": 2.15,
+      "heightStatus": "patrón de alzado, pendiente de correspondencia por vano"
+    },
+    {
+      "id": "D12",
+      "block": "P-20",
+      "handle": "39090",
+      "center": [
+        1576.6598562605589,
+        -1426.9491452837808
+      ],
+      "ends": [
+        [
+          1576.6598562605589,
+          -1426.0491452837807
+        ],
+        [
+          1576.6598562605589,
+          -1427.849145283781
+        ]
+      ],
+      "width": 1.800000000000182,
+      "modules": [
+        "P2-L01"
+      ],
+      "heightReference": 2.15,
+      "heightStatus": "patrón de alzado, pendiente de correspondencia por vano"
+    },
+    {
+      "id": "D13",
+      "block": "P-20",
+      "handle": "39091",
+      "center": [
+        1580.059856259162,
+        -1426.9491452837808
+      ],
+      "ends": [
+        [
+          1580.059856259162,
+          -1426.0491452837807
+        ],
+        [
+          1580.059856259162,
+          -1427.849145283781
+        ]
+      ],
+      "width": 1.800000000000182,
+      "modules": [
+        "P2-L02"
+      ],
+      "heightReference": 2.15,
+      "heightStatus": "patrón de alzado, pendiente de correspondencia por vano"
+    },
+    {
+      "id": "D14",
+      "block": "P-20",
+      "handle": "39092",
+      "center": [
+        1577.7598562605824,
+        -1427.8491452838064
+      ],
+      "ends": [
+        [
+          1576.8598562605823,
+          -1427.8491452838064
+        ],
+        [
+          1578.6598562605825,
+          -1427.8491452838064
+        ]
+      ],
+      "width": 1.800000000000182,
+      "modules": [],
+      "heightReference": 2.15,
+      "heightStatus": "patrón de alzado, pendiente de correspondencia por vano"
+    },
+    {
+      "id": "D15",
+      "block": "P-20",
+      "handle": "39090",
+      "center": [
+        1637.4598562610247,
+        -1426.9491452837808
+      ],
+      "ends": [
+        [
+          1637.4598562610247,
+          -1426.0491452837807
+        ],
+        [
+          1637.4598562610247,
+          -1427.849145283781
+        ]
+      ],
+      "width": 1.800000000000182,
+      "modules": [
+        "P2-L06"
+      ],
+      "heightReference": 2.15,
+      "heightStatus": "patrón de alzado, pendiente de correspondencia por vano"
+    },
+    {
+      "id": "D16",
+      "block": "P-20",
+      "handle": "39091",
+      "center": [
+        1634.0598562624216,
+        -1426.9491452837808
+      ],
+      "ends": [
+        [
+          1634.0598562624216,
+          -1426.0491452837807
+        ],
+        [
+          1634.0598562624216,
+          -1427.849145283781
+        ]
+      ],
+      "width": 1.800000000000182,
+      "modules": [
+        "P2-L05"
+      ],
+      "heightReference": 2.15,
+      "heightStatus": "patrón de alzado, pendiente de correspondencia por vano"
+    },
+    {
+      "id": "D17",
+      "block": "P-20",
+      "handle": "39092",
+      "center": [
+        1636.3598562610011,
+        -1427.8491452838064
+      ],
+      "ends": [
+        [
+          1637.2598562610012,
+          -1427.8491452838064
+        ],
+        [
+          1635.459856261001,
+          -1427.8491452838064
+        ]
+      ],
+      "width": 1.800000000000182,
+      "modules": [],
+      "heightReference": 2.15,
+      "heightStatus": "patrón de alzado, pendiente de correspondencia por vano"
+    },
+    {
+      "id": "D18",
+      "block": "P-20",
+      "handle": "39090",
+      "center": [
+        1576.6598562605589,
+        -1442.7491453077457
+      ],
+      "ends": [
+        [
+          1576.6598562605589,
+          -1443.6491453077458
+        ],
+        [
+          1576.6598562605589,
+          -1441.8491453077456
+        ]
+      ],
+      "width": 1.800000000000182,
+      "modules": [
+        "P2-L07"
+      ],
+      "heightReference": 2.15,
+      "heightStatus": "patrón de alzado, pendiente de correspondencia por vano"
+    },
+    {
+      "id": "D19",
+      "block": "P-20",
+      "handle": "39091",
+      "center": [
+        1580.059856259162,
+        -1442.7491453077457
+      ],
+      "ends": [
+        [
+          1580.059856259162,
+          -1443.6491453077458
+        ],
+        [
+          1580.059856259162,
+          -1441.8491453077456
+        ]
+      ],
+      "width": 1.800000000000182,
+      "modules": [
+        "P2-L08"
+      ],
+      "heightReference": 2.15,
+      "heightStatus": "patrón de alzado, pendiente de correspondencia por vano"
+    },
+    {
+      "id": "D20",
+      "block": "P-20",
+      "handle": "39092",
+      "center": [
+        1577.7598562605824,
+        -1441.8491453077202
+      ],
+      "ends": [
+        [
+          1576.8598562605823,
+          -1441.8491453077202
+        ],
+        [
+          1578.6598562605825,
+          -1441.8491453077202
+        ]
+      ],
+      "width": 1.800000000000182,
+      "modules": [],
+      "heightReference": 2.15,
+      "heightStatus": "patrón de alzado, pendiente de correspondencia por vano"
+    },
+    {
+      "id": "D21",
+      "block": "P-20",
+      "handle": "39090",
+      "center": [
+        1637.4598562610247,
+        -1442.7491453077457
+      ],
+      "ends": [
+        [
+          1637.4598562610247,
+          -1443.6491453077458
+        ],
+        [
+          1637.4598562610247,
+          -1441.8491453077456
+        ]
+      ],
+      "width": 1.800000000000182,
+      "modules": [
+        "P2-L14"
+      ],
+      "heightReference": 2.15,
+      "heightStatus": "patrón de alzado, pendiente de correspondencia por vano"
+    },
+    {
+      "id": "D22",
+      "block": "P-20",
+      "handle": "39091",
+      "center": [
+        1634.0598562624216,
+        -1442.7491453077457
+      ],
+      "ends": [
+        [
+          1634.0598562624216,
+          -1443.6491453077458
+        ],
+        [
+          1634.0598562624216,
+          -1441.8491453077456
+        ]
+      ],
+      "width": 1.800000000000182,
+      "modules": [
+        "P2-L13"
+      ],
+      "heightReference": 2.15,
+      "heightStatus": "patrón de alzado, pendiente de correspondencia por vano"
+    },
+    {
+      "id": "D23",
+      "block": "P-20",
+      "handle": "39092",
+      "center": [
+        1636.3598562610011,
+        -1441.8491453077202
+      ],
+      "ends": [
+        [
+          1637.2598562610012,
+          -1441.8491453077202
+        ],
+        [
+          1635.459856261001,
+          -1441.8491453077202
+        ]
+      ],
+      "width": 1.800000000000182,
+      "modules": [],
+      "heightReference": 2.15,
+      "heightStatus": "patrón de alzado, pendiente de correspondencia por vano"
+    }
+  ],
+  "p1Contours": [
+    {
+      "id": "P1-S1",
+      "handle": "278F8",
+      "area": 41.99999725282578,
+      "boundingWidth": 5.9999996105116224,
+      "boundingDepth": 6.999999996540737,
+      "perimeter": 25.99999921410472,
+      "status": "contorno existente; no equivale por sí solo a una envolvente térmica"
+    },
+    {
+      "id": "P1-C1",
+      "handle": "278FF",
+      "area": 82.44000266979897,
+      "boundingWidth": 12.000000389488378,
+      "boundingDepth": 7.000000016295417,
+      "perimeter": 38.00000078508151,
+      "status": "contorno existente; no equivale por sí solo a una envolvente térmica"
+    },
+    {
+      "id": "P1-T1",
+      "handle": "27902",
+      "area": 31.49999999999386,
+      "boundingWidth": 4.5,
+      "boundingDepth": 7.000000020076868,
+      "perimeter": 22.99999999999727,
+      "status": "contorno existente; no equivale por sí solo a una envolvente térmica"
+    },
+    {
+      "id": "P1-T2",
+      "handle": "27901",
+      "area": 52.4999999943044,
+      "boundingWidth": 7.500000000559112,
+      "boundingDepth": 7.000000017780849,
+      "perimeter": 28.999999998555722,
+      "status": "contorno existente; no equivale por sí solo a una envolvente térmica"
+    },
+    {
+      "id": "P1-C2",
+      "handle": "27900",
+      "area": 82.44000000359424,
+      "boundingWidth": 11.999999999536612,
+      "boundingDepth": 7.00000002374486,
+      "perimeter": 38.000000003400146,
+      "status": "contorno existente; no equivale por sí solo a una envolvente térmica"
+    },
+    {
+      "id": "P1-S2",
+      "handle": "278FA",
+      "area": 42.00000002510251,
+      "boundingWidth": 6.000000000464297,
+      "boundingDepth": 7.000000003643208,
+      "perimeter": 26.000000008212737,
+      "status": "contorno existente; no equivale por sí solo a una envolvente térmica"
+    },
+    {
+      "id": "P1-T3",
+      "handle": "278FD",
+      "area": 31.499999987427145,
+      "boundingWidth": 4.5,
+      "boundingDepth": 6.999999999068677,
+      "perimeter": 22.999999994412065,
+      "status": "contorno existente; no equivale por sí solo a una envolvente térmica"
+    },
+    {
+      "id": "P1-M1",
+      "handle": "278F9",
+      "area": 104.99999994238465,
+      "boundingWidth": 15.0,
+      "boundingDepth": 6.9999999961589765,
+      "perimeter": 43.99999999231795,
+      "status": "contorno existente; no equivale por sí solo a una envolvente térmica"
+    },
+    {
+      "id": "P1-T4",
+      "handle": "278FC",
+      "area": 31.49999999180079,
+      "boundingWidth": 4.500000000624368,
+      "boundingDepth": 6.999999998429075,
+      "perimeter": 22.999999995662165,
+      "status": "contorno existente; no equivale por sí solo a una envolvente térmica"
+    }
+  ]
+}

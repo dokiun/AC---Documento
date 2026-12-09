@@ -1,0 +1,30 @@
+﻿ID,Descripcion,Tipo de superficie,Handle DWG,Area m2,Ancho m,Fondo m
+P1-S1,"Servicios sanitarios, lado izquierdo",contorno existente,278F8,42.0000,,
+P1-C1,"Recinto con puestos de cómputo, lado izquierdo",contorno existente,278FF,82.4400,,
+P1-T1,"Núcleo con ascensor, lado izquierdo",contorno existente,27902,31.5000,,
+P1-T2,Cuartos eléctricos,contorno existente,27901,52.5000,,
+P1-C2,"Recinto con puestos de cómputo, lado derecho",contorno existente,27900,82.4400,,
+P1-S2,"Servicios sanitarios, lado derecho",contorno existente,278FA,42.0000,,
+P1-T3,"Núcleo técnico inferior, lado izquierdo",contorno existente,278FD,31.5000,,
+P1-M1,Área abierta central con mesas (sin climatizar),contorno existente,278F9,105.0000,,
+P1-T4,"Núcleo técnico inferior, lado derecho",contorno existente,278FC,31.5000,,
+P2-G1,Agrupación superior izquierda,contorno existente,26A77,295.8004,,
+P2-G2,Agrupación superior central,contorno existente,26A79,165.0000,,
+P2-G3,Agrupación superior derecha,contorno existente,26A78,303.7900,,
+P2-G4,Agrupación inferior,contorno existente,26A7A,772.5799,,
+P2-L01,Recinto con mesones de laboratorio,módulo interior delimitado,,79.6080,7.44,10.7
+P2-L02,Recinto con mesones de laboratorio,módulo interior delimitado,,79.6080,7.440000000000001,10.7
+P2-L03,Recinto con mesones de laboratorio,módulo interior delimitado,,79.6080,7.440000000000001,10.7
+P2-C1,Recinto con puestos de cómputo,módulo interior delimitado,,79.6080,7.440000000000001,10.7
+P2-C2,Recinto con puestos de cómputo,módulo interior delimitado,,79.6080,7.440000000000005,10.7
+P2-L04,Recinto con mesones de laboratorio,módulo interior delimitado,,79.6080,7.439999999999998,10.7
+P2-L05,Recinto con mesones de laboratorio,módulo interior delimitado,,79.6080,7.440000000000005,10.7
+P2-L06,Recinto con mesones de laboratorio,módulo interior delimitado,,79.6080,7.440000000000012,10.7
+P2-L07,Recinto con mesones de laboratorio,módulo interior delimitado,,79.6080,7.44,10.7
+P2-L08,Recinto con mesones de laboratorio,módulo interior delimitado,,79.6080,7.440000000000001,10.7
+P2-L09,Recinto con mesones de laboratorio,módulo interior delimitado,,79.6080,7.440000000000001,10.7
+P2-L10,Recinto con mesones de laboratorio,módulo interior delimitado,,79.6080,7.440000000000001,10.7
+P2-L11,Recinto con mesones de laboratorio,módulo interior delimitado,,79.6080,7.440000000000005,10.7
+P2-L12,Recinto con mesones de laboratorio,módulo interior delimitado,,79.6080,7.439999999999998,10.7
+P2-L13,Recinto con mesones de laboratorio,módulo interior delimitado,,79.6080,7.440000000000005,10.7
+P2-L14,Recinto con mesones de laboratorio,módulo interior delimitado,,79.6080,7.440000000000012,10.7
