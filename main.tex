@@ -2,7 +2,7 @@
 
 % Paquetes a utilizar
 \usepackage[utf8]{inputenc}
-\usepackage[spanish]{babel}
+\usepackage[spanish,es-tabla]{babel}
 \spanishplainpercent % Evita incompatibilidad de espaciado con breqn
 \usepackage{amsmath, amssymb}
 \usepackage{graphicx}
@@ -21,6 +21,9 @@
 \usepackage{bm} % Para negrita en símbolos
 \usepackage{tikz}
 \usepackage{booktabs}
+\usepackage{tabularx} % Tablas de ancho \linewidth (estilo "Excel")
+\usepackage{array}    % Mejor control de columnas en tablas
+\usepackage[table]{xcolor} % Colores en tablas
 \usepackage{stmaryrd}
 \usepackage{comment}
 \usepackage{subcaption}
@@ -118,32 +121,40 @@ El presente documento establece la base de diseño (BOD) del sistema de aire aco
 
 Para la estimación de las cargas térmicas del Módulo 1, se toman como referencia los registros históricos publicados por el IDEAM para la estación del aeropuerto Alfonso López, en Valledupar \cite{ideam_valledupar}. 
 
-\begin{figure}[H]
+\begin{figure}[h]
     \centering
     \includegraphics[width=\linewidth]{img/temperaturas.png}
     \caption{CARTAS CLIMATOLÓGICAS - MEDIAS MENSUALES \cite{ideam_valledupar}}
     \label{fig:cartas_climatologicas}
 \end{figure}
 
-\subsection{Caracterización psicrométrica del aire exterior}
-
-A partir de una temperatura de bulbo seco de $39.12\,^\circ\mathrm{C}$ y una humedad relativa del $67\,\%$, a una presión de $101.325\,\mathrm{kPa}$, (obetnidas de la figura \ref{fig:cartas_climatologicas}) se obtuvieron las propiedades psicrométricas presentadas en el Cuadro ~\ref{tab:propiedades_exteriores}.
+A partir de una temperatura de bulbo seco de $39.12\,^\circ\mathrm{C}$ y una humedad relativa del $67\,\%$, a una presión de $101.325\,\mathrm{kPa}$, (obetnidas de la figura \ref{fig:cartas_climatologicas}) se obtuvieron las propiedades psicrométricas presentadas en la Tabla~\ref{tab:propiedades_exteriores}.
 
 \begin{table}[htbp]
-    \centering
-    \begin{tabular}{lc}
+    \rowcolors{2}{black!3}{white}
+    \setlength{\arrayrulewidth}{0.6pt}
+    \arrayrulecolor{black}
+    \begin{tabularx}{\linewidth}{|>{\raggedright\arraybackslash}X|>{\raggedleft\arraybackslash}p{0.36\linewidth}|}
         \hline
-        Propiedad & Valor \\
+        \rowcolor{black!10}
+        \textbf{Propiedad} & \textbf{Valor} \\
         \hline
         Temperatura de bulbo seco & $39.12\,^\circ\mathrm{C}$ \\
+        \hline
         Temperatura de bulbo húmedo & $33.23\,^\circ\mathrm{C}$ \\
+        \hline
         Humedad relativa & $67.0\,\%$ \\
+        \hline
         Temperatura de punto de rocío & $31.8\,^\circ\mathrm{C}$ \\
+        \hline
         Razón de humedad & $0.030398\,\mathrm{kg_{agua}/kg_{aire\,seco}}$ \\
+        \hline
         Entalpía específica & $117.5264\,\mathrm{kJ/kg_{aire\,seco}}$ \\
+        \hline
         Volumen específico & $0.92790\,\mathrm{m^3/kg_{aire\,seco}}$ \\
         \hline
-    \end{tabular}
+    \end{tabularx}
+
     \caption{Propiedades del estado exterior adoptado, calculadas mediante Psychrometric Analyzer.}
     \label{tab:propiedades_exteriores}
 \end{table}
@@ -154,9 +165,9 @@ El punto de rocío de $31.8\,^\circ\mathrm{C}$ indica que puede producirse conde
 
 La temperatura de bulbo seco y la humedad relativa empleadas proceden de promedios independientes de la información climatológica de referencia de la figura \ref{fig:cartas_climatologicas}.
 
-\begin{figure}[H]
+\begin{figure}[h]
     \centering
-    \includegraphics[width=0.75\linewidth]{img/prycroapp.png}
+    \includegraphics[width=\linewidth]{img/prycroapp.png}
     \caption{PsycroApp.}
     \label{fig:PsycroApp}
 \end{figure}
@@ -167,9 +178,9 @@ El Módulo 1 de la Sede de La Paz de la Universidad Nacional de Colombia se encu
 
 Para el análisis de las cargas térmicas del sistema de aire acondicionado, se adoptan estas orientaciones como referencia para evaluar la radiación solar incidente sobre los cerramientos y las superficies acristaladas. Las fachadas este y oeste reciben exposición solar directa durante la mañana y la tarde, respectivamente.
 
-\begin{figure}[H]
+\begin{figure}[h]
     \centering
-    \includegraphics[width=0.75\linewidth]{img/imagen.png}
+    \includegraphics[width=\linewidth]{img/imagen.png}
     \caption{OpenStreetMap con Compass.}
     \label{fig:placeholder}
 \end{figure}
@@ -210,30 +221,42 @@ La Figura~\ref{fig:p1_areas} relaciona los identificadores del informe con la ge
 \begin{table}[H]
     \centering
     \small
-    \begin{tabular}{lp{7.7cm}lr}
-        \toprule
-        ID & Descripción según el dibujo & Handle DWG & Área ($\mathrm{m^2}$) \\
-        \midrule
+    \rowcolors{2}{black!3}{white}
+    \setlength{\arrayrulewidth}{0.6pt}
+    \arrayrulecolor{black}
+    \begin{tabularx}{\linewidth}{|l|X|l|r|}
+        \hline
+        \rowcolor{black!10}
+        \textbf{ID} & \textbf{Descripción según el dibujo} & \textbf{Handle DWG} & \textbf{Área ($\mathrm{m^2}$)} \\
+        \hline
         P1-S1 & Servicios sanitarios, lado izquierdo & \texttt{278F8} & 42.00 \\
+        \hline
         P1-C1 & Recinto con puestos de cómputo, lado izquierdo & \texttt{278FF} & 82.44 \\
+        \hline
         P1-T1 & Núcleo con ascensor, lado izquierdo & \texttt{27902} & 31.50 \\
+        \hline
         P1-T2 & Cuartos eléctricos & \texttt{27901} & 52.50 \\
+        \hline
         P1-C2 & Recinto con puestos de cómputo, lado derecho & \texttt{27900} & 82.44 \\
+        \hline
         P1-S2 & Servicios sanitarios, lado derecho & \texttt{278FA} & 42.00 \\
+        \hline
         P1-T3 & Núcleo técnico inferior, lado izquierdo & \texttt{278FD} & 31.50 \\
+        \hline
         P1-M1 & Área abierta central con mesas (sin climatizar) & \texttt{278F9} & 105.00 \\
+        \hline
         P1-T4 & Núcleo técnico inferior, lado derecho & \texttt{278FC} & 31.50 \\
-        \midrule
-        \multicolumn{3}{l}{Subtotal de los nueve contornos inventariados} & 500.88 \\
-        \bottomrule
-    \end{tabular}
+        \hline
+        \multicolumn{3}{|l|}{Subtotal de los nueve contornos inventariados} & 500.88 \\
+        \hline
+    \end{tabularx}
     \caption{Áreas de contornos existentes de P1, interpretando una unidad de dibujo como un metro.}
     \label{tab:p1_areas}
 \end{table}
 
 Los dos contornos con puestos de cómputo presentan una envolvente de $12.00\times7.00\,\mathrm{m}$ con un entrante de $1.50\times1.04\,\mathrm{m}$; por tanto, cada área se comprueba mediante $12.00(7.00)-1.50(1.04)=82.44\,\mathrm{m^2}$. Esta es la superficie del contorno existente, no una medición neta acabada entre todas las caras interiores.
+El subtotal de la Tabla~\ref{tab:p1_areas} \textbf{no representa el área total de P1 ni el área total a acondicionar}. No incluye toda la circulación, escaleras ni las zonas laterales abiertas con mesas. Estas últimas no presentan en esta planta un cierre continuo que permita tratarlas automáticamente como recintos climatizados.
 
-El subtotal del Cuadro~\ref{tab:p1_areas} \textbf{no representa el área total de P1 ni el área total a acondicionar}. No incluye toda la circulación, escaleras ni las zonas laterales abiertas con mesas. Estas últimas no presentan en esta planta un cierre continuo que permita tratarlas automáticamente como recintos climatizados.
 
 En particular, \textbf{P1-M1 se interpreta como un área abierta con mesas, comunicada con la circulación y sin una envolvente continua}. Sus $105.00\,\mathrm{m^2}$ corresponden a un contorno de inventario y no a una zona de aire acondicionado. Se considera un espacio sin climatización mecánica, sujeto a ventilación natural; no se le asignan caudales de suministro, retorno ni extracción mecánica por defecto. La suficiencia de la ventilación natural deberá evaluarse a partir de la apertura efectiva al exterior, la ocupación y las condiciones de uso. Si posteriormente se proyecta su cerramiento, deberán recalcularse las cargas y los requerimientos de ventilación. Los núcleos técnicos, sanitarios y cuartos eléctricos tendrán criterios de ventilación específicos, que se definirán antes de asignarlos a un sistema.
 
@@ -250,18 +273,25 @@ Los contornos originales de P2 agrupan varios recintos y parte de sus núcleos d
 
 \begin{table}[H]
     \centering
-    \begin{tabular}{lllr}
-        \toprule
-        ID & Agrupación en la lámina & Handle DWG & Área ($\mathrm{m^2}$) \\
-        \midrule
+    \rowcolors{2}{black!3}{white}
+    \setlength{\arrayrulewidth}{0.6pt}
+    \arrayrulecolor{black}
+    \begin{tabularx}{\linewidth}{|l|X|l|r|}
+        \hline
+        \rowcolor{black!10}
+        \textbf{ID} & \textbf{Agrupación en la lámina} & \textbf{Handle DWG} & \textbf{Área ($\mathrm{m^2}$)} \\
+        \hline
         P2-G1 & Superior izquierda & \texttt{26A77} & 295.80 \\
+        \hline
         P2-G2 & Superior central & \texttt{26A79} & 165.00 \\
+        \hline
         P2-G3 & Superior derecha & \texttt{26A78} & 303.79 \\
+        \hline
         P2-G4 & Inferior & \texttt{26A7A} & 772.58 \\
-        \midrule
-        \multicolumn{3}{l}{Subtotal de los cuatro contornos} & 1537.17 \\
-        \bottomrule
-    \end{tabular}
+        \hline
+        \multicolumn{3}{|l|}{Subtotal de los cuatro contornos} & 1537.17 \\
+        \hline
+    \end{tabularx}
     \caption{Superficies de agrupación de P2. No se suman a las áreas de los módulos interiores, pues se superponen con ellas.}
     \label{tab:p2_agrupaciones}
 \end{table}
@@ -282,18 +312,23 @@ El ancho de $7.44\,\mathrm{m}$ se verifica también en las parejas de módulos s
 \begin{table}[H]
     \centering
     \small
-    \begin{tabular}{p{5.6cm}crrr}
-        \toprule
-        Identificadores & Cantidad & Área unitaria & Área del grupo & Volumen del grupo \\
-        & & ($\mathrm{m^2}$) & ($\mathrm{m^2}$) & ($\mathrm{m^3}$) \\
-        \midrule
+    \rowcolors{2}{black!3}{white}
+    \setlength{\arrayrulewidth}{0.6pt}
+    \arrayrulecolor{black}
+    \begin{tabularx}{\linewidth}{|X|c|r|r|r|}
+        \hline
+        \rowcolor{black!10}
+        \textbf{Identificadores} & \textbf{Cantidad} & \textbf{Área unitaria ($\mathrm{m^2}$)} & \textbf{Área del grupo ($\mathrm{m^2}$)} & \textbf{Volumen del grupo ($\mathrm{m^3}$)} \\
+        \hline
         P2-L01 a P2-L06, fila superior & 6 & 79.608 & 477.648 & 1194.120 \\
+        \hline
         P2-C1 y P2-C2, fila superior & 2 & 79.608 & 159.216 & 398.040 \\
+        \hline
         P2-L07 a P2-L14, fila inferior & 8 & 79.608 & 636.864 & 1592.160 \\
-        \midrule
+        \hline
         Total de módulos principales & 16 & --- & 1273.728 & 3184.320 \\
-        \bottomrule
-    \end{tabular}
+        \hline
+    \end{tabularx}
     \caption{Superficie de los módulos interiores de P2 y volumen ocupado con altura libre adoptada de $2.50\,\mathrm{m}$. Se conserva precisión adicional para evitar diferencias por redondeo al sumar.}
     \label{tab:p2_modulos}
 \end{table}
@@ -332,33 +367,52 @@ La distancia entre las caras interiores de los extremos oeste y este es $75.68\,
     8(7.44)+3.40+4.50+4.50+3.40+3(0.12)=75.68\,\mathrm{m}.
 \end{equation}
 
-Cada módulo tiene un frente hacia la fachada perimetral y otro hacia la circulación central, ambos de $7.44\,\mathrm{m}$, además de dos linderos laterales de $10.70\,\mathrm{m}$. El Cuadro~\ref{tab:linderos_p2} identifica qué ambiente se encuentra al otro lado de cada lindero lateral. La expresión núcleo agrupa la estructura, los espacios técnicos y el vestíbulo correspondiente; no supone que todo ese lindero sea una sola partición uniforme.
+Cada módulo tiene un frente hacia la fachada perimetral y otro hacia la circulación central, ambos de $7.44\,\mathrm{m}$, además de dos linderos laterales de $10.70\,\mathrm{m}$. La Tabla~\ref{tab:linderos_p2} identifica qué ambiente se encuentra al otro lado de cada lindero lateral. La expresión núcleo agrupa la estructura, los espacios técnicos y el vestíbulo correspondiente; no supone que todo ese lindero sea una sola partición uniforme.
 
 \begin{table}[H]
     \centering
     \small
-    \begin{tabular}{llll}
-        \toprule
-        Módulo & Frente perimetral & Lindero oeste & Lindero este \\
-        \midrule
+    \rowcolors{2}{black!3}{white}
+    \setlength{\arrayrulewidth}{0.6pt}
+    \arrayrulecolor{black}
+    \begin{tabularx}{\linewidth}{|l|l|l|l|}
+        \hline
+        \rowcolor{black!10}
+        \textbf{Módulo} & \textbf{Frente perimetral} & \textbf{Lindero oeste} & \textbf{Lindero este} \\
+        \hline
         P2-L01 & Norte & Exterior oeste & Núcleo \\
+        \hline
         P2-L02 & Norte & Núcleo & P2-L03 \\
+        \hline
         P2-L03 & Norte & P2-L02 & Núcleo \\
+        \hline
         P2-C1 & Norte & Núcleo & P2-C2 \\
+        \hline
         P2-C2 & Norte & P2-C1 & Núcleo \\
+        \hline
         P2-L04 & Norte & Núcleo & P2-L05 \\
+        \hline
         P2-L05 & Norte & P2-L04 & Núcleo \\
+        \hline
         P2-L06 & Norte & Núcleo & Exterior este \\
+        \hline
         P2-L07 & Sur & Exterior oeste & Núcleo \\
+        \hline
         P2-L08 & Sur & Núcleo & P2-L09 \\
+        \hline
         P2-L09 & Sur & P2-L08 & Núcleo \\
+        \hline
         P2-L10 & Sur & Núcleo & P2-L11 \\
+        \hline
         P2-L11 & Sur & P2-L10 & Núcleo \\
+        \hline
         P2-L12 & Sur & Núcleo & P2-L13 \\
+        \hline
         P2-L13 & Sur & P2-L12 & Núcleo \\
+        \hline
         P2-L14 & Sur & Núcleo & Exterior este \\
-        \bottomrule
-    \end{tabular}
+        \hline
+    \end{tabularx}
     \caption{Linderos de los módulos de P2. El frente hacia la galería tiene orientación opuesta al frente perimetral.}
     \label{tab:linderos_p2}
 \end{table}
@@ -371,19 +425,24 @@ La proyección horizontal de cubierta asociada a cada módulo es $79.608\,\mathr
 
 Se localizaron dieciséis accesos a los módulos principales, uno por módulo, representados mediante el bloque \texttt{P-20}. La distancia entre los extremos de referencia del bloque es $1.80\,\mathrm{m}$; este ancho es de representación del vano y no una certificación de paso libre. El bloque de alzado \texttt{PUERTA LABS ALZADO} mide $1.80\times2.15\,\mathrm{m}$. Su altura de $2.15\,\mathrm{m}$ se registra como patrón de referencia y debe confirmarse su correspondencia con cada acceso antes de utilizar un área de puerta de $3.87\,\mathrm{m^2}$ en las cargas.
 
-El dibujo también contiene líneas de vidrio en los dos frentes largos de los recintos: hacia la fachada perimetral y hacia la galería central. Se midió la longitud de los segmentos de la capa \texttt{A\_VENT\_VIDR}, recortándolos por los límites laterales de cada módulo y eliminando duplicados. Estas longitudes se presentan en el Cuadro~\ref{tab:vidrio_lineal}; representan vidrio dibujado en planta, sin incluir el ancho de los perfiles, y \textbf{no son áreas de ventana}.
+El dibujo también contiene líneas de vidrio en los dos frentes largos de los recintos: hacia la fachada perimetral y hacia la galería central. Se midió la longitud de los segmentos de la capa \texttt{A\_VENT\_VIDR}, recortándolos por los límites laterales de cada módulo y eliminando duplicados. Estas longitudes se presentan en la Tabla~\ref{tab:vidrio_lineal}; representan vidrio dibujado en planta, sin incluir el ancho de los perfiles, y \textbf{no son áreas de ventana}.
 
 \begin{table}[H]
     \centering
     \small
-    \begin{tabular}{p{7.8cm}rr}
-        \toprule
-        Módulos & Vidrio perimetral (m) & Vidrio a galería (m) \\
-        \midrule
+    \rowcolors{2}{black!3}{white}
+    \setlength{\arrayrulewidth}{0.6pt}
+    \arrayrulecolor{black}
+    \begin{tabularx}{\linewidth}{|X|r|r|}
+        \hline
+        \rowcolor{black!10}
+        \textbf{Módulos} & \textbf{Vidrio perimetral (m)} & \textbf{Vidrio a galería (m)} \\
+        \hline
         P2-L01, P2-L06, P2-L07 y P2-L14 & 7.11 & 7.08 \\
+        \hline
         P2-L02 a P2-L05; P2-C1 y P2-C2; P2-L08 a P2-L13 & 7.17 & 7.14 \\
-        \bottomrule
-    \end{tabular}
+        \hline
+    \end{tabularx}
     \caption{Longitud neta de líneas de vidrio por módulo, medida en planta. El ancho nominal completo de cada frente es $7.44\,\mathrm{m}$.}
     \label{tab:vidrio_lineal}
 \end{table}
@@ -403,18 +462,23 @@ El corte permite identificar una zona abierta inferior a $-1.40\,\mathrm{m}$, un
     \label{fig:geometria_corte}
 \end{figure}
 
-Se mantienen las alturas nominales de $3.50$ y $4.30\,\mathrm{m}$ y el cielo raso a $2.50\,\mathrm{m}$ definidos para el diseño. No obstante, las diferencias nominales de $1.00$ y $1.80\,\mathrm{m}$ no son espacios libres garantizados. En el corte de referencia se representan espesores de $0.17\,\mathrm{m}$ en el entrepiso y $0.35\,\mathrm{m}$ en la cubierta, además de vigas que descienden respecto de las losas. Tomando P1 en el datum $0.00\,\mathrm{m}$ únicamente para esta comparación, resultan las reservas locales del Cuadro~\ref{tab:reservas_corte}.
+Se mantienen las alturas nominales de $3.50$ y $4.30\,\mathrm{m}$ y el cielo raso a $2.50\,\mathrm{m}$ definidos para el diseño. No obstante, las diferencias nominales de $1.00$ y $1.80\,\mathrm{m}$ no son espacios libres garantizados. En el corte de referencia se representan espesores de $0.17\,\mathrm{m}$ en el entrepiso y $0.35\,\mathrm{m}$ en la cubierta, además de vigas que descienden respecto de las losas. Tomando P1 en el datum $0.00\,\mathrm{m}$ únicamente para esta comparación, resultan las reservas locales de la Tabla~\ref{tab:reservas_corte}.
 
 \begin{table}[H]
     \centering
-    \begin{tabular}{lrrr}
-        \toprule
-        Nivel & Reserva nominal (m) & Hasta intradós de losa (m) & Hasta intradós de viga (m) \\
-        \midrule
+    \rowcolors{2}{black!3}{white}
+    \setlength{\arrayrulewidth}{0.6pt}
+    \arrayrulecolor{black}
+    \begin{tabularx}{\linewidth}{|l|r|r|r|}
+        \hline
+        \rowcolor{black!10}
+        \textbf{Nivel} & \textbf{Reserva nominal (m)} & \textbf{Hasta intradós de losa (m)} & \textbf{Hasta intradós de viga (m)} \\
+        \hline
         P1, con piso en datum 0.00 & 1.00 & 0.83 & 0.43 \\
+        \hline
         P2, con piso en +3.50 & 1.80 & 1.45 & 1.05 \\
-        \bottomrule
-    \end{tabular}
+        \hline
+    \end{tabularx}
     \caption{Reservas verticales locales obtenidas del corte, pendientes de coordinación con los recintos y la estructura de la planta prioritaria. No constituyen gálibos mínimos de todo el recorrido.}
     \label{tab:reservas_corte}
 \end{table}
@@ -434,18 +498,23 @@ La caracterización del Módulo 1 distingue la geometría adoptada de las soluci
 
 \subsection{Alturas y espacio para instalaciones}
 
-Se conservan las alturas de $3.50\,\mathrm{m}$ para el primer piso y $4.30\,\mathrm{m}$ para el segundo. En ambos niveles se adopta un cielo raso suspendido a $2.50\,\mathrm{m}$ sobre el piso terminado. El Cuadro~\ref{tab:alturas_edificio} presenta las diferencias geométricas correspondientes.
+Se conservan las alturas de $3.50\,\mathrm{m}$ para el primer piso y $4.30\,\mathrm{m}$ para el segundo. En ambos niveles se adopta un cielo raso suspendido a $2.50\,\mathrm{m}$ sobre el piso terminado. La Tabla~\ref{tab:alturas_edificio} presenta las diferencias geométricas correspondientes.
 
 \begin{table}[H]
     \centering
-    \begin{tabular}{lccc}
-        \toprule
-        Nivel & Altura adoptada & Altura libre & Diferencia nominal \\
-        \midrule
+    \rowcolors{2}{black!3}{white}
+    \setlength{\arrayrulewidth}{0.6pt}
+    \arrayrulecolor{black}
+    \begin{tabularx}{\linewidth}{|l|c|c|c|}
+        \hline
+        \rowcolor{black!10}
+        \textbf{Nivel} & \textbf{Altura adoptada} & \textbf{Altura libre} & \textbf{Diferencia nominal} \\
+        \hline
         Piso 1 & $3.50\,\mathrm{m}$ & $2.50\,\mathrm{m}$ & $1.00\,\mathrm{m}$ \\
+        \hline
         Piso 2 & $4.30\,\mathrm{m}$ & $2.50\,\mathrm{m}$ & $1.80\,\mathrm{m}$ \\
-        \bottomrule
-    \end{tabular}
+        \hline
+    \end{tabularx}
     \caption{Alturas adoptadas y reserva geométrica sobre el cielo raso.}
     \label{tab:alturas_edificio}
 \end{table}
