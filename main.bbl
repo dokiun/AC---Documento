@@ -29,13 +29,6 @@
   \url{https://bart.ideam.gov.co/cliciu/valledu/tabla.htm}
 \BIBentrySTDinterwordspacing
 
-\bibitem{dwg_modulo_lapaz}
-``Labs la paz mÓdulo 1.50m: plano arquitectónico en formato dwg,'' Archivo
-  digital suministrado para el proyecto académico, autoría y revisión
-  arquitectónica por confirmar. Contiene plantas rotuladas con cotas de
-  referencia -1.40 m y +3.50 m. Consulta y medición geométrica: 9 de
-  diciembre de 2026.
-
 \bibitem{doe_cool_roofs}
 \BIBentryALTinterwordspacing
 {U.S. Department of Energy}, ``Guide to cool roofs,'' criterios de reflectancia
@@ -43,11 +36,11 @@
   \url{https://www.energy.gov/sites/prod/files/guide_to_cool_roofs.pdf}
 \BIBentrySTDinterwordspacing
 
-\bibitem{doe_windows}
-\BIBentryALTinterwordspacing
-------, ``Guide to energy-efficient windows,'' propiedades termicas y solares
-  del acristalamiento. [Online]. Available:
-  \url{https://www.energy.gov/sites/default/files/guide_to_energy_efficient_windows.pdf}
-\BIBentrySTDinterwordspacing
+\bibitem{dwg_modulo_lapaz}
+``Labs la paz mÓdulo 1.50m: plano arquitectónico en formato dwg,'' Archivo
+  digital suministrado para el proyecto académico, autoría y revisión
+  arquitectónica por confirmar. Contiene plantas rotuladas con cotas de
+  referencia -1.40 m y +3.50 m. Consulta y medición geométrica: 9 de
+  diciembre de 2026.
 
 \end{thebibliography}
