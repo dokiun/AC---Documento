@@ -1,0 +1,646 @@
+[
+  {
+    "plano": "ductos_p2",
+    "tramo": "S1-N-O",
+    "color": "#1666c1",
+    "puntos_m": [
+      [
+        27,
+        -2.2
+      ],
+      [
+        27,
+        2
+      ],
+      [
+        3.7,
+        2
+      ]
+    ],
+    "longitud_horizontal_m": 27.5
+  },
+  {
+    "plano": "ductos_p2",
+    "tramo": "S1-N-E",
+    "color": "#1666c1",
+    "puntos_m": [
+      [
+        27,
+        2
+      ],
+      [
+        72,
+        2
+      ]
+    ],
+    "longitud_horizontal_m": 45
+  },
+  {
+    "plano": "ductos_p2",
+    "tramo": "S1-S-central",
+    "color": "#1666c1",
+    "puntos_m": [
+      [
+        27,
+        -2.2
+      ],
+      [
+        37.8,
+        -2.2
+      ],
+      [
+        37.8,
+        31.6
+      ]
+    ],
+    "longitud_horizontal_m": 44.6
+  },
+  {
+    "plano": "ductos_p2",
+    "tramo": "R1-N",
+    "color": "#ad3d90",
+    "puntos_m": [
+      [
+        3.7,
+        7.7
+      ],
+      [
+        72,
+        7.7
+      ]
+    ],
+    "longitud_horizontal_m": 68.3
+  },
+  {
+    "plano": "ductos_p2",
+    "tramo": "R1-S",
+    "color": "#ad3d90",
+    "puntos_m": [
+      [
+        3.7,
+        25.4
+      ],
+      [
+        72,
+        25.4
+      ]
+    ],
+    "longitud_horizontal_m": 68.3
+  },
+  {
+    "plano": "ductos_p2",
+    "tramo": "R1-S-central",
+    "color": "#ad3d90",
+    "puntos_m": [
+      [
+        24.5,
+        -3.7
+      ],
+      [
+        39.8,
+        -3.7
+      ],
+      [
+        39.8,
+        25.4
+      ]
+    ],
+    "longitud_horizontal_m": 44.4
+  },
+  {
+    "plano": "ductos_p2",
+    "tramo": "R1-N-conexion",
+    "color": "#ad3d90",
+    "puntos_m": [
+      [
+        3.7,
+        7.7
+      ],
+      [
+        39.8,
+        7.7
+      ],
+      [
+        39.8,
+        -3.7
+      ],
+      [
+        24.5,
+        -3.7
+      ]
+    ],
+    "longitud_horizontal_m": 62.8
+  },
+  {
+    "plano": "ductos_p2",
+    "tramo": "E1-N",
+    "color": "#d46a17",
+    "puntos_m": [
+      [
+        3.7,
+        9.3
+      ],
+      [
+        72,
+        9.3
+      ]
+    ],
+    "longitud_horizontal_m": 68.3
+  },
+  {
+    "plano": "ductos_p2",
+    "tramo": "E1-S",
+    "color": "#d46a17",
+    "puntos_m": [
+      [
+        3.7,
+        24
+      ],
+      [
+        72,
+        24
+      ]
+    ],
+    "longitud_horizontal_m": 68.3
+  },
+  {
+    "plano": "ductos_p2",
+    "tramo": "S-P2-L01",
+    "color": "#1666c1",
+    "puntos_m": [
+      [
+        3.72,
+        2
+      ],
+      [
+        3.72,
+        4.5
+      ]
+    ],
+    "longitud_horizontal_m": 2.5
+  },
+  {
+    "plano": "ductos_p2",
+    "tramo": "S-P2-L02",
+    "color": "#1666c1",
+    "puntos_m": [
+      [
+        14.56,
+        2
+      ],
+      [
+        14.56,
+        4.5
+      ]
+    ],
+    "longitud_horizontal_m": 2.5
+  },
+  {
+    "plano": "ductos_p2",
+    "tramo": "S-P2-L03",
+    "color": "#1666c1",
+    "puntos_m": [
+      [
+        22.119999999999997,
+        2
+      ],
+      [
+        22.119999999999997,
+        4.5
+      ]
+    ],
+    "longitud_horizontal_m": 2.5
+  },
+  {
+    "plano": "ductos_p2",
+    "tramo": "S-P2-L04",
+    "color": "#1666c1",
+    "puntos_m": [
+      [
+        53.56,
+        2
+      ],
+      [
+        53.56,
+        4.5
+      ]
+    ],
+    "longitud_horizontal_m": 2.5
+  },
+  {
+    "plano": "ductos_p2",
+    "tramo": "S-P2-L05",
+    "color": "#1666c1",
+    "puntos_m": [
+      [
+        61.120000000000005,
+        2
+      ],
+      [
+        61.120000000000005,
+        4.5
+      ]
+    ],
+    "longitud_horizontal_m": 2.5
+  },
+  {
+    "plano": "ductos_p2",
+    "tramo": "S-P2-L06",
+    "color": "#1666c1",
+    "puntos_m": [
+      [
+        71.96000000000001,
+        2
+      ],
+      [
+        71.96000000000001,
+        4.5
+      ]
+    ],
+    "longitud_horizontal_m": 2.5
+  },
+  {
+    "plano": "ductos_p2",
+    "tramo": "S-P2-L07",
+    "color": "#1666c1",
+    "puntos_m": [
+      [
+        3.72,
+        31.6
+      ],
+      [
+        3.72,
+        29.2
+      ]
+    ],
+    "longitud_horizontal_m": 2.4
+  },
+  {
+    "plano": "ductos_p2",
+    "tramo": "S-P2-L08",
+    "color": "#1666c1",
+    "puntos_m": [
+      [
+        14.56,
+        31.6
+      ],
+      [
+        14.56,
+        29.2
+      ]
+    ],
+    "longitud_horizontal_m": 2.4
+  },
+  {
+    "plano": "ductos_p2",
+    "tramo": "S-P2-L09",
+    "color": "#1666c1",
+    "puntos_m": [
+      [
+        22.119999999999997,
+        31.6
+      ],
+      [
+        22.119999999999997,
+        29.2
+      ]
+    ],
+    "longitud_horizontal_m": 2.4
+  },
+  {
+    "plano": "ductos_p2",
+    "tramo": "S-P2-L10",
+    "color": "#1666c1",
+    "puntos_m": [
+      [
+        34.06,
+        31.6
+      ],
+      [
+        34.06,
+        29.2
+      ]
+    ],
+    "longitud_horizontal_m": 2.4
+  },
+  {
+    "plano": "ductos_p2",
+    "tramo": "S-P2-L11",
+    "color": "#1666c1",
+    "puntos_m": [
+      [
+        41.620000000000005,
+        31.6
+      ],
+      [
+        41.620000000000005,
+        29.2
+      ]
+    ],
+    "longitud_horizontal_m": 2.4
+  },
+  {
+    "plano": "ductos_p2",
+    "tramo": "S-P2-L12",
+    "color": "#1666c1",
+    "puntos_m": [
+      [
+        53.56,
+        31.6
+      ],
+      [
+        53.56,
+        29.2
+      ]
+    ],
+    "longitud_horizontal_m": 2.4
+  },
+  {
+    "plano": "ductos_p2",
+    "tramo": "S-P2-L13",
+    "color": "#1666c1",
+    "puntos_m": [
+      [
+        61.120000000000005,
+        31.6
+      ],
+      [
+        61.120000000000005,
+        29.2
+      ]
+    ],
+    "longitud_horizontal_m": 2.4
+  },
+  {
+    "plano": "ductos_p2",
+    "tramo": "S-P2-L14",
+    "color": "#1666c1",
+    "puntos_m": [
+      [
+        71.96000000000001,
+        31.6
+      ],
+      [
+        71.96000000000001,
+        29.2
+      ]
+    ],
+    "longitud_horizontal_m": 2.4
+  },
+  {
+    "plano": "ductos_p2",
+    "tramo": "S2-P2",
+    "color": "#168a68",
+    "puntos_m": [
+      [
+        32.5,
+        -2.2
+      ],
+      [
+        32.5,
+        3.7
+      ],
+      [
+        42,
+        3.7
+      ]
+    ],
+    "longitud_horizontal_m": 15.4
+  },
+  {
+    "plano": "ductos_p2",
+    "tramo": "R2-P2",
+    "color": "#ad3d90",
+    "puntos_m": [
+      [
+        34.5,
+        -2.2
+      ],
+      [
+        34.5,
+        5.1
+      ],
+      [
+        43,
+        5.1
+      ]
+    ],
+    "longitud_horizontal_m": 15.8
+  },
+  {
+    "plano": "ductos_p2",
+    "tramo": "S2-B1",
+    "color": "#168a68",
+    "puntos_m": [
+      [
+        32.5,
+        3.7
+      ],
+      [
+        28.8,
+        3.7
+      ],
+      [
+        28.8,
+        10
+      ]
+    ],
+    "longitud_horizontal_m": 10.0
+  },
+  {
+    "plano": "ductos_p2",
+    "tramo": "R2-B1",
+    "color": "#ad3d90",
+    "puntos_m": [
+      [
+        43,
+        5.1
+      ],
+      [
+        29.4,
+        5.1
+      ],
+      [
+        29.4,
+        10
+      ]
+    ],
+    "longitud_horizontal_m": 18.5
+  },
+  {
+    "plano": "ductos_p2",
+    "tramo": "S2-B2",
+    "color": "#168a68",
+    "puntos_m": [
+      [
+        32.5,
+        3.7
+      ],
+      [
+        47,
+        3.7
+      ],
+      [
+        47,
+        10
+      ]
+    ],
+    "longitud_horizontal_m": 20.8
+  },
+  {
+    "plano": "ductos_p2",
+    "tramo": "R2-B2",
+    "color": "#ad3d90",
+    "puntos_m": [
+      [
+        43,
+        5.1
+      ],
+      [
+        47.6,
+        5.1
+      ],
+      [
+        47.6,
+        10
+      ]
+    ],
+    "longitud_horizontal_m": 9.5
+  },
+  {
+    "plano": "ductos_p1",
+    "tramo": "S2-P1-C1",
+    "color": "#168a68",
+    "puntos_m": [
+      [
+        28.8,
+        10
+      ],
+      [
+        28.8,
+        6.2
+      ],
+      [
+        19.84,
+        6.2
+      ]
+    ],
+    "longitud_horizontal_m": 12.76
+  },
+  {
+    "plano": "ductos_p1",
+    "tramo": "R2-P1-C1",
+    "color": "#ad3d90",
+    "puntos_m": [
+      [
+        19.84,
+        7.6
+      ],
+      [
+        29.400000000000002,
+        7.6
+      ],
+      [
+        29.400000000000002,
+        10
+      ]
+    ],
+    "longitud_horizontal_m": 11.96
+  },
+  {
+    "plano": "ductos_p1",
+    "tramo": "S2-P1-C2",
+    "color": "#168a68",
+    "puntos_m": [
+      [
+        47,
+        10
+      ],
+      [
+        47,
+        6.2
+      ],
+      [
+        55.84,
+        6.2
+      ]
+    ],
+    "longitud_horizontal_m": 12.64
+  },
+  {
+    "plano": "ductos_p1",
+    "tramo": "R2-P1-C2",
+    "color": "#ad3d90",
+    "puntos_m": [
+      [
+        55.84,
+        7.6
+      ],
+      [
+        47.6,
+        7.6
+      ],
+      [
+        47.6,
+        10
+      ]
+    ],
+    "longitud_horizontal_m": 10.64
+  },
+  {
+    "plano": "ductos_p1",
+    "tramo": "EX-S1",
+    "color": "#d46a17",
+    "puntos_m": [
+      [
+        10.84,
+        5
+      ],
+      [
+        10.84,
+        1
+      ],
+      [
+        10.84,
+        -2
+      ]
+    ],
+    "longitud_horizontal_m": 7.0
+  },
+  {
+    "plano": "ductos_p1",
+    "tramo": "EX-S2",
+    "color": "#d46a17",
+    "puntos_m": [
+      [
+        64.84,
+        5
+      ],
+      [
+        64.84,
+        1
+      ],
+      [
+        64.84,
+        -2
+      ]
+    ],
+    "longitud_horizontal_m": 7.0
+  },
+  {
+    "plano": "ductos_p2",
+    "tramo": "S1-S-troncal",
+    "color": "#1666c1",
+    "puntos_m": [
+      [
+        3.7,
+        31.6
+      ],
+      [
+        72,
+        31.6
+      ]
+    ],
+    "longitud_horizontal_m": 68.3
+  }
+]

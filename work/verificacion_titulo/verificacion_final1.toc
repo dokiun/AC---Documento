@@ -1,0 +1,78 @@
+\babel@toc {spanish}{}\relax 
+\contentsline {part}{I\hspace {1em}Bases de diseño (BOD)}{4}{part.1}%
+\contentsline {section}{\numberline {1}Introducción}{4}{section.1}%
+\contentsline {section}{\numberline {2}Condiciones de temperatura}{4}{section.2}%
+\contentsline {subsection}{\numberline {2.1}Condiciones interiores de confort térmico}{5}{subsection.2.1}%
+\contentsline {subsubsection}{\numberline {2.1.1}Escenario de diseño y método}{5}{subsubsection.2.1.1}%
+\contentsline {subsubsection}{\numberline {2.1.2}Resultado y temperatura adoptada}{6}{subsubsection.2.1.2}%
+\contentsline {section}{\numberline {3}Orientación del edificio}{7}{section.3}%
+\contentsline {section}{\numberline {4}Características del edificio y criterios constructivos}{8}{section.4}%
+\contentsline {subsection}{\numberline {4.1}Alturas y espacio para instalaciones}{8}{subsection.4.1}%
+\contentsline {subsection}{\numberline {4.2}Divisiones interiores}{8}{subsection.4.2}%
+\contentsline {subsection}{\numberline {4.3}Muros exteriores}{8}{subsection.4.3}%
+\contentsline {subsection}{\numberline {4.4}Ventanas y protección solar}{8}{subsection.4.4}%
+\contentsline {subsection}{\numberline {4.5}Cubierta}{8}{subsection.4.5}%
+\contentsline {subsection}{\numberline {4.6}Iluminación y carga interna}{9}{subsection.4.6}%
+\contentsline {section}{\numberline {5}Áreas y espacios}{9}{section.5}%
+\contentsline {subsection}{\numberline {5.1}Escala y procedimiento de medición}{9}{subsection.5.1}%
+\contentsline {subsection}{\numberline {5.2}Planta P1: inventario de contornos existentes}{9}{subsection.5.2}%
+\contentsline {subsection}{\numberline {5.3}Planta P2: agrupaciones y módulos interiores}{9}{subsection.5.3}%
+\contentsline {subsection}{\numberline {5.4}Aplicación al modelo de cargas}{10}{subsection.5.4}%
+\contentsline {section}{\numberline {6}Base geométrica para el modelo térmico}{10}{section.6}%
+\contentsline {subsection}{\numberline {6.1}Criterios de referencia adoptados}{10}{subsection.6.1}%
+\contentsline {subsection}{\numberline {6.2}Dimensiones y linderos de los módulos de P2}{10}{subsection.6.2}%
+\contentsline {subsection}{\numberline {6.3}Puertas y trazado de acristalamientos}{10}{subsection.6.3}%
+\contentsline {subsection}{\numberline {6.4}Niveles, losas y reserva vertical para instalaciones}{12}{subsection.6.4}%
+\contentsline {section}{\numberline {7}Criterios de diseño del sistema}{14}{section.7}%
+\contentsline {part}{II\hspace {1em}Memoria de cálculo}{17}{part.2}%
+\contentsline {section}{\numberline {8}Cálculo de cargas térmicas en CHVAC}{17}{section.8}%
+\contentsline {subsection}{\numberline {8.1}Configuración general de cargas internas y período de cálculo}{17}{subsection.8.1}%
+\contentsline {subsection}{\numberline {8.2}Configuración de condiciones de diseño en CHVAC}{18}{subsection.8.2}%
+\contentsline {subsection}{\numberline {8.3}Perfiles horarios de operación en CHVAC}{19}{subsection.8.3}%
+\contentsline {subsection}{\numberline {8.4}Master Data: definición de cubierta (Roofs)}{19}{subsection.8.4}%
+\contentsline {subsubsection}{\numberline {8.4.1}Transmitancia térmica de la cubierta}{19}{subsubsection.8.4.1}%
+\contentsline {subsubsection}{\numberline {8.4.2}Parámetros ingresados en CHVAC}{20}{subsubsection.8.4.2}%
+\contentsline {subsection}{\numberline {8.5}Master Data: definición de muros exteriores (Walls)}{20}{subsection.8.5}%
+\contentsline {subsubsection}{\numberline {8.5.1}Transmitancia y equivalencia térmica}{20}{subsubsection.8.5.1}%
+\contentsline {subsection}{\numberline {8.6}Master Data: definición de ventanas (Glass)}{21}{subsection.8.6}%
+\contentsline {subsection}{\numberline {8.7}Master Data: definición de divisiones interiores (Partitions)}{22}{subsection.8.7}%
+\contentsline {subsection}{\numberline {8.8}Master Data: sombreado exterior (Shading)}{22}{subsection.8.8}%
+\contentsline {subsubsection}{\numberline {8.8.1}Resumen Master Data}{24}{subsubsection.8.8.1}%
+\contentsline {subsection}{\numberline {8.9}Cargas de equipos para la definición de zonas}{24}{subsection.8.9}%
+\contentsline {subsubsection}{\numberline {8.9.1}Salas de cómputo: ThinkCentre neo}{24}{subsubsection.8.9.1}%
+\contentsline {subsubsection}{\numberline {8.9.2}Asignación común para los laboratorios docentes}{25}{subsubsection.8.9.2}%
+\contentsline {subsection}{\numberline {8.10}Zones: configuración de recintos}{26}{subsection.8.10}%
+\contentsline {subsubsection}{\numberline {8.10.1}Zona 1: P2-L01, laboratorio docente}{26}{subsubsection.8.10.1}%
+\contentsline {paragraph}{Miscellaneous.}{27}{figure.caption.36}%
+\contentsline {subsubsection}{\numberline {8.10.2}Zona 4: P2-C1, sala de cómputo}{27}{subsubsection.8.10.2}%
+\contentsline {subsection}{\numberline {8.11}Air Handler Data: manejadores de aire}{28}{subsection.8.11}%
+\contentsline {subsubsection}{\numberline {8.11.1}UTA-01: Laboratorios P2}{28}{subsubsection.8.11.1}%
+\contentsline {subsection}{\numberline {8.12}Resultados del cálculo y consideración del sombreado}{28}{subsection.8.12}%
+\contentsline {subsubsection}{\numberline {8.12.1}Balance final adoptado}{29}{subsubsection.8.12.1}%
+\contentsline {subsection}{\numberline {8.13}Conclusiones del cálculo térmico}{30}{subsection.8.13}%
+\contentsline {section}{\numberline {9}Dimensionamiento de conductos y pérdidas de presión}{31}{section.9}%
+\contentsline {subsection}{\numberline {9.1}Datos de cálculo y selección de secciones}{31}{subsection.9.1}%
+\contentsline {subsection}{\numberline {9.2}Comprobación del troncal S1-00 con McQuay DuctSizer}{32}{subsection.9.2}%
+\contentsline {subsection}{\numberline {9.3}Accesorios y terminales considerados}{33}{subsection.9.3}%
+\contentsline {subsection}{\numberline {9.4}Caminos críticos y presión de los ventiladores}{34}{subsection.9.4}%
+\contentsline {section}{\numberline {10}Difusores, rejillas y puntos de extracción}{35}{section.10}%
+\contentsline {subsection}{\numberline {10.1}Reparto de aire por recinto}{35}{subsection.10.1}%
+\contentsline {subsection}{\numberline {10.2}Tamaño, alcance, presión y ruido de terminales}{40}{subsection.10.2}%
+\contentsline {section}{\numberline {11}Criterios y método de verificación acústica (Noise Criteria)}{40}{section.11}%
+\contentsline {subsection}{\numberline {11.1}Comprobación acústica de la red diseñada}{40}{subsection.11.1}%
+\contentsline {part}{III\hspace {1em}Solución diseñada}{42}{part.3}%
+\contentsline {section}{\numberline {12}Distribución de aire: ubicación de UTAs y recorrido de ductos}{42}{section.12}%
+\contentsline {subsection}{\numberline {12.1}Ubicación de los manejadores y criterio de instalación}{42}{subsection.12.1}%
+\contentsline {subsection}{\numberline {12.2}Redes de P2}{42}{subsection.12.2}%
+\contentsline {subsection}{\numberline {12.3}Bajantes y distribución en P1}{43}{subsection.12.3}%
+\contentsline {subsection}{\numberline {12.4}Caudales de referencia y alcance del trazado}{44}{subsection.12.4}%
+\contentsline {section}{\numberline {13}Selección comercial de equipos y componentes}{45}{section.13}%
+\contentsline {subsection}{\numberline {13.1}Manejadoras, producción de agua fría y extracción}{45}{subsection.13.1}%
+\contentsline {subsection}{\numberline {13.2}Terminales comerciales y fabricación de ductos}{46}{subsection.13.2}%
+\contentsline {section}{\numberline {14}Sistema de control de ventilación y aire acondicionado}{46}{section.14}%
+\contentsline {subsection}{\numberline {14.1}Puntos de control y consignas}{47}{subsection.14.1}%
+\contentsline {subsection}{\numberline {14.2}Secuencia de operación}{47}{subsection.14.2}%
+\contentsline {part}{IV\hspace {1em}Anexos}{52}{part.4}%
+\contentsline {section}{\numberline {A}Reporte 1: cálculo inicial sin sombreado exterior}{52}{appendix.A}%
+\contentsline {section}{\numberline {B}Reporte 2: cálculo final adoptado con Shading}{67}{appendix.B}%
+\contentsline {section}{\numberline {C}Memoria de dimensionamiento y pérdidas de ductos}{83}{appendix.C}%
