@@ -152,4 +152,56 @@
   \url{https://bdd.pseau.org/outils/ouvrages/oms_oms_oms_oms_modern_energy_services_for_health_facilities_in_resource_constrained_settings_2014.pdf}
 \BIBentrySTDinterwordspacing
 
+\bibitem{ashrae_duct_design_2017}
+\BIBentryALTinterwordspacing
+{ASHRAE}, ``2017 ashrae handbook---fundamentals, si: Chapter 21, duct design,''
+  2017, consulta: 12 de diciembre de 2026. Fundamentos de fricción y pérdidas
+  dinámicas de redes de aire. [Online]. Available:
+  \url{https://handbook.ashrae.org/Handbooks/F17/SI/f17_ch21/f17_ch21_si.aspx}
+\BIBentrySTDinterwordspacing
+
+\bibitem{ashrae_fitting_2021}
+\BIBentryALTinterwordspacing
+------, ``Principles of heating, ventilating, and air conditioning, ninth
+  edition: Fitting loss coefficients, online supplemental material,'' 2021,
+  consulta: 12 de diciembre de 2026. La selección de coeficientes exige
+  geometría y sección de referencia; los K empleados en esta memoria son
+  hipótesis de diseño. [Online]. Available:
+  \url{https://xp20.ashrae.org/SupplementalFiles/PHVAC9/Fitting_Loss_Coefficients.pdf}
+\BIBentrySTDinterwordspacing
+
+\bibitem{price_scd_catalogo}
+\BIBentryALTinterwordspacing
+{Price Industries}, ``Scd square cone diffuser: Catalog and performance data,''
+  tabla de difusión horizontal, presión total y NC para cuello de 10
+  pulgadas. Consulta: 12 de diciembre de 2026. [Online]. Available:
+  \url{https://priceindustries.com/wp-content/uploads/Assets/literature/catalogs/catalog-pages/section%20c/scd-square-cone-diffuser-catalog.pdf}
+\BIBentrySTDinterwordspacing
+
+\bibitem{price_80_catalogo}
+\BIBentryALTinterwordspacing
+------, ``80 egg crate return grille: Performance data, metric,'' caudales,
+  presión estática negativa y NC de rejillas de retorno. Consulta: 12 de
+  diciembre de 2026. [Online]. Available:
+  \url{https://priceindustries.com/wp-content/uploads/Assets/literature/catalogs/performance-data/section%20d/80-egg-crate-return-grille-performance-data-metric.pdf}
+\BIBentrySTDinterwordspacing
+
+\bibitem{ashrae_educational_acoustics}
+\BIBentryALTinterwordspacing
+{ASHRAE}, ``2019 ashrae handbook---hvac applications, si: Chapter 8,
+  educational facilities,'' 2019, tabla 8: criterios NC/RC para aulas y
+  laboratorios de ciencias. Consulta: 12 de diciembre de 2026. [Online].
+  Available:
+  \url{https://handbook.ashrae.org/handbooks/A19/SI/a19_ch08/A19_ch08_si.aspx}
+\BIBentrySTDinterwordspacing
+
+\bibitem{ashrae_noise_control}
+\BIBentryALTinterwordspacing
+------, ``2023 ashrae handbook---hvac applications: Chapter 49, noise and
+  vibration control,'' 2023, método de comparación por bandas de octava y
+  control de ruido HVAC. Consulta: 12 de diciembre de 2026. [Online].
+  Available:
+  \url{https://handbook.ashrae.org/Handbooks/A23/IP/A23_Ch49/a23_ch49_ip.aspx}
+\BIBentrySTDinterwordspacing
+
 \end{thebibliography}
