@@ -149,7 +149,7 @@ La temperatura de bulbo seco y la humedad relativa empleadas proceden de promedi
         \vspace{0pt}
         \centering
         \includegraphics[width=\linewidth]{img/prycroapp.png}
-        \caption{PsycroApp.}
+        \caption{Psychrometric Analyzer.}
         \label{fig:PsycroApp}
     \end{minipage}
     \hfill
@@ -192,7 +192,7 @@ Para determinar la temperatura interior del laboratorio se utiliza el modelo de 
 
 \subsubsection{Escenario de diseño y método}
 
-Se adopta como escenario preliminar una práctica docente con trabajo ligero de pie frente a mesones. Los valores de actividad y vestimenta de la Tabla~\ref{tab:entradas_pmv} son hipótesis de diseño, pendientes de confirmar al definir los usos de los recintos; no corresponden a mediciones de ocupantes. El aislamiento de la bata se considera dentro del conjunto de ropa, sin asignar un valor universal a cualquier bata o equipo de protección.
+Se adopta como escenario preliminar una práctica docente con trabajo ligero de pie frente a mesones. Los valores de actividad y vestimenta de la Tabla~\ref{tab:entradas_pmv} son hipótesis de diseño. El aislamiento de la bata se considera dentro del conjunto de ropa.
 
 \begin{table}[H]
 \centering
@@ -205,20 +205,20 @@ Actividad metabólica $M$ & $1.40\,\mathrm{met}$ & Trabajo ligero de pie; $1\,\m
 \hline
 Vestimenta $I_{cl}$ & $0.70\,\mathrm{clo}$ & Conjunto estimado de ropa ligera, calzado cerrado y bata; $1\,\mathrm{clo}=0.155\,\mathrm{m^2 K/W}$. \\
 \hline
-Velocidad media del aire $v$ & $0.10\,\mathrm{m/s}$ & Valor previsto en la zona ocupada, por verificar al distribuir el aire. \\
+Velocidad media del aire $v$ & $0.10\,\mathrm{m/s}$ & Valor previsto en la zona ocupada. \\
 \hline
-Humedad relativa & $50\,\%$ & Objetivo de diseño para el cálculo; no se presenta como exigencia única de ASHRAE 55. \\
+Humedad relativa & $50\,\%$ & Objetivo de diseño para el cálculo según ASHRAE 55. \\
 \hline
 Temperatura radiante media $t_r$ & $t_r=t_a$ & Entorno uniforme sin exposición solar directa sobre el ocupante. \\
 \hline
 Trabajo mecánico externo & $0\,\mathrm{met}$ & Sin producción apreciable de trabajo mecánico externo. \\
 \hline
 \end{tabularx}
-\caption{Hipótesis del escenario base para el cálculo PMV del laboratorio.}
+\caption{Hipótesis del escenario base para el cálculo PMV del Edificio.}
 \label{tab:entradas_pmv}
 \end{table}
 
-Se empleó \texttt{pythermalcomfort}, versión 4.8.1, función \texttt{pmv\_ppd\_ashrae}, con el modelo \texttt{55-2023}, unidades SI y resultados sin redondear para la búsqueda numérica \cite{pythermalcomfort_modelos}. Se aplicaron una sola vez las correcciones de velocidad relativa y vestimenta dinámica:
+Se empleó \texttt{pythermalcomfort}, versión 4.8.1, función \texttt{pmv\_ppd\_ashrae}, con el modelo \texttt{55-2023}, unidades SI \cite{pythermalcomfort_modelos}.
 \begin{align}
 v_r &= v+0.3(M-1)=0.22\,\mathrm{m/s},\\
 I_{cl,\mathrm{din}} &= I_{cl}\left(0.6+\frac{0.4}{M}\right)=0.62\,\mathrm{clo}.
@@ -233,7 +233,7 @@ Como criterio de aceptación del balance térmico global se utiliza $-0.5\leq\ma
 
 \subsubsection{Resultado y temperatura adoptada}
 
-La temperatura neutra calculada es $t_a=t_r=23.74\,^\circ\mathrm{C}$, con $\mathrm{PMV}\simeq0$ y $\mathrm{PPD}\simeq5\,\%$. Se adopta una \textbf{temperatura interior de diseño de $24\,^\circ\mathrm{C}$ y humedad relativa del $50\,\%$}. En este punto se obtiene $\mathrm{PMV}=+0.06$ y $\mathrm{PPD}=5.1\,\%$, compatibles con el criterio global indicado. Bajo las mismas hipótesis, los límites de PMV de $-0.5$ y $+0.5$ se alcanzan aproximadamente a $21.52$ y $25.94\,^\circ\mathrm{C}$, respectivamente; este intervalo calculado no se adopta como banda de control del equipo.
+La temperatura neutra calculada es $t_a=t_r=23.74\,^\circ\mathrm{C}$, con $\mathrm{PMV}\simeq0$ y $\mathrm{PPD}\simeq5\,\%$. Se adopta una \textbf{temperatura interior de diseño de $24\,^\circ\mathrm{C}$ y humedad relativa del $50\,\%$}. En este punto se obtiene $\mathrm{PMV}=+0.06$ y $\mathrm{PPD}=5.1\,\%$, compatibles con el criterio global indicado. Bajo las mismas hipótesis, los límites de PMV de $-0.5$ y $+0.5$ se alcanzan aproximadamente a $21.52$ y $25.94\,^\circ\mathrm{C}$, respectivamente.
 
 \begin{table}[H]
 \centering
@@ -257,7 +257,7 @@ Mayor actividad, vestimenta base & 1.60 & 0.70 & 23.35 & $+0.13$ \\
 \label{tab:sensibilidad_pmv}
 \end{table}
 
-El punto de $24\,^\circ\mathrm{C}$ satisface el criterio global PMV en los escenarios comparados. Su aplicación definitiva requiere confirmar la actividad y el conjunto de ropa, así como comprobar temperatura radiante, incidencia solar y velocidad del aire en la zona ocupada. El PMV por sí solo no verifica corrientes de aire, asimetría radiante, gradiente vertical ni otras causas de disconfort local; por tanto, este cálculo no constituye una declaración de cumplimiento integral de ASHRAE 55. Si el proceso del laboratorio exige otras condiciones o protección personal especial, se revisará la consigna. La ventilación y extracción necesarias para cada uso se definirán por separado.
+El punto de $24\,^\circ\mathrm{C}$ satisface el criterio global PMV en los escenarios comparados. Si el proceso del laboratorio exige otras condiciones o protección personal especial, se revisará la consigna. La ventilación y extracción necesarias para cada uso se definirán por separado.
 
 \section{Orientación del edificio}
 
@@ -279,9 +279,7 @@ de la edificación y criterios constructivos, que se detallan a continuación. E
 
 \subsection{Alturas y espacio para instalaciones}
 
-Se conservan las alturas de $3.50\,\mathrm{m}$ para el primer piso y $4.30\,\mathrm{m}$ para el segundo. En ambos niveles se adopta un cielo raso suspendido a $2.50\,\mathrm{m}$ sobre el piso terminado. La Tabla~\ref{tab:alturas_edificio} presenta las diferencias geométricas correspondientes.
-
-\begin{table}[h]
+\begin{table}[H]
     \centering
     \rowcolors{2}{black!3}{white}
     \setlength{\arrayrulewidth}{0.6pt}
@@ -627,6 +625,9 @@ Se mantienen las alturas nominales de $3.50$ y $4.30\,\mathrm{m}$ y el cielo ras
 
 Las reservas se comprobarán también frente a soportes, aislamiento y cruces de redes. En particular, la referencia de $0.43\,\mathrm{m}$ bajo viga en P1 impide dimensionar los ductos suponiendo un plenum libre de un metro en cualquier punto.
 
+%%%% HASTA AQUI CORREGÍ A MANO
+ 
+\section{CHVAC}
 \section{Criterios de diseño del sistema}
 \label{sec:criterios_bod}
 
