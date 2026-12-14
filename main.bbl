@@ -204,4 +204,87 @@
   \url{https://handbook.ashrae.org/Handbooks/A23/IP/A23_Ch49/a23_ch49_ip.aspx}
 \BIBentrySTDinterwordspacing
 
+\bibitem{carrier_39hq}
+\BIBentryALTinterwordspacing
+{Carrier}, ``39hq air handling units: Product data,'' rango de caudales,
+  configuraciones y construcción para instalación exterior. Consulta: 12 de
+  diciembre de 2026. [Online]. Available:
+  \url{https://www.carrier.com/commercial/en/kw/media/39HQ-Product-Data_tcm477-51091.pdf}
+\BIBentrySTDinterwordspacing
+
+\bibitem{carrier_30rb}
+\BIBentryALTinterwordspacing
+------, ``30rb aquasnap air-cooled chiller: Ahri capacity ratings,'' el tamaño
+  110 declara 372.8 kW nominales; la capacidad a las condiciones de La Paz
+  requiere selección corregida. Consulta: 12 de diciembre de 2026. [Online].
+  Available:
+  \url{https://www.carrier.com/marine-offshore/en/worldwide/products/chillers/air-cooled-chillers/30rb/}
+\BIBentrySTDinterwordspacing
+
+\bibitem{greenheck_cue}
+\BIBentryALTinterwordspacing
+{Greenheck}, ``Cue centrifugal upblast exhaust fan,'' familia de extractores de
+  descarga vertical en cubierta; el modelo concreto se determina por curva
+  certificada. Consulta: 12 de diciembre de 2026. [Online]. Available:
+  \url{https://www.greenheck.com/shop/fans/roof-mounted-fans/centrifugal-upblast-exhaust-fans/cue}
+\BIBentrySTDinterwordspacing
+
+\bibitem{lindab_rectangular}
+\BIBentryALTinterwordspacing
+{Lindab}, ``Rectangular air duct system,'' conductos y accesorios rectangulares
+  de chapa galvanizada. Consulta: 12 de diciembre de 2026. [Online]. Available:
+  \url{https://www.lindab.com/Catalog/ventilation-systems/air-distribution/rectangular-air-duct-system/}
+\BIBentrySTDinterwordspacing
+
+\bibitem{smacna_ductos}
+\BIBentryALTinterwordspacing
+{SMACNA}, ``Hvac duct construction standards: Metal and flexible, 4th
+  edition,'' referencia de fabricación de conductos metálicos, refuerzos,
+  uniones y soportes. Consulta: 12 de diciembre de 2026. [Online]. Available:
+  \url{https://www.smacna.org/technical-standards}
+\BIBentrySTDinterwordspacing
+
+\bibitem{armaflex_ficha}
+\BIBentryALTinterwordspacing
+{Armacell}, ``Af/armaflex: Technical specifications,'' conductividad térmica,
+  resistencia a difusión de vapor y requisitos de protección UV exterior.
+  Consulta: 12 de diciembre de 2026. [Online]. Available:
+  \url{https://www.armacell.com/en-NL/product/technical-specs/afarmaflex}
+\BIBentrySTDinterwordspacing
+
+\bibitem{ashrae_g36_control}
+\BIBentryALTinterwordspacing
+{ASHRAE}, ``Guideline 36-2024: High-performance sequences of operation for hvac
+  systems,'' 2024, alcance de secuencias de operación, pruebas funcionales y
+  diagnóstico. Consulta: 12 de diciembre de 2026. [Online]. Available:
+  \url{https://resourcecenter.ashrae.org/technical-resources/standards-and-guidelines/titles-purposes-and-scopes}
+\BIBentrySTDinterwordspacing
+
+\bibitem{ashrae_control_2023}
+\BIBentryALTinterwordspacing
+------, ``2023 ashrae handbook---hvac applications: Chapter 48, design and
+  application of controls,'' 2023, control del caudal mínimo de aire exterior
+  mediante medición directa y limitaciones de la posición fija de compuerta.
+  Consulta: 12 de diciembre de 2026. [Online]. Available:
+  \url{https://handbook.ashrae.org/handbooks/A23/IP/A23_Ch48/a23_ch48_ip.aspx}
+\BIBentrySTDinterwordspacing
+
+\bibitem{ashrae_ventilacion_2025}
+\BIBentryALTinterwordspacing
+------, ``2025 ashrae handbook---fundamentals, si: Chapter 16, ventilation and
+  infiltration,'' 2025, mantenimiento de caudales de ventilación exterior bajo
+  las condiciones de carga del sistema. Consulta: 12 de diciembre de 2026.
+  [Online]. Available:
+  \url{https://handbook.ashrae.org/handbooks/F25/SI/F25_Ch16/F25_Ch16_si.aspx}
+\BIBentrySTDinterwordspacing
+
+\bibitem{ashrae_laboratorios_2023}
+\BIBentryALTinterwordspacing
+------, ``2023 ashrae handbook---hvac applications, si: Chapter 17,
+  laboratories,'' 2023, relación entre suministro, extracción y condiciones
+  de uso de laboratorios. Consulta: 12 de diciembre de 2026. [Online].
+  Available:
+  \url{https://handbook.ashrae.org/handbooks/A23/SI/A23_Ch17/a23_ch17_si.aspx}
+\BIBentrySTDinterwordspacing
+
 \end{thebibliography}

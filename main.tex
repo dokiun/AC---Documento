@@ -1150,7 +1150,7 @@ Estos valores, junto con los caudales calculados, constituyen el dimensionamient
 \section{Dimensionamiento de conductos y pérdidas de presión}
 \label{sec:dimensionamiento_ductos}
 
-Se dimensionan las redes del recorrido propuesto, representado en los planos de la Sección~\ref{sec:distribucion_aire}, mediante el cálculo de fricción y pérdidas dinámicas descrito en ASHRAE \cite{ashrae_duct_design_2017,ashrae_fitting_2021}. Se establece un cálculo de diseño con geometría de ejes, caudales y accesorios adoptados.
+Se dimensionan las redes del recorrido propuesto, representado en las plantas de esta sección, mediante el cálculo de fricción y pérdidas dinámicas descrito en ASHRAE \cite{ashrae_duct_design_2017,ashrae_fitting_2021}. Se establece un cálculo de diseño con geometría de ejes, caudales y accesorios adoptados.
 
 \subsection{Datos de cálculo y selección de secciones}
 
@@ -1168,6 +1168,45 @@ El factor $f$ es el de Darcy, calculado con la aproximación explícita de Swame
 Las longitudes horizontales proceden de los ejes dibujados. Se añaden $2.0\,\mathrm{m}$ de desarrollo vertical a cada conexión de P2, $6.0\,\mathrm{m}$ a las bajantes de P1 y $3.0\,\mathrm{m}$ a las conexiones de descarga alta de extracción de laboratorios. Son desarrollos de instalación adoptados para el cálculo. Para extracción sanitaria se consideran $7.0\,\mathrm{m}$ horizontales y $6.0\,\mathrm{m}$ verticales. Las dos plantas se calculan a sus niveles respectivos.
 
 El suministro de laboratorios se distribuye con $4102\,\mathrm{L/s}$ ($8692\,\mathrm{CFM}$) al bloque norte y $5462\,\mathrm{L/s}$ ($11573\,\mathrm{CFM}$) al sur. Se asigna $1\,\mathrm{L/s}$ ($2\,\mathrm{CFM}$) adicional a L14 respecto al valor impreso redondeado para cerrar exactamente los $9564\,\mathrm{L/s}$ ($20265\,\mathrm{CFM}$) del manejador. El retorno por recinto es el suministro menos $182\,\mathrm{L/s}$ ($386\,\mathrm{CFM}$) de extracción, totalizando $7016\,\mathrm{L/s}$ ($14866\,\mathrm{CFM}$). En cómputo, el suministro y el retorno de las salas suman $2898\,\mathrm{L/s}$ ($6141\,\mathrm{CFM}$) cada uno. El alivio del manejador se trata por separado.
+
+\subsection{Plantas y nodos de los tramos calculados}
+
+La Figura~\ref{fig:ductos_p2} muestra el recorrido completo sobre la planta arquitectónica. Las Figuras~\ref{fig:ductos_p2_norte_tramos}--\ref{fig:ductos_p1} amplían las bandas de distribución y rotulan los tramos calculados sobre sus ejes. Los círculos marcan nodos de conexión; cada ramal final se identifica con el código del recinto al que llega. Los tramos de cabecera sin desarrollo horizontal se consignan en la tabla, sin un rótulo superpuesto a la planta. Los códigos y dimensiones interiores se relacionan en la Tabla~\ref{tab:ductos_tramos}. Los cruces de líneas en planta no indican unión entre redes.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\linewidth]{img/ductos_p2.png}
+    \caption{Recorrido general propuesto en P2 sobre la planta del DWG: suministro, retorno, extracción, cruce técnico central y bajantes a P1.}
+    \label{fig:ductos_p2}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\linewidth]{img/ductos_p2_norte_tramos.png}
+    \caption{Tramos calculados sobre la banda norte de P2: suministro S1, retorno R1 y extracción EX-LN hacia P2-L01 a P2-L06.}
+    \label{fig:ductos_p2_norte_tramos}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\linewidth]{img/ductos_p2_sur_tramos.png}
+    \caption{Tramos calculados sobre la banda sur de P2: suministro S1, retorno R1 y extracción EX-LS hacia P2-L07 a P2-L14.}
+    \label{fig:ductos_p2_sur_tramos}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.78\linewidth]{img/ductos_p2_computo_tramos.png}
+    \caption{Detalle de los tramos S2 y R2 de las salas de cómputo de P2 y sus conexiones a las bajantes B1 y B2.}
+    \label{fig:ductos_p2_computo_tramos}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\linewidth]{img/ductos_p1_tramos.png}
+    \caption{Tramos de suministro y retorno de UTA-02 en P1-C1 y P1-C2, más las extracciones sanitarias EX-S1-01 y EX-S2-01, sobre la planta de P1.}
+    \label{fig:ductos_p1}
+\end{figure}
 
 \subsection{Comprobación del troncal S1-00 con McQuay DuctSizer}
 
@@ -1213,9 +1252,12 @@ EX-LS-00 & 1456 & $600\times 400$ & 6.07 \\
 EX-S1-01 & 315 & $400\times 200$ & 3.94 \\ 
 \hline
 \end{tabularx}
-\caption{Secciones interiores principales. EX-S2 tiene la misma sección y caudal que EX-S1. Las conexiones a recintos se desglosan en el Anexo~\ref{anexo:ductos_calculo}.}
+\caption{Secciones interiores principales. EX-S2 tiene la misma sección y caudal que EX-S1. Las conexiones a recintos se desglosan en la Tabla~\ref{tab:ductos_tramos}.}
 \label{tab:ductos_principales}
 \end{table}
+
+La Tabla~\ref{tab:ductos_tramos} presenta los 112 tramos de suministro, retorno y extracción utilizados para calcular los caminos de presión. La longitud $L$ incluye el desarrollo vertical adoptado; las pérdidas por fricción y accesorios se muestran por separado. El inventario con coordenadas y accesorios está en \texttt{datos/ductos\_tramos.csv}; los caminos completos y el presupuesto de ventiladores se registran en \texttt{datos/ductos\_caminos.csv} y \texttt{datos/ductos\_ventiladores.csv}.
+\input{datos/tramos_ductos.tex}
 
 Los conductos de mayor sección se mantienen en cubierta, en la plataforma exterior o sobre la estructura propuesta para el cruce central: la altura de $800\,\mathrm{mm}$ del troncal S1 no se introduce en el espacio técnico de P1. Las bajantes de cómputo se seleccionan en $500\times400\,\mathrm{mm}$ interiores por conducto, con suministro y retorno separados. El aislamiento, soportes y separación entre redes requieren espacio adicional a esas dimensiones. El cruce central exige verificar luz libre, cargas, anclajes y acceso de mantenimiento antes de fijar su posición constructiva.
 
@@ -1275,7 +1317,7 @@ El suministro crítico de UTA-01 recorre aproximadamente $151.3\,\mathrm{m}$ y p
 
 \textbf{Relación con CHVAC.} Los $0.50\,\mathrm{kPa}$ introducidos inicialmente no bastan para el presupuesto completo de UTA-01 obtenido con este recorrido; incluso el circuito exterior considerado requiere aproximadamente $558\,\mathrm{Pa}$. REPORTE2 se conserva como la corrida de cargas adoptada a la presión original. La selección posterior del ventilador y el calor que este aporta deberán ser coherentes con la presión y el rendimiento finalmente elegidos: el cálculo de ductos no convierte automáticamente aquella corrida en una simulación actualizada del ventilador.
 
-La memoria detallada comprende 112 tramos y 52 caminos de cálculo, con secciones, longitudes, velocidades, factores de fricción y pérdidas. Se incluye en el Anexo~\ref{anexo:ductos_calculo} y se entrega en archivos CSV y JSON para trazabilidad. Los códigos S1/R1 corresponden a suministro/retorno de laboratorios; S2/R2 a cómputo; EX a extracción. Los sufijos de los colectores identifican su sucesión de derivaciones; los tramos con nombre de recinto son sus conexiones finales.
+La memoria detallada comprende 112 tramos y 52 caminos de cálculo, con secciones, longitudes, velocidades, factores de fricción y pérdidas. Los códigos S1/R1 corresponden a suministro/retorno de laboratorios; S2/R2 a cómputo; EX a extracción. Los sufijos de los colectores identifican su sucesión de derivaciones; los tramos con nombre de recinto son sus conexiones finales.
 
 
 \section{Difusores, rejillas y puntos de extracción}
@@ -1422,25 +1464,11 @@ La extracción de laboratorios dispone de dos colectores independientes del reto
 La red de UTA-02 se representa en verde para el suministro y en magenta discontinuo, identificada R2, para el retorno. Sus troncales se acercan al eje de P2-C1 y P2-C2; alimentan ambas salas y se prolongan hasta dos bajantes dedicadas B1 y B2. Las conexiones de cada sistema permanecen separadas.
 En la planta general de P2 se dibuja una conexión de S2 y R2 por sala para mantener legible el recorrido entre recintos. La planta interior de la Figura~\ref{fig:terminales_computo} desglosa esa conexión en cuatro ramales de suministro a difusores y dos conexiones de retorno a rejillas por sala; la misma disposición de terminales se representa en el render de la Figura~\ref{fig:render_computo_ductos}.
 
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=\linewidth]{img/ductos_p2.png}
-    \caption{Propuesta de distribución en P2, superpuesta a la planta del DWG: plataforma de UTAs, cruce técnico central propuesto para suministro y retorno de laboratorios, troncales de cómputo, extracción independiente y bajantes hacia P1.}
-    \label{fig:ductos_p2}
-\end{figure}
-
 \subsection{Bajantes y distribución en P1}
 
 B1 atiende P1-C1 y B2 atiende P1-C2, cada una con conductos separados de suministro y retorno. Se proponen pasos técnicos junto a los núcleos, sin utilizar huecos de ascensor ni cuartos eléctricos como conductos o pasos de aire. El trazado interior discurre sobre el cielo raso a $2.50\,\mathrm{m}$ de altura libre. Los ramales de cada sala parten de la bajante correspondiente y sirven como origen de la posterior distribución a terminales.
 
 Los sanitarios S1 y S2 tienen extracción independiente EX-S1 y EX-S2, de $315\,\mathrm{L/s}$ por batería. El aire de reposición procede de la circulación abierta; no se conecta retorno sanitario a ninguna UTA. Las líneas naranjas señalan el eje horizontal de conexión al extractor y su continuación vertical hasta descarga exterior alta, no una descarga a nivel de P1. La galería abierta se mantiene fuera de la distribución de aire acondicionado.
-
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=\linewidth]{img/ductos_p1.png}
-    \caption{Propuesta de distribución en P1: suministro y retorno de las dos salas de cómputo mediante B1 y B2, y extracción sanitaria independiente.}
-    \label{fig:ductos_p1}
-\end{figure}
 
 \subsection{Caudales de referencia y alcance del trazado}
 
@@ -1470,7 +1498,7 @@ Para UTA-01, el balance agregado de suministro y extracción conduce a un retorn
 
 Se entregan los ejes en el archivo editable \texttt{datos/recorrido\_ductos.dxf} y el registro de coordenadas y longitudes horizontales en \texttt{datos/recorridos\_ductos.csv}. El DXF contiene los ejes propuestos, con P2 y P1 separados para consulta, y no modifica el DWG arquitectónico. Las coordenadas son locales: el origen horizontal corresponde al borde oeste de P2, el eje $x$ aumenta hacia el este y el eje gráfico vertical sigue la convención del archivo CAD.
 
-Este apartado fija la implantación y la topología de las redes; las secciones, accesorios, pérdidas de presión y terminales se desarrollan en las secciones siguientes. Las plantas no son planos de fabricación. En particular, los $0.5\,\mathrm{kPa}$ empleados en CHVAC no son una pérdida de presión verificada de la red dibujada. Los cruces de líneas en planta se resolverán con niveles de instalación distintos; no indican interconexión entre sistemas. Los pasos por cerramientos y los apoyos requieren coordinación con estructura, impermeabilización y protección contra incendio.
+Este apartado fija la implantación y la topología de las redes. Las secciones, accesorios y pérdidas de presión figuran en la Sección~\ref{sec:dimensionamiento_ductos}; los terminales se desarrollan en la Sección~\ref{sec:rejillas_difusores}. Las plantas no son planos de fabricación. En particular, los $0.5\,\mathrm{kPa}$ empleados en CHVAC no son una pérdida de presión verificada de la red dibujada. Los cruces de líneas en planta se resolverán con niveles de instalación distintos; no indican interconexión entre sistemas. Los pasos por cerramientos y los apoyos requieren coordinación con estructura, impermeabilización y protección contra incendio.
 
 
 \section{Selección comercial de equipos y componentes}
@@ -1515,7 +1543,7 @@ Para extracción general se selecciona la familia comercial de ventilador centr�
 
 El pedido de terminales queda definido por \textbf{72 Price SCD de módulo $600\times600\,\mathrm{mm}$ con cuello de 10 pulgadas}, \textbf{36 Price 80 de $610\times610\,\mathrm{mm}$} para retorno, \textbf{14 Price 80 de $405\times305\,\mathrm{mm}$} para extracción de laboratorio y \textbf{cuatro Price 80 de $405\times305\,\mathrm{mm}$} para extracción sanitaria. Las tablas de los fabricantes y los caudales, velocidades y pérdidas comprobados se presentan en la Sección~\ref{sec:rejillas_difusores} \cite{price_scd_catalogo,price_80_catalogo}. Se especifican marcos compatibles con el cielo raso realmente instalado y compuertas de balance en las conexiones, accesibles desde registros. Los $70/30/50\,\mathrm{Pa}$ reservados para suministro, retorno y extracción siguen siendo presupuestos de conjunto que deberán sustituirse por la suma de terminal, caja, conexión y accesorios seleccionados.
 
-Para la red se adopta \textbf{conducto rectangular de chapa de acero galvanizado en caliente, familia Lindab rectangular o fabricación equivalente}, con piezas especiales de la misma construcción \cite{lindab_rectangular}. Las secciones interiores son las de la Tabla~\ref{tab:ductos_principales} y del Anexo~\ref{anexo:ductos_calculo}; en particular, S1-00 es $1600\times800\,\mathrm{mm}$ y las bajantes de cómputo son $500\times400\,\mathrm{mm}$ por conducto. El calibre, los refuerzos, las uniones, los soportes y el espaciamiento se elegirán por la \textit{SMACNA HVAC Duct Construction Standards---Metal and Flexible}, cuarta edición, para clase constructiva positiva de $1000\,\mathrm{Pa}$ en suministro y negativa de $750\,\mathrm{Pa}$ en retorno; la extracción se comprobará con su presión negativa de servicio \cite{smacna_ductos}. Se exigirán sellado continuo y prueba de fugas por sectores antes de cerrar el cielo raso.
+Para la red se adopta \textbf{conducto rectangular de chapa de acero galvanizado en caliente, familia Lindab rectangular o fabricación equivalente}, con piezas especiales de la misma construcción \cite{lindab_rectangular}. Las secciones interiores son las de las Tablas~\ref{tab:ductos_principales} y~\ref{tab:ductos_tramos}; en particular, S1-00 es $1600\times800\,\mathrm{mm}$ y las bajantes de cómputo son $500\times400\,\mathrm{mm}$ por conducto. El calibre, los refuerzos, las uniones, los soportes y el espaciamiento se elegirán por la \textit{SMACNA HVAC Duct Construction Standards---Metal and Flexible}, cuarta edición, para clase constructiva positiva de $1000\,\mathrm{Pa}$ en suministro y negativa de $750\,\mathrm{Pa}$ en retorno; la extracción se comprobará con su presión negativa de servicio \cite{smacna_ductos}. Se exigirán sellado continuo y prueba de fugas por sectores antes de cerrar el cielo raso.
 
 Se selecciona aislamiento elastomérico de celda cerrada \textbf{AF/ArmaFlex} o equivalente, de $25\,\mathrm{mm}$ en conductos fríos interiores y dos capas de $25\,\mathrm{mm}$ en los tramos fríos exteriores, con juntas y pasos sellados como barrera de vapor. La ficha declara conductividad del orden de $0.036\,\mathrm{W/(m\,K)}$ y exige protección para exposición UV \cite{armaflex_ficha}. En cubierta se añadirá revestimiento metálico impermeable y protección mecánica. El espesor interior ofrece una resistencia plana aproximada $R=0.025/0.036=0.69\,\mathrm{m^2K/W}$; el detalle ejecutado debe evitar puentes térmicos en colgantes, bridas y compuertas frente al punto de rocío exterior de $31.8\,^\circ\mathrm{C}$ calculado en la caracterización climática. Ningún conducto de $800\,\mathrm{mm}$ se alojará en el plenum de P1.
 
@@ -1577,11 +1605,5 @@ Se reproduce la primera corrida de CHVAC como antecedente de comparación. Las h
 Se reproduce la corrida adoptada para el cierre del cálculo de cargas, con los dispositivos de sombreado asignados y la zona 16 identificada como P2-L14. Las hojas conservan los encabezados originales del software.
 \includepdf[pages=-,pagecommand={\thispagestyle{plain}},width=\textwidth,height=0.93\textheight,keepaspectratio]{datos/chvac_reporte_2.pdf}
 
-
-\clearpage
-\section{Memoria de dimensionamiento y pérdidas de ductos}
-\label{anexo:ductos_calculo}
-Se presentan las dimensiones interiores por tramo. La longitud $L$ incluye el desarrollo vertical adoptado. El inventario de accesorios y las coordenadas de cada tramo se registran en \texttt{datos/ductos\_tramos.csv}; todos los caminos y sus pérdidas se encuentran en \texttt{datos/ductos\_caminos.csv}. Los presupuestos de selección se separan en \texttt{datos/ductos\_ventiladores.csv}.
-\input{datos/tramos_ductos.tex}
 
 \end{document}
