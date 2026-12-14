@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.12.9)  14 DEC 2026 00:30
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.12.9)  14 DEC 2026 01:36
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -920,8 +920,16 @@ File: pppdftex.def 2026/03/30 v0.6h Pdfpages driver for pdfTeX (AM)
 \AM@lof@heading=\toks56
 \c@AM@survey=\count392
 \AM@templatesizebox=\box98
+) (C:\Users\Mateo\AppData\Roaming\MiKTeX\tex/latex/pdflscape\pdflscape.sty
+Package: pdflscape 2022-10-27 v0.13 Display of landscape pages in PDF
+ (C:\Users\Mateo\AppData\Roaming\MiKTeX\tex/latex/pdflscape\pdflscape-nometadata.sty
+Package: pdflscape-nometadata 2022-10-28 v0.13 Display of landscape pages in PDF (HO)
+ (C:\Program Files\MiKTeX\tex/latex/graphics\lscape.sty
+Package: lscape 2020/05/28 v3.02 Landscape Pages (DPC)
 )
-LaTeX Font Info:    Trying to load font information for OT1+lmr on input line 81.
+Package pdflscape Info: Auto-detected driver: pdftex on input line 81.
+))
+LaTeX Font Info:    Trying to load font information for OT1+lmr on input line 126.
  (C:\Program Files\MiKTeX\tex/latex/lm\ot1lmr.fd
 File: ot1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
@@ -937,26 +945,26 @@ Package babel Info: 'spanish' activates 'spanish' shorthands.
 )
 \openout1 = `main.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 81.
-LaTeX Font Info:    ... okay on input line 81.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 81.
-LaTeX Font Info:    ... okay on input line 81.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 81.
-LaTeX Font Info:    ... okay on input line 81.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 81.
-LaTeX Font Info:    ... okay on input line 81.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 81.
-LaTeX Font Info:    ... okay on input line 81.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 81.
-LaTeX Font Info:    ... okay on input line 81.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 81.
-LaTeX Font Info:    ... okay on input line 81.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 81.
-LaTeX Font Info:    ... okay on input line 81.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 81.
-LaTeX Font Info:    ... okay on input line 81.
-LaTeX Info: Redefining \. on input line 81.
-LaTeX Info: Redefining \% on input line 81.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 126.
+LaTeX Font Info:    ... okay on input line 126.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 126.
+LaTeX Font Info:    ... okay on input line 126.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 126.
+LaTeX Font Info:    ... okay on input line 126.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 126.
+LaTeX Font Info:    ... okay on input line 126.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 126.
+LaTeX Font Info:    ... okay on input line 126.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 126.
+LaTeX Font Info:    ... okay on input line 126.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 126.
+LaTeX Font Info:    ... okay on input line 126.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 126.
+LaTeX Font Info:    ... okay on input line 126.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 126.
+LaTeX Font Info:    ... okay on input line 126.
+LaTeX Info: Redefining \. on input line 126.
+LaTeX Info: Redefining \% on input line 126.
  (C:\Program Files\MiKTeX\tex/context/base/mkii\supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
 \scratchcounter=\count393
@@ -1010,7 +1018,7 @@ File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-Package hyperref Info: Link coloring OFF on input line 81.
+Package hyperref Info: Link coloring OFF on input line 126.
 (main.out) (main.out)
 \@outlinefile=\write5
 \openout5 = `main.out'.
@@ -1023,63 +1031,54 @@ Package: ltcaption 2021/01/08 v1.4c longtable captions (AR)
 )
 Package caption Info: End \AtBeginDocument code.
 \c@lstlisting=\count399
- (C:\Users\Mateo\AppData\Roaming\MiKTeX\tex/latex/pdflscape\pdflscape.sty
-Package: pdflscape 2022-10-27 v0.13 Display of landscape pages in PDF
- (C:\Users\Mateo\AppData\Roaming\MiKTeX\tex/latex/pdflscape\pdflscape-nometadata.sty
-Package: pdflscape-nometadata 2022-10-28 v0.13 Display of landscape pages in PDF (HO)
- (C:\Program Files\MiKTeX\tex/latex/graphics\lscape.sty
-Package: lscape 2020/05/28 v3.02 Landscape Pages (DPC)
-)
-Package pdflscape Info: Auto-detected driver: pdftex on input line 81.
-))
 Package babel Info: Main language set to 'spanish'.
 <img/UN.png, id=334, 803.0pt x 803.0pt>
 File: img/UN.png Graphic file (type png)
 <use img/UN.png>
-Package pdftex.def Info: img/UN.png  used on input line 85.
+Package pdftex.def Info: img/UN.png  used on input line 130.
 (pdftex.def)             Requested size: 125.12099pt x 125.11311pt.
-LaTeX Font Info:    Trying to load font information for OML+lmm on input line 86.
+LaTeX Font Info:    Trying to load font information for OML+lmm on input line 131.
  (C:\Program Files\MiKTeX\tex/latex/lm\omllmm.fd
 File: omllmm.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
-LaTeX Font Info:    Trying to load font information for OMS+lmsy on input line 86.
+LaTeX Font Info:    Trying to load font information for OMS+lmsy on input line 131.
  (C:\Program Files\MiKTeX\tex/latex/lm\omslmsy.fd
 File: omslmsy.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
-LaTeX Font Info:    Trying to load font information for OMX+lmex on input line 86.
+LaTeX Font Info:    Trying to load font information for OMX+lmex on input line 131.
  (C:\Program Files\MiKTeX\tex/latex/lm\omxlmex.fd
 File: omxlmex.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <10> on input line 86.
+(Font)              <10> on input line 131.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <7> on input line 86.
+(Font)              <7> on input line 131.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <5> on input line 86.
-LaTeX Font Info:    Trying to load font information for U+msa on input line 86.
+(Font)              <5> on input line 131.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 131.
  (C:\Program Files\MiKTeX\tex/latex/amsfonts\umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 86.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 131.
  (C:\Program Files\MiKTeX\tex/latex/amsfonts\umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
-LaTeX Font Info:    Trying to load font information for U+rsfs on input line 86.
+LaTeX Font Info:    Trying to load font information for U+rsfs on input line 131.
  (C:\Users\Mateo\AppData\Roaming\MiKTeX\tex/latex/jknappen\ursfs.fd
 File: ursfs.fd 1998/03/24 rsfs font definition file (jk)
 )
-LaTeX Font Info:    Trying to load font information for U+stmry on input line 86.
+LaTeX Font Info:    Trying to load font information for U+stmry on input line 131.
  (C:\Users\Mateo\AppData\Roaming\MiKTeX\tex/latex/stmaryrd\ustmry.fd)
-Underfull \hbox (badness 10000) in paragraph at lines 88--89
+Underfull \hbox (badness 10000) in paragraph at lines 133--134
 
  []
 
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <12> on input line 93.
+(Font)              <12> on input line 138.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <8> on input line 93.
+(Font)              <8> on input line 138.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <6> on input line 93.
+(Font)              <6> on input line 138.
 (main.toc
 LaTeX Info: Redefining \. on input line 1.
 LaTeX Info: Redefining \% on input line 1.
@@ -1093,825 +1092,9 @@ LaTeX Info: Redefining \% on input line 1.
 <img/ubicación.png, id=426, 1092.08pt x 1284.8pt>
 File: img/ubicación.png Graphic file (type png)
 <use img/ubicación.png>
-Package pdftex.def Info: img/ubicación.png  used on input line 114.
+Package pdftex.def Info: img/ubicación.png  used on input line 159.
 (pdftex.def)             Requested size: 165.16063pt x 194.29964pt.
 <img/lapaz.png, id=427, 582.175pt x 345.29pt>
 File: img/lapaz.png Graphic file (type png)
 <use img/lapaz.png>
-Package pdftex.def Info: img/lapaz.png  used on input line 121.
-(pdftex.def)             Requested size: 330.32126pt x 195.91638pt.
-<img/temperaturas.png, id=429, 818.05624pt x 302.12875pt>
-File: img/temperaturas.png Graphic file (type png)
-<use img/temperaturas.png>
-Package pdftex.def Info: img/temperaturas.png  used on input line 135.
-(pdftex.def)             Requested size: 500.484pt x 184.84225pt.
-
-
-LaTeX Warning: `h' float specifier changed to `ht'.
-
-<img/prycroapp.png, id=435, 852.18375pt x 653.44125pt>
-File: img/prycroapp.png Graphic file (type png)
-<use img/prycroapp.png>
-Package pdftex.def Info: img/prycroapp.png  used on input line 153.
-(pdftex.def)             Requested size: 230.22598pt x 176.5312pt.
-
-Overfull \hbox (3.21518pt too wide) in paragraph at lines 183--183
- []|$\OT1/lmr/m/n/9 0[]0304 []$|
- []
-
-
-Underfull \vbox (badness 3590) has occurred while \output is active []
-
- [3
-
-{C:/Program Files/MiKTeX/fonts/enc/dvips/lm/lm-mathit.enc}{C:/Program Files/MiKTeX/fonts/enc/dvips/lm/lm-mathsy.enc} <./img/ubicación.png> <./img/lapaz.png>]
-Underfull \hbox (badness 1112) in paragraph at lines 218--218
-[]|\OT1/lmr/m/n/9 Conjunto es-ti-ma-do de ro-pa li-ge-ra, cal-za-do ce-rra-do y ba-ta; $1 [] =
- []
-
-
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [4 <./img/temperaturas.png> <./img/prycroapp.png>]
-LaTeX Font Info:    Trying to load font information for OT1+lmtt on input line 223.
- (C:\Program Files\MiKTeX\tex/latex/lm\ot1lmtt.fd
-File: ot1lmtt.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
-)
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [5{C:/Program Files/MiKTeX/fonts/enc/dvips/lm/lm-rmtt.enc}{C:/Program Files/MiKTeX/fonts/enc/dvips/lm/lm-mathex.enc}]
-<img/imagen.png, id=484, 1142.2675pt x 879.285pt>
-File: img/imagen.png Graphic file (type png)
-<use img/imagen.png>
-Package pdftex.def Info: img/imagen.png  used on input line 270.
-(pdftex.def)             Requested size: 500.484pt x 385.26317pt.
-
-Underfull \vbox (badness 1824) has occurred while \output is active []
-
- [6 <./img/imagen.png>] [7]
-<img/planta_1_areas.png, id=508, 813.6945pt x 370.2195pt>
-File: img/planta_1_areas.png Graphic file (type png)
-<use img/planta_1_areas.png>
-Package pdftex.def Info: img/planta_1_areas.png  used on input line 351.
-(pdftex.def)             Requested size: 500.484pt x 227.70906pt.
-
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [8 <./img/planta_1_areas.png>]
-
-LaTeX Warning: Reference `fig:p2_areas' on page 9 undefined on input line 394.
-
-<img/planta_2_modulos.png, id=519, 888.5925pt x 433.2915pt>
-File: img/planta_2_modulos.png Graphic file (type png)
-<use img/planta_2_modulos.png>
-Package pdftex.def Info: img/planta_2_modulos.png  used on input line 400.
-(pdftex.def)             Requested size: 500.484pt x 244.04982pt.
-<img/geometria_p2_cotas.png, id=522, 943.1235pt x 425.4075pt>
-File: img/geometria_p2_cotas.png Graphic file (type png)
-<use img/geometria_p2_cotas.png>
-Package pdftex.def Info: img/geometria_p2_cotas.png  used on input line 414.
-(pdftex.def)             Requested size: 500.484pt x 225.7505pt.
-[9 <./img/planta_2_modulos.png>]
-<img/corte_a_limpio.png, id=534, 1058.427pt x 349.524pt>
-File: img/corte_a_limpio.png Graphic file (type png)
-<use img/corte_a_limpio.png>
-Package pdftex.def Info: img/corte_a_limpio.png  used on input line 457.
-(pdftex.def)             Requested size: 500.484pt x 165.27362pt.
-<img/corte_b_limpio.png, id=535, 1058.427pt x 349.524pt>
-File: img/corte_b_limpio.png Graphic file (type png)
-<use img/corte_b_limpio.png>
-Package pdftex.def Info: img/corte_b_limpio.png  used on input line 464.
-(pdftex.def)             Requested size: 500.484pt x 165.27362pt.
-
-Underfull \vbox (badness 1521) has occurred while \output is active []
-
- [10 <./img/geometria_p2_cotas.png>] [11 <./img/corte_a_limpio.png> <./img/corte_b_limpio.png>]
-<img/chvac_general_cargas.png, id=554, 324.61275pt x 167.4255pt>
-File: img/chvac_general_cargas.png Graphic file (type png)
-<use img/chvac_general_cargas.png>
-Package pdftex.def Info: img/chvac_general_cargas.png  used on input line 522.
-(pdftex.def)             Requested size: 400.38872pt x 206.5197pt.
-
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [12
-
-]
-<img/chvac_indoor_outdoor.png, id=564, 334.851pt x 260.172pt>
-File: img/chvac_indoor_outdoor.png Graphic file (type png)
-<use img/chvac_indoor_outdoor.png>
-Package pdftex.def Info: img/chvac_indoor_outdoor.png  used on input line 534.
-(pdftex.def)             Requested size: 340.32544pt x 264.42706pt.
- [13 <./img/chvac_general_cargas.png> <./img/chvac_indoor_outdoor.png>]
-<img/chvac_perfiles_operativos.png, id=574, 611.28375pt x 115.02975pt>
-File: img/chvac_perfiles_operativos.png Graphic file (type png)
-<use img/chvac_perfiles_operativos.png>
-Package pdftex.def Info: img/chvac_perfiles_operativos.png  used on input line 548.
-(pdftex.def)             Requested size: 500.484pt x 94.1793pt.
-
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [14 <./img/chvac_perfiles_operativos.png>]
-Underfull \vbox (badness 5288) has occurred while \output is active []
-
- [15] [16] [17]
-<img/chvac_shading_c1.png, id=608, 512.66531pt x 274.77657pt>
-File: img/chvac_shading_c1.png Graphic file (type png)
-<use img/chvac_shading_c1.png>
-Package pdftex.def Info: img/chvac_shading_c1.png  used on input line 755.
-(pdftex.def)             Requested size: 500.484pt x 268.24776pt.
-<img/resumen_roofs.png, id=609, 320.19624pt x 189.70876pt>
-File: img/resumen_roofs.png Graphic file (type png)
-<use img/resumen_roofs.png>
-Package pdftex.def Info: img/resumen_roofs.png  used on input line 767.
-(pdftex.def)             Requested size: 172.88873pt x 102.43251pt.
-<img/resumen_walls.png, id=610, 160.80075pt x 110.814pt>
-File: img/resumen_walls.png Graphic file (type png)
-<use img/resumen_walls.png>
-Package pdftex.def Info: img/resumen_walls.png  used on input line 774.
-(pdftex.def)             Requested size: 148.63528pt x 102.4303pt.
-<img/resumen_glass.png, id=611, 263.7855pt x 113.82526pt>
-File: img/resumen_glass.png Graphic file (type png)
-<use img/resumen_glass.png>
-Package pdftex.def Info: img/resumen_glass.png  used on input line 783.
-(pdftex.def)             Requested size: 237.38463pt x 102.43309pt.
-<img/resumen_partitions.png, id=612, 180.07275pt x 104.7915pt>
-File: img/resumen_partitions.png Graphic file (type png)
-<use img/resumen_partitions.png>
-Package pdftex.def Info: img/resumen_partitions.png  used on input line 790.
-(pdftex.def)             Requested size: 176.01672pt x 102.43114pt.
- [18 <./img/chvac_shading_c1.png> <./img/resumen_roofs.png (PNG copy)> <./img/resumen_walls.png> <./img/resumen_glass.png> <./img/resumen_partitions.png>]
-Underfull \vbox (badness 5548) has occurred while \output is active []
-
- [19]
-<img/chvac_zona_p2_l01_main.png, id=639, 544.434pt x 383.031pt>
-File: img/chvac_zona_p2_l01_main.png Graphic file (type png)
-<use img/chvac_zona_p2_l01_main.png>
-Package pdftex.def Info: img/chvac_zona_p2_l01_main.png  used on input line 885.
-(pdftex.def)             Requested size: 245.2399pt x 172.53769pt.
-<img/chvac_zona_p2_l01_misc.png, id=640, 546.24075pt x 384.83775pt>
-File: img/chvac_zona_p2_l01_misc.png Graphic file (type png)
-<use img/chvac_zona_p2_l01_misc.png>
-Package pdftex.def Info: img/chvac_zona_p2_l01_misc.png  used on input line 892.
-(pdftex.def)             Requested size: 245.2399pt x 172.77608pt.
-
-Underfull \vbox (badness 4096) has occurred while \output is active []
-
- [20 <./img/chvac_zona_p2_l01_main.png> <./img/chvac_zona_p2_l01_misc.png>]
-<img/chvac_zona_p2_c1_main.png, id=649, 545.6385pt x 389.65575pt>
-File: img/chvac_zona_p2_c1_main.png Graphic file (type png)
-<use img/chvac_zona_p2_c1_main.png>
-Package pdftex.def Info: img/chvac_zona_p2_c1_main.png  used on input line 955.
-(pdftex.def)             Requested size: 245.2399pt x 175.13536pt.
-<img/chvac_zona_p2_c1_misc.png, id=650, 546.843pt x 386.04225pt>
-File: img/chvac_zona_p2_c1_misc.png Graphic file (type png)
-<use img/chvac_zona_p2_c1_misc.png>
-Package pdftex.def Info: img/chvac_zona_p2_c1_misc.png  used on input line 962.
-(pdftex.def)             Requested size: 245.2399pt x 173.12836pt.
-<img/chvac_uta01_main.png, id=651, 409.53pt x 371.13657pt>
-File: img/chvac_uta01_main.png Graphic file (type png)
-<use img/chvac_uta01_main.png>
-Package pdftex.def Info: img/chvac_uta01_main.png  used on input line 981.
-(pdftex.def)             Requested size: 245.2399pt x 222.25325pt.
-<img/chvac_uta01_general.png, id=652, 408.02437pt x 368.1253pt>
-File: img/chvac_uta01_general.png Graphic file (type png)
-<use img/chvac_uta01_general.png>
-Package pdftex.def Info: img/chvac_uta01_general.png  used on input line 988.
-(pdftex.def)             Requested size: 245.2399pt x 221.25885pt.
-<img/chvac_uta01_infil_vent.png, id=653, 410.2828pt x 371.88937pt>
-File: img/chvac_uta01_infil_vent.png Graphic file (type png)
-<use img/chvac_uta01_infil_vent.png>
-Package pdftex.def Info: img/chvac_uta01_infil_vent.png  used on input line 997.
-(pdftex.def)             Requested size: 245.2399pt x 222.28983pt.
-<img/chvac_uta01_indoor.png, id=654, 404.26031pt x 371.13657pt>
-File: img/chvac_uta01_indoor.png Graphic file (type png)
-<use img/chvac_uta01_indoor.png>
-Package pdftex.def Info: img/chvac_uta01_indoor.png  used on input line 1004.
-(pdftex.def)             Requested size: 245.2399pt x 225.1471pt.
-
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [21 <./img/chvac_zona_p2_c1_main.png> <./img/chvac_zona_p2_c1_misc.png>] [22 <./img/chvac_uta01_main.png> <./img/chvac_uta01_general.png> <./img/chvac_uta01_infil_vent.png> <./img/chvac_uta01_indoor.png>] [23]
-<img/chvac_proyecto_mateo_vargas.png, id=681, 613.54219pt x 455.45157pt>
-File: img/chvac_proyecto_mateo_vargas.png Graphic file (type png)
-<use img/chvac_proyecto_mateo_vargas.png>
-Package pdftex.def Info: img/chvac_proyecto_mateo_vargas.png  used on input line 1145.
-(pdftex.def)             Requested size: 500.484pt x 371.52681pt.
-
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [24]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [25 <./img/chvac_proyecto_mateo_vargas.png>]
-<img/ductos_p2.png, id=701, 939.1085pt x 517.132pt>
-File: img/ductos_p2.png Graphic file (type png)
-<use img/ductos_p2.png>
-Package pdftex.def Info: img/ductos_p2.png  used on input line 1178.
-(pdftex.def)             Requested size: 500.484pt x 275.59369pt.
-<img/ductos_p2_norte_tramos.png, id=702, 1156.32pt x 317.988pt>
-File: img/ductos_p2_norte_tramos.png Graphic file (type png)
-<use img/ductos_p2_norte_tramos.png>
-Package pdftex.def Info: img/ductos_p2_norte_tramos.png  used on input line 1185.
-(pdftex.def)             Requested size: 500.484pt x 137.6298pt.
- [26 <./img/ductos_p2.png>]
-<img/ductos_p2_sur_tramos.png, id=714, 1156.32pt x 296.00587pt>
-File: img/ductos_p2_sur_tramos.png Graphic file (type png)
-<use img/ductos_p2_sur_tramos.png>
-Package pdftex.def Info: img/ductos_p2_sur_tramos.png  used on input line 1192.
-(pdftex.def)             Requested size: 500.484pt x 128.11562pt.
-<img/ductos_p2_computo_tramos.png, id=715, 578.16pt x 411.939pt>
-File: img/ductos_p2_computo_tramos.png Graphic file (type png)
-<use img/ductos_p2_computo_tramos.png>
-Package pdftex.def Info: img/ductos_p2_computo_tramos.png  used on input line 1199.
-(pdftex.def)             Requested size: 390.37689pt x 278.1411pt.
-
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [27 <./img/ductos_p2_norte_tramos.png> <./img/ductos_p2_sur_tramos.png>]
-<img/ductos_p1_tramos.png, id=723, 1156.32pt x 325.215pt>
-File: img/ductos_p1_tramos.png Graphic file (type png)
-<use img/ductos_p1_tramos.png>
-Package pdftex.def Info: img/ductos_p1_tramos.png  used on input line 1206.
-(pdftex.def)             Requested size: 500.484pt x 140.75775pt.
-<img/mcquay_ductsizer_s1_00.png, id=725, 222.8325pt x 367.3725pt>
-File: img/mcquay_ductsizer_s1_00.png Graphic file (type png)
-<use img/mcquay_ductsizer_s1_00.png>
-Package pdftex.def Info: img/mcquay_ductsizer_s1_00.png  used on input line 1219.
-(pdftex.def)             Requested size: 122.73166pt x 202.33733pt.
- [28 <./img/ductos_p2_computo_tramos.png> <./img/ductos_p1_tramos.png>] (datos/tramos_ductos.tex [29 <./img/mcquay_ductsizer_s1_00.png>] [30] [31])
-Underfull \vbox (badness 3780) has occurred while \output is active []
-
- [32]
-<img/terminales_rejillas_laboratorio.png, id=764, 561.4065pt x 421.137pt>
-File: img/terminales_rejillas_laboratorio.png Graphic file (type png)
-<use img/terminales_rejillas_laboratorio.png>
-Package pdftex.def Info: img/terminales_rejillas_laboratorio.png  used on input line 1336.
-(pdftex.def)             Requested size: 245.2399pt x 183.96423pt.
-<img/terminales_rejillas_computo.png, id=765, 549.252pt x 411.939pt>
-File: img/terminales_rejillas_computo.png Graphic file (type png)
-<use img/terminales_rejillas_computo.png>
-Package pdftex.def Info: img/terminales_rejillas_computo.png  used on input line 1343.
-(pdftex.def)             Requested size: 245.2399pt x 183.92513pt.
-
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [33]
-<img/render_laboratorio_ductos.png, id=776, 1678.27pt x 944.52875pt>
-File: img/render_laboratorio_ductos.png Graphic file (type png)
-<use img/render_laboratorio_ductos.png>
-Package pdftex.def Info: img/render_laboratorio_ductos.png  used on input line 1357.
-(pdftex.def)             Requested size: 245.2399pt x 138.01247pt.
-<img/render_computo_ductos.png, id=777, 1677.26625pt x 944.52875pt>
-File: img/render_computo_ductos.png Graphic file (type png)
-<use img/render_computo_ductos.png>
-Package pdftex.def Info: img/render_computo_ductos.png  used on input line 1364.
-(pdftex.def)             Requested size: 245.2399pt x 138.09894pt.
-
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [34 <./img/terminales_rejillas_laboratorio.png> <./img/terminales_rejillas_computo.png> <./img/render_laboratorio_ductos.png (PNG copy)> <./img/render_computo_ductos.png (PNG copy)>]
-Underfull \vbox (badness 6412) has occurred while \output is active []
-
- [35]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
- [36] [37] [38] [39]
-Underfull \hbox (badness 1147) in paragraph at lines 1573--1573
-\OT1/lmr/m/n/9 torno; hu-me-dad de re-torno; ve-lo-ci-
- []
-
-
-Underfull \hbox (badness 6445) in paragraph at lines 1573--1573
-[]|\OT1/lmr/m/n/9 Suministro $9564 []$; ai-re ex-te-rior
- []
-
-
-Underfull \hbox (badness 2277) in paragraph at lines 1573--1573
-[]|\OT1/lmr/m/n/9 EX-LN $1092$, EX-LS $1456$ y EX-
- []
-
-[40] [41] (main.bbl [42
-
-] [43])
-<datos/chvac_reporte_1.pdf, id=915, 611.28375pt x 793.96625pt>
-File: datos/chvac_reporte_1.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_1.pdf>
-Package pdftex.def Info: datos/chvac_reporte_1.pdf  used on input line 1601.
-(pdftex.def)             Requested size: 611.28226pt x 793.96431pt.
-<datos/chvac_reporte_1.pdf, id=917, page=1, 611.28375pt x 793.96625pt>
-File: datos/chvac_reporte_1.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_1.pdf, page 1>
-Package pdftex.def Info: datos/chvac_reporte_1.pdf , page1 used on input line 1601.
-(pdftex.def)             Requested size: 467.36005pt x 607.03087pt.
-File: datos/chvac_reporte_1.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_1.pdf, page 1>
-Package pdftex.def Info: datos/chvac_reporte_1.pdf , page1 used on input line 1601.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
- [44]
-File: datos/chvac_reporte_1.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_1.pdf, page 1>
-Package pdftex.def Info: datos/chvac_reporte_1.pdf , page1 used on input line 1601.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
-File: datos/chvac_reporte_1.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_1.pdf, page 1>
-Package pdftex.def Info: datos/chvac_reporte_1.pdf , page1 used on input line 1601.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
-File: datos/chvac_reporte_1.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_1.pdf, page 1>
-Package pdftex.def Info: datos/chvac_reporte_1.pdf , page1 used on input line 1601.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
- [45
-
- <./datos/chvac_reporte_1.pdf>]
-<datos/chvac_reporte_1.pdf, id=941, page=2, 611.28375pt x 793.96625pt>
-File: datos/chvac_reporte_1.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_1.pdf, page 2>
-Package pdftex.def Info: datos/chvac_reporte_1.pdf , page2 used on input line 1601.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
-File: datos/chvac_reporte_1.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_1.pdf, page 2>
-Package pdftex.def Info: datos/chvac_reporte_1.pdf , page2 used on input line 1601.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
-File: datos/chvac_reporte_1.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_1.pdf, page 2>
-Package pdftex.def Info: datos/chvac_reporte_1.pdf , page2 used on input line 1601.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
- [46
-
- <./datos/chvac_reporte_1.pdf>]
-<datos/chvac_reporte_1.pdf, id=946, page=3, 611.28375pt x 793.96625pt>
-File: datos/chvac_reporte_1.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_1.pdf, page 3>
-Package pdftex.def Info: datos/chvac_reporte_1.pdf , page3 used on input line 1601.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
-File: datos/chvac_reporte_1.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_1.pdf, page 3>
-Package pdftex.def Info: datos/chvac_reporte_1.pdf , page3 used on input line 1601.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
-File: datos/chvac_reporte_1.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_1.pdf, page 3>
-Package pdftex.def Info: datos/chvac_reporte_1.pdf , page3 used on input line 1601.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
- [47
-
- <./datos/chvac_reporte_1.pdf>]
-<datos/chvac_reporte_1.pdf, id=951, page=4, 611.28375pt x 793.96625pt>
-File: datos/chvac_reporte_1.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_1.pdf, page 4>
-Package pdftex.def Info: datos/chvac_reporte_1.pdf , page4 used on input line 1601.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
-File: datos/chvac_reporte_1.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_1.pdf, page 4>
-Package pdftex.def Info: datos/chvac_reporte_1.pdf , page4 used on input line 1601.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
-File: datos/chvac_reporte_1.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_1.pdf, page 4>
-Package pdftex.def Info: datos/chvac_reporte_1.pdf , page4 used on input line 1601.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
- [48
-
- <./datos/chvac_reporte_1.pdf>]
-<datos/chvac_reporte_1.pdf, id=956, page=5, 611.28375pt x 793.96625pt>
-File: datos/chvac_reporte_1.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_1.pdf, page 5>
-Package pdftex.def Info: datos/chvac_reporte_1.pdf , page5 used on input line 1601.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
-File: datos/chvac_reporte_1.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_1.pdf, page 5>
-Package pdftex.def Info: datos/chvac_reporte_1.pdf , page5 used on input line 1601.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
-File: datos/chvac_reporte_1.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_1.pdf, page 5>
-Package pdftex.def Info: datos/chvac_reporte_1.pdf , page5 used on input line 1601.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
- [49
-
- <./datos/chvac_reporte_1.pdf>]
-<datos/chvac_reporte_1.pdf, id=962, page=6, 611.28375pt x 793.96625pt>
-File: datos/chvac_reporte_1.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_1.pdf, page 6>
-Package pdftex.def Info: datos/chvac_reporte_1.pdf , page6 used on input line 1601.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
-File: datos/chvac_reporte_1.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_1.pdf, page 6>
-Package pdftex.def Info: datos/chvac_reporte_1.pdf , page6 used on input line 1601.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
-File: datos/chvac_reporte_1.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_1.pdf, page 6>
-Package pdftex.def Info: datos/chvac_reporte_1.pdf , page6 used on input line 1601.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
- [50
-
- <./datos/chvac_reporte_1.pdf>]
-<datos/chvac_reporte_1.pdf, id=967, page=7, 611.28375pt x 793.96625pt>
-File: datos/chvac_reporte_1.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_1.pdf, page 7>
-Package pdftex.def Info: datos/chvac_reporte_1.pdf , page7 used on input line 1601.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
-File: datos/chvac_reporte_1.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_1.pdf, page 7>
-Package pdftex.def Info: datos/chvac_reporte_1.pdf , page7 used on input line 1601.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
-File: datos/chvac_reporte_1.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_1.pdf, page 7>
-Package pdftex.def Info: datos/chvac_reporte_1.pdf , page7 used on input line 1601.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
- [51
-
- <./datos/chvac_reporte_1.pdf>]
-<datos/chvac_reporte_1.pdf, id=972, page=8, 611.28375pt x 793.96625pt>
-File: datos/chvac_reporte_1.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_1.pdf, page 8>
-Package pdftex.def Info: datos/chvac_reporte_1.pdf , page8 used on input line 1601.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
-File: datos/chvac_reporte_1.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_1.pdf, page 8>
-Package pdftex.def Info: datos/chvac_reporte_1.pdf , page8 used on input line 1601.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
-File: datos/chvac_reporte_1.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_1.pdf, page 8>
-Package pdftex.def Info: datos/chvac_reporte_1.pdf , page8 used on input line 1601.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
- [52
-
- <./datos/chvac_reporte_1.pdf>]
-<datos/chvac_reporte_1.pdf, id=977, page=9, 611.28375pt x 793.96625pt>
-File: datos/chvac_reporte_1.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_1.pdf, page 9>
-Package pdftex.def Info: datos/chvac_reporte_1.pdf , page9 used on input line 1601.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
-File: datos/chvac_reporte_1.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_1.pdf, page 9>
-Package pdftex.def Info: datos/chvac_reporte_1.pdf , page9 used on input line 1601.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
-File: datos/chvac_reporte_1.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_1.pdf, page 9>
-Package pdftex.def Info: datos/chvac_reporte_1.pdf , page9 used on input line 1601.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
- [53
-
- <./datos/chvac_reporte_1.pdf>]
-<datos/chvac_reporte_1.pdf, id=982, page=10, 611.28375pt x 793.96625pt>
-File: datos/chvac_reporte_1.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_1.pdf, page 10>
-Package pdftex.def Info: datos/chvac_reporte_1.pdf , page10 used on input line 1601.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
-File: datos/chvac_reporte_1.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_1.pdf, page 10>
-Package pdftex.def Info: datos/chvac_reporte_1.pdf , page10 used on input line 1601.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
-File: datos/chvac_reporte_1.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_1.pdf, page 10>
-Package pdftex.def Info: datos/chvac_reporte_1.pdf , page10 used on input line 1601.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
- [54
-
- <./datos/chvac_reporte_1.pdf>]
-<datos/chvac_reporte_1.pdf, id=987, page=11, 611.28375pt x 793.96625pt>
-File: datos/chvac_reporte_1.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_1.pdf, page 11>
-Package pdftex.def Info: datos/chvac_reporte_1.pdf , page11 used on input line 1601.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
-File: datos/chvac_reporte_1.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_1.pdf, page 11>
-Package pdftex.def Info: datos/chvac_reporte_1.pdf , page11 used on input line 1601.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
-File: datos/chvac_reporte_1.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_1.pdf, page 11>
-Package pdftex.def Info: datos/chvac_reporte_1.pdf , page11 used on input line 1601.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
- [55
-
- <./datos/chvac_reporte_1.pdf>]
-<datos/chvac_reporte_1.pdf, id=993, page=12, 611.28375pt x 793.96625pt>
-File: datos/chvac_reporte_1.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_1.pdf, page 12>
-Package pdftex.def Info: datos/chvac_reporte_1.pdf , page12 used on input line 1601.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
-File: datos/chvac_reporte_1.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_1.pdf, page 12>
-Package pdftex.def Info: datos/chvac_reporte_1.pdf , page12 used on input line 1601.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
-File: datos/chvac_reporte_1.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_1.pdf, page 12>
-Package pdftex.def Info: datos/chvac_reporte_1.pdf , page12 used on input line 1601.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
- [56
-
- <./datos/chvac_reporte_1.pdf>]
-<datos/chvac_reporte_1.pdf, id=998, page=13, 611.28375pt x 793.96625pt>
-File: datos/chvac_reporte_1.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_1.pdf, page 13>
-Package pdftex.def Info: datos/chvac_reporte_1.pdf , page13 used on input line 1601.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
-File: datos/chvac_reporte_1.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_1.pdf, page 13>
-Package pdftex.def Info: datos/chvac_reporte_1.pdf , page13 used on input line 1601.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
-File: datos/chvac_reporte_1.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_1.pdf, page 13>
-Package pdftex.def Info: datos/chvac_reporte_1.pdf , page13 used on input line 1601.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
- [57
-
- <./datos/chvac_reporte_1.pdf>]
-<datos/chvac_reporte_1.pdf, id=1003, page=14, 611.28375pt x 793.96625pt>
-File: datos/chvac_reporte_1.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_1.pdf, page 14>
-Package pdftex.def Info: datos/chvac_reporte_1.pdf , page14 used on input line 1601.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
-File: datos/chvac_reporte_1.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_1.pdf, page 14>
-Package pdftex.def Info: datos/chvac_reporte_1.pdf , page14 used on input line 1601.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
-File: datos/chvac_reporte_1.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_1.pdf, page 14>
-Package pdftex.def Info: datos/chvac_reporte_1.pdf , page14 used on input line 1601.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
- [58
-
- <./datos/chvac_reporte_1.pdf>]
-<datos/chvac_reporte_2.pdf, id=1008, 611.28375pt x 793.96625pt>
-File: datos/chvac_reporte_2.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_2.pdf>
-Package pdftex.def Info: datos/chvac_reporte_2.pdf  used on input line 1606.
-(pdftex.def)             Requested size: 611.28226pt x 793.96431pt.
-<datos/chvac_reporte_2.pdf, id=1010, page=1, 611.28375pt x 793.96625pt>
-File: datos/chvac_reporte_2.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_2.pdf, page 1>
-Package pdftex.def Info: datos/chvac_reporte_2.pdf , page1 used on input line 1606.
-(pdftex.def)             Requested size: 467.36005pt x 607.03087pt.
-File: datos/chvac_reporte_2.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_2.pdf, page 1>
-Package pdftex.def Info: datos/chvac_reporte_2.pdf , page1 used on input line 1606.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
- [59]
-File: datos/chvac_reporte_2.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_2.pdf, page 1>
-Package pdftex.def Info: datos/chvac_reporte_2.pdf , page1 used on input line 1606.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
-File: datos/chvac_reporte_2.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_2.pdf, page 1>
-Package pdftex.def Info: datos/chvac_reporte_2.pdf , page1 used on input line 1606.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
-File: datos/chvac_reporte_2.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_2.pdf, page 1>
-Package pdftex.def Info: datos/chvac_reporte_2.pdf , page1 used on input line 1606.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
- [60
-
- <./datos/chvac_reporte_2.pdf>]
-<datos/chvac_reporte_2.pdf, id=1032, page=2, 611.28375pt x 793.96625pt>
-File: datos/chvac_reporte_2.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_2.pdf, page 2>
-Package pdftex.def Info: datos/chvac_reporte_2.pdf , page2 used on input line 1606.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
-File: datos/chvac_reporte_2.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_2.pdf, page 2>
-Package pdftex.def Info: datos/chvac_reporte_2.pdf , page2 used on input line 1606.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
-File: datos/chvac_reporte_2.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_2.pdf, page 2>
-Package pdftex.def Info: datos/chvac_reporte_2.pdf , page2 used on input line 1606.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
- [61
-
- <./datos/chvac_reporte_2.pdf>]
-<datos/chvac_reporte_2.pdf, id=1038, page=3, 611.28375pt x 793.96625pt>
-File: datos/chvac_reporte_2.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_2.pdf, page 3>
-Package pdftex.def Info: datos/chvac_reporte_2.pdf , page3 used on input line 1606.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
-File: datos/chvac_reporte_2.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_2.pdf, page 3>
-Package pdftex.def Info: datos/chvac_reporte_2.pdf , page3 used on input line 1606.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
-File: datos/chvac_reporte_2.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_2.pdf, page 3>
-Package pdftex.def Info: datos/chvac_reporte_2.pdf , page3 used on input line 1606.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
- [62
-
- <./datos/chvac_reporte_2.pdf>]
-<datos/chvac_reporte_2.pdf, id=1043, page=4, 611.28375pt x 793.96625pt>
-File: datos/chvac_reporte_2.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_2.pdf, page 4>
-Package pdftex.def Info: datos/chvac_reporte_2.pdf , page4 used on input line 1606.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
-File: datos/chvac_reporte_2.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_2.pdf, page 4>
-Package pdftex.def Info: datos/chvac_reporte_2.pdf , page4 used on input line 1606.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
-File: datos/chvac_reporte_2.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_2.pdf, page 4>
-Package pdftex.def Info: datos/chvac_reporte_2.pdf , page4 used on input line 1606.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
- [63
-
- <./datos/chvac_reporte_2.pdf>]
-<datos/chvac_reporte_2.pdf, id=1048, page=5, 611.28375pt x 793.96625pt>
-File: datos/chvac_reporte_2.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_2.pdf, page 5>
-Package pdftex.def Info: datos/chvac_reporte_2.pdf , page5 used on input line 1606.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
-File: datos/chvac_reporte_2.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_2.pdf, page 5>
-Package pdftex.def Info: datos/chvac_reporte_2.pdf , page5 used on input line 1606.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
-File: datos/chvac_reporte_2.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_2.pdf, page 5>
-Package pdftex.def Info: datos/chvac_reporte_2.pdf , page5 used on input line 1606.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
- [64
-
- <./datos/chvac_reporte_2.pdf>]
-<datos/chvac_reporte_2.pdf, id=1053, page=6, 611.28375pt x 793.96625pt>
-File: datos/chvac_reporte_2.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_2.pdf, page 6>
-Package pdftex.def Info: datos/chvac_reporte_2.pdf , page6 used on input line 1606.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
-File: datos/chvac_reporte_2.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_2.pdf, page 6>
-Package pdftex.def Info: datos/chvac_reporte_2.pdf , page6 used on input line 1606.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
-File: datos/chvac_reporte_2.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_2.pdf, page 6>
-Package pdftex.def Info: datos/chvac_reporte_2.pdf , page6 used on input line 1606.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
- [65
-
- <./datos/chvac_reporte_2.pdf>]
-<datos/chvac_reporte_2.pdf, id=1058, page=7, 611.28375pt x 793.96625pt>
-File: datos/chvac_reporte_2.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_2.pdf, page 7>
-Package pdftex.def Info: datos/chvac_reporte_2.pdf , page7 used on input line 1606.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
-File: datos/chvac_reporte_2.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_2.pdf, page 7>
-Package pdftex.def Info: datos/chvac_reporte_2.pdf , page7 used on input line 1606.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
-File: datos/chvac_reporte_2.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_2.pdf, page 7>
-Package pdftex.def Info: datos/chvac_reporte_2.pdf , page7 used on input line 1606.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
- [66
-
- <./datos/chvac_reporte_2.pdf>]
-<datos/chvac_reporte_2.pdf, id=1063, page=8, 611.28375pt x 793.96625pt>
-File: datos/chvac_reporte_2.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_2.pdf, page 8>
-Package pdftex.def Info: datos/chvac_reporte_2.pdf , page8 used on input line 1606.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
-File: datos/chvac_reporte_2.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_2.pdf, page 8>
-Package pdftex.def Info: datos/chvac_reporte_2.pdf , page8 used on input line 1606.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
-File: datos/chvac_reporte_2.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_2.pdf, page 8>
-Package pdftex.def Info: datos/chvac_reporte_2.pdf , page8 used on input line 1606.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
- [67
-
- <./datos/chvac_reporte_2.pdf>]
-<datos/chvac_reporte_2.pdf, id=1069, page=9, 611.28375pt x 793.96625pt>
-File: datos/chvac_reporte_2.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_2.pdf, page 9>
-Package pdftex.def Info: datos/chvac_reporte_2.pdf , page9 used on input line 1606.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
-File: datos/chvac_reporte_2.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_2.pdf, page 9>
-Package pdftex.def Info: datos/chvac_reporte_2.pdf , page9 used on input line 1606.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
-File: datos/chvac_reporte_2.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_2.pdf, page 9>
-Package pdftex.def Info: datos/chvac_reporte_2.pdf , page9 used on input line 1606.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
- [68
-
- <./datos/chvac_reporte_2.pdf>]
-<datos/chvac_reporte_2.pdf, id=1074, page=10, 611.28375pt x 793.96625pt>
-File: datos/chvac_reporte_2.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_2.pdf, page 10>
-Package pdftex.def Info: datos/chvac_reporte_2.pdf , page10 used on input line 1606.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
-File: datos/chvac_reporte_2.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_2.pdf, page 10>
-Package pdftex.def Info: datos/chvac_reporte_2.pdf , page10 used on input line 1606.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
-File: datos/chvac_reporte_2.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_2.pdf, page 10>
-Package pdftex.def Info: datos/chvac_reporte_2.pdf , page10 used on input line 1606.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
- [69
-
- <./datos/chvac_reporte_2.pdf>]
-<datos/chvac_reporte_2.pdf, id=1079, page=11, 611.28375pt x 793.96625pt>
-File: datos/chvac_reporte_2.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_2.pdf, page 11>
-Package pdftex.def Info: datos/chvac_reporte_2.pdf , page11 used on input line 1606.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
-File: datos/chvac_reporte_2.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_2.pdf, page 11>
-Package pdftex.def Info: datos/chvac_reporte_2.pdf , page11 used on input line 1606.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
-File: datos/chvac_reporte_2.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_2.pdf, page 11>
-Package pdftex.def Info: datos/chvac_reporte_2.pdf , page11 used on input line 1606.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
- [70
-
- <./datos/chvac_reporte_2.pdf>]
-<datos/chvac_reporte_2.pdf, id=1084, page=12, 611.28375pt x 793.96625pt>
-File: datos/chvac_reporte_2.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_2.pdf, page 12>
-Package pdftex.def Info: datos/chvac_reporte_2.pdf , page12 used on input line 1606.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
-File: datos/chvac_reporte_2.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_2.pdf, page 12>
-Package pdftex.def Info: datos/chvac_reporte_2.pdf , page12 used on input line 1606.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
-File: datos/chvac_reporte_2.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_2.pdf, page 12>
-Package pdftex.def Info: datos/chvac_reporte_2.pdf , page12 used on input line 1606.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
- [71
-
- <./datos/chvac_reporte_2.pdf>]
-<datos/chvac_reporte_2.pdf, id=1089, page=13, 611.28375pt x 793.96625pt>
-File: datos/chvac_reporte_2.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_2.pdf, page 13>
-Package pdftex.def Info: datos/chvac_reporte_2.pdf , page13 used on input line 1606.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
-File: datos/chvac_reporte_2.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_2.pdf, page 13>
-Package pdftex.def Info: datos/chvac_reporte_2.pdf , page13 used on input line 1606.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
-File: datos/chvac_reporte_2.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_2.pdf, page 13>
-Package pdftex.def Info: datos/chvac_reporte_2.pdf , page13 used on input line 1606.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
- [72
-
- <./datos/chvac_reporte_2.pdf>]
-<datos/chvac_reporte_2.pdf, id=1094, page=14, 611.28375pt x 793.96625pt>
-File: datos/chvac_reporte_2.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_2.pdf, page 14>
-Package pdftex.def Info: datos/chvac_reporte_2.pdf , page14 used on input line 1606.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
-File: datos/chvac_reporte_2.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_2.pdf, page 14>
-Package pdftex.def Info: datos/chvac_reporte_2.pdf , page14 used on input line 1606.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
-File: datos/chvac_reporte_2.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_2.pdf, page 14>
-Package pdftex.def Info: datos/chvac_reporte_2.pdf , page14 used on input line 1606.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
- [73
-
- <./datos/chvac_reporte_2.pdf>]
-<datos/chvac_reporte_2.pdf, id=1100, page=15, 611.28375pt x 793.96625pt>
-File: datos/chvac_reporte_2.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_2.pdf, page 15>
-Package pdftex.def Info: datos/chvac_reporte_2.pdf , page15 used on input line 1606.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
-File: datos/chvac_reporte_2.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_2.pdf, page 15>
-Package pdftex.def Info: datos/chvac_reporte_2.pdf , page15 used on input line 1606.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
-File: datos/chvac_reporte_2.pdf Graphic file (type pdf)
-<use datos/chvac_reporte_2.pdf, page 15>
-Package pdftex.def Info: datos/chvac_reporte_2.pdf , page15 used on input line 1606.
-(pdftex.def)             Requested size: 800.57306pt x 1039.82477pt.
- [74
-
- <./datos/chvac_reporte_2.pdf>] (main.aux
-LaTeX Info: Redefining \. on input line 11.
-LaTeX Info: Redefining \% on input line 11.
-)
- ***********
-LaTeX2e <2026-11-01>
-L3 programming layer <2026-11-26>
- ***********
-
-
-LaTeX Warning: There were undefined references.
-
-Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: 863B02A637D7D16771D2710D30292000;18484.
- ) 
-Here is how much of TeX's memory you used:
- 37782 strings out of 467432
- 760775 string characters out of 5413929
- 1273148 words of memory out of 5000000
- 66394 multiletter control sequences out of 15000+600000
- 705414 words of font info for 119 fonts, out of 8000000 for 9000
- 956 hyphenation exceptions out of 8191
- 92i,17n,131p,1064b,781s stack positions out of 10000i,1000n,20000p,200000b,200000s
-<C:/Program Files/MiKTeX/fonts/type1/public/lm/lmbx10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmbx12.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmbx9.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmex10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmmi10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmmi5.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmmi6.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmmi7.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmmi9.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmr10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmr12.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmr5.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmr6.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmr7.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmr9.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmri10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmri12.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmsy10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmsy6.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmsy7.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmsy9.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmtt10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmtt9.pfb>
-Output written on main.pdf (74 pages, 12413767 bytes).
-PDF statistics:
- 1259 PDF objects out of 1440 (max. 8388607)
- 238 named destinations out of 1000 (max. 500000)
- 1096 words of extra memory for PDF output out of 10000 (max. 10000000)
-
+Package pdftex.def Info: img/lapaz.png  used on input line 

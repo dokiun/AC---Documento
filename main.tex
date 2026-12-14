@@ -43,7 +43,7 @@
         \ifnum\i>1
             \clearpage
         \fi
-        \thispagestyle{plain}
+        \thispagestyle{fancy}
         \ifnum\i=1
             \def\alturareporte{\textwidth}%
         \else
@@ -1466,26 +1466,6 @@ Para las 14 tomas de extracción de laboratorio y las cuatro sanitarias se selec
 
 El presupuesto de presión del cálculo de ductos reservó $70\,\mathrm{Pa}$ en suministro, $30\,\mathrm{Pa}$ en retorno y $50\,\mathrm{Pa}$ en extracción por camino crítico. Los datos del difusor SCD representan aproximadamente $15$--$19\,\mathrm{Pa}$ de presión total en los puntos tabulados próximos; el resto del presupuesto de suministro cubre conexión y caja terminal. Estas reservas no se suman por cada terminal en paralelo.
 
-\section{Criterios y método de verificación acústica (Noise Criteria)}
-\label{sec:noise_criteria}
-
-El ruido de fondo admisible se fija según el uso de los recintos. Para los laboratorios docentes se adopta \textbf{NC~35}, el extremo inferior del intervalo NC/RC 35--50 indicado por ASHRAE para laboratorios de ciencias. Para las salas de cómputo, utilizadas como aulas, se adopta \textbf{NC~30}, valor recomendado para salones de clase \cite{ashrae_educational_acoustics,ashrae_noise_control}. Estos objetivos corresponden al ruido producido por el sistema HVAC en los espacios ocupados; no describen el ruido de los computadores, la actividad docente ni otras fuentes ajenas al sistema.
-
-\begin{table}[H]
-\centering\small
-\begin{tabularx}{\linewidth}{|X|r|X|}
-\hline
-\rowcolor{black!10}\textbf{Espacios} & \textbf{Objetivo} & \textbf{Criterio de selección} \\
-\hline
-14 laboratorios docentes P2 & NC 35 & Equipos, terminales y extracción compatibles con la comunicación docente. \\
-\hline
-4 salas de cómputo P1 y P2 & NC 30 & Prioridad a la inteligibilidad de la voz y a la baja emisión de los terminales. \\
-\hline
-\end{tabularx}
-\caption{Objetivos de ruido de fondo HVAC adoptados para los recintos del proyecto.}
-\label{tab:noise_criteria}
-\end{table}
-
 \part{Solución diseñada}
 
 \section{Distribución de aire: ubicación de UTAs y recorrido de ductos}
@@ -1498,6 +1478,13 @@ Se propone el trazado de las redes a partir de las plantas vectoriales del DWG y
 Se sitúan UTA-01 y UTA-02 en una \textbf{plataforma técnica exterior propuesta junto al borde norte, a nivel de cubierta}, próxima al sector central de las salas de cómputo. La plataforma es una adición de diseño con estructura propia, no un recinto ni una instalación existente en el DWG. Los rectángulos de los equipos indican posición de implantación y no dimensiones de un modelo comercial. Su disposición contempla acceso de mantenimiento, aislamiento de vibraciones y evacuación de condensados; la geometría de apoyos y las distancias de servicio se definirán con el equipo seleccionado y la coordinación estructural.
 
 UTA-01 alimenta exclusivamente los 14 laboratorios de P2. UTA-02 alimenta P2-C1, P2-C2, P1-C1 y P1-C2. Las tomas de aire exterior se sitúan en el sector norte de los manejadores y las descargas de extracción de laboratorios se proponen en el extremo este de las bandas de cubierta. Esta separación espacial es parte del trazado; la altura y distancia definitivas de las descargas requieren comprobar dispersión y evitar recirculación hacia tomas y ventanas.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\linewidth]{img/render_ubicacion_equipos_sede_rotulado.jpg}
+    \caption{Visualización conceptual de la implantación propuesta sobre la fotografía de la Sede de La Paz de la Figura~\ref{fig:edificio_la_paz}: UTA-01 y UTA-02 Carrier 39HQ, enfriadora Carrier 30RB-110 y extractores Greenheck CUE. La plataforma, los equipos y sus posiciones se representan con fines de diseño; las dimensiones, cargas sobre la estructura, accesos y distancias de servicio requieren coordinación de proyecto.}
+    \label{fig:render_ubicacion_equipos}
+\end{figure}
 
 \subsection{Redes de P2}
 
@@ -1585,6 +1572,30 @@ Para alimentar las baterías se selecciona como referencia una \textbf{enfriador
 
 Para extracción general se selecciona la familia comercial de ventilador centrífugo de descarga vertical \textbf{Greenheck CUE}, apta para montaje en cubierta y con rango de caudal y presión que engloba los cuatro puntos de la Tabla~\ref{tab:extraccion_presiones} \cite{greenheck_cue}. El cuadro de compra exige una unidad EX-LN a $1092\,\mathrm{L/s}$ y $200\,\mathrm{Pa}$, una EX-LS a $1456\,\mathrm{L/s}$ y $200\,\mathrm{Pa}$, y dos unidades EX-S1/EX-S2 a $315\,\mathrm{L/s}$ y $100\,\mathrm{Pa}$ cada una. Se elegirá la variante concreta en la curva certificada, incluyendo velocidad, potencia, espectro sonoro y separación entre descarga, tomas de aire y ventanas. Estas unidades aplican al uso docente general definido en este informe; una campana o un proceso con contaminantes específicos requiere extracción y tratamiento propios.
 
+\begin{figure}[H]
+    \centering
+    \begin{subfigure}[t]{0.31\linewidth}
+        \centering
+        \includegraphics[width=\linewidth,height=4.0cm,keepaspectratio]{img/carrier_39hq_catalogo.jpg}
+        \caption{Manejadora Carrier 39HQ, familia de UTA-01 y UTA-02.}
+        \label{fig:equipo_carrier_39hq}
+    \end{subfigure}\hfill
+    \begin{subfigure}[t]{0.31\linewidth}
+        \centering
+        \includegraphics[width=\linewidth,height=4.0cm,keepaspectratio]{img/carrier_30rb_catalogo.jpg}
+        \caption{Enfriadora Carrier AquaSnap 30RB.}
+        \label{fig:equipo_carrier_30rb}
+    \end{subfigure}\hfill
+    \begin{subfigure}[t]{0.31\linewidth}
+        \centering
+        \includegraphics[width=\linewidth,height=4.0cm,keepaspectratio]{img/greenheck_cue_manual.png}
+        \caption{Extractor de cubierta Greenheck CUE.}
+        \label{fig:equipo_greenheck_cue}
+    \end{subfigure}
+    \caption{Referencias visuales de las familias de equipos seleccionadas. Las imágenes de fabricante no fijan el tamaño ni la configuración exacta de compra; esta se determina con las hojas de selección para los puntos de trabajo de las Tablas~\ref{tab:seleccion_utas} y~\ref{tab:extraccion_presiones}. Fuentes: Carrier y Greenheck \cite{carrier_39hq,carrier_30rb,greenheck_cue_manual}.}
+    \label{fig:equipos_seleccionados}
+\end{figure}
+
 \subsection{Terminales comerciales y fabricación de ductos}
 
 El pedido de terminales queda definido por \textbf{72 Price SCD de módulo $600\times600\,\mathrm{mm}$ con cuello de 10 pulgadas}, \textbf{36 Price 80 de $610\times610\,\mathrm{mm}$} para retorno, \textbf{14 Price 80 de $405\times305\,\mathrm{mm}$} para extracción de laboratorio y \textbf{cuatro Price 80 de $405\times305\,\mathrm{mm}$} para extracción sanitaria. Las tablas de los fabricantes y los caudales, velocidades y pérdidas comprobados se presentan en la Sección~\ref{sec:rejillas_difusores} \cite{price_scd_catalogo,price_80_catalogo}. Se especifican marcos compatibles con el cielo raso realmente instalado y compuertas de balance en las conexiones, accesibles desde registros. Los $70/30/50\,\mathrm{Pa}$ reservados para suministro, retorno y extracción siguen siendo presupuestos de conjunto que deberán sustituirse por la suma de terminal, caja, conexión y accesorios seleccionados.
@@ -1593,13 +1604,64 @@ Para la red se adopta \textbf{conducto rectangular de chapa de acero galvanizado
 
 Se selecciona aislamiento elastomérico de celda cerrada \textbf{AF/ArmaFlex} o equivalente, de $25\,\mathrm{mm}$ en conductos fríos interiores y dos capas de $25\,\mathrm{mm}$ en los tramos fríos exteriores, con juntas y pasos sellados como barrera de vapor. La ficha declara conductividad del orden de $0.036\,\mathrm{W/(m\,K)}$ y exige protección para exposición UV \cite{armaflex_ficha}. En cubierta se añadirá revestimiento metálico impermeable y protección mecánica. El espesor interior ofrece una resistencia plana aproximada $R=0.025/0.036=0.69\,\mathrm{m^2K/W}$; el detalle ejecutado debe evitar puentes térmicos en colgantes, bridas y compuertas frente al punto de rocío exterior de $31.8\,^\circ\mathrm{C}$ calculado en la caracterización climática. Ningún conducto de $800\,\mathrm{mm}$ se alojará en el plenum de P1.
 
-\section{Comprobación acústica de la red diseñada}
+\section{Criterios y comprobación acústica (Noise Criteria)}
+\label{sec:noise_criteria}
 
-El NC de un recinto se determina comparando su \textbf{nivel de presión sonora en bandas de octava} con las curvas NC; gobierna la banda que alcanza la curva más alta. Por ello, una velocidad de ducto o una presión del ventilador no equivalen por sí solas a un valor NC \cite{ashrae_noise_control}. Se consideran, como mínimo, las bandas centrales de 63, 125, 250, 500, 1000, 2000 y 4000\,Hz y las contribuciones de suministro, retorno, radiación por el conducto y transmisión desde las UTAs y extractores. 
+\subsection{Objetivos por recinto}
 
-El dimensionamiento anterior limita las conexiones finales a $4.0\,\mathrm{m/s}$ y los conductos principales a $7.5\,\mathrm{m/s}$ como criterio inicial para evitar generación excesiva de ruido en ductos. Las UTAs se ubican en una plataforma exterior propuesta, con aislamiento de vibraciones; se ha reservado una pérdida de $60\,\mathrm{Pa}$ por silenciador en el presupuesto de cada circuito. 
+El ruido de fondo del sistema HVAC se limita a \textbf{NC~35} en los 14 laboratorios docentes de P2 y \textbf{NC~30} en las cuatro salas de cómputo, utilizadas como aulas. El primer objetivo toma el extremo inferior del intervalo NC/RC 35--50 indicado por ASHRAE para laboratorios de ciencias; el segundo corresponde al valor recomendado para salones de clase \cite{ashrae_educational_acoustics,ashrae_noise_control}. Los objetivos comprenden el ruido de suministro, retorno, extracción y equipos exteriores transmitido a los recintos; no incluyen la actividad docente ni los computadores.
 
-Para cerrar la comprobación se requerirán las potencias sonoras por banda de octava de las UTAs, extractores, difusores y rejillas al caudal y presión seleccionados; la atenuación por conducto, accesorios y silenciadores; y la corrección de sala según volumen y absorción. Con esos datos se calculará el nivel por banda en el punto ocupado y se verificará $NC\leq35$ en laboratorios y $NC\leq30$ en salas de cómputo. La pérdida de presión del silenciador elegido sustituirá el presupuesto de $60\,\mathrm{Pa}$ en la selección del ventilador.
+\begin{table}[H]
+\centering\small
+\begin{tabularx}{\linewidth}{|X|r|X|}
+\hline
+\rowcolor{black!10}\textbf{Espacios} & \textbf{Objetivo} & \textbf{Condición de aceptación} \\
+\hline
+14 laboratorios docentes P2 & NC 35 & Nivel combinado de cuatro difusores, dos rejillas de retorno, extracción y ruido propagado desde UTA-01 y cubierta. \\
+\hline
+4 salas de cómputo P1 y P2 & NC 30 & Nivel combinado de cuatro difusores, dos rejillas de retorno y ruido propagado desde UTA-02 y cubierta. \\
+\hline
+\end{tabularx}
+\caption{Objetivos de ruido de fondo HVAC para los recintos acondicionados.}
+\label{tab:noise_criteria}
+\end{table}
+
+\subsection{Fuentes acústicas de los equipos seleccionados}
+
+La selección comercial de la Sección~\ref{sec:seleccion_comercial} fija las familias de equipos, caudales y presiones de trabajo, pero no una curva sonora de una configuración fabricada. La Tabla~\ref{tab:acustica_equipos} separa los datos acústicos ya publicados de los que debe aportar cada hoja de selección. En particular, el NC de catálogo de un terminal es \emph{unitario} y no equivale al NC del aula con varios terminales funcionando a la vez.
+
+\begin{table}[H]
+\centering\scriptsize
+\begin{tabularx}{\linewidth}{|p{2.5cm}|X|X|}
+\hline
+\rowcolor{black!10}\textbf{Equipo y punto de diseño} & \textbf{Dato disponible} & \textbf{Dato exigido para verificar el recinto} \\
+\hline
+Carrier 39HQ, UTA-01: $9564\,\mathrm{L/s}$; UTA-02: $2898\,\mathrm{L/s}$ & Familias y presupuestos de presión de $968.3$ y $697.6\,\mathrm{Pa}$, respectivamente. & Potencia sonora por octava de cada ventilador en descarga, retorno y radiación de carcasa, a la velocidad y presión de la configuración elegida; atenuación real de sus secciones \cite{carrier_39hq}. \\
+\hline
+Carrier 30RB tamaño 110 & Enfriadora de condensación por aire ubicada en cubierta; no alimenta la red de ductos. & Potencia sonora exterior de la unidad y su configuración de ventiladores/compresores a la condición de diseño, para comprobar transmisión aérea y estructural hacia aulas y entorno \cite{carrier_30rb}. \\
+\hline
+Greenheck CUE: EX-LN, EX-LS, EX-S1 y EX-S2 & Cuatro extractores de descarga vertical; caudales y presiones de la Tabla~\ref{tab:extraccion_presiones}. & Espectro certificado por octavas de la variante seleccionada en cada punto, junto con la contribución a ductos de extracción, fachadas y tomas exteriores \cite{greenheck_cue}. \\
+\hline
+Price SCD: cuatro por sala & El catálogo tabula NC~17 a $382\,\mathrm{cfm}$ y NC~21 a $436\,\mathrm{cfm}$ para la cara y el cuello adoptados; los puntos de diseño están entre $354$ y $414\,\mathrm{cfm}$ por difusor. & Potencia sonora por octava de cada difusor a su caudal y con caja/conexión real; suma de cuatro fuentes en el punto ocupado \cite{price_scd_catalogo}. \\
+\hline
+Price 80: dos retornos por sala y tomas de extracción & La tabla de retorno consultada indica NC menor de 15 para una rejilla de $610\times610\,\mathrm{mm}$ en el intervalo considerado. & Espectro de los retornos y de las tomas $405\times305\,\mathrm{mm}$ a sus caudales; efecto de compuertas y conexiones \cite{price_80_catalogo}. \\
+\hline
+\end{tabularx}
+\caption{Información acústica aplicable a los equipos elegidos y datos necesarios para comprobar el NC de los recintos.}
+\label{tab:acustica_equipos}
+\end{table}
+
+\subsection{Método de cálculo y medidas de control}
+
+Se evaluarán las bandas de octava de 63 a $4000\,\mathrm{Hz}$ en el punto ocupado de cada tipo de sala. Para cada banda $b$, la potencia sonora certificada de cada fuente se corrige por atenuación del conducto, accesorios, silenciador, terminal y efecto de sala. Las contribuciones que llegan al recinto se suman energéticamente:
+\begin{equation}
+L_{p,\Sigma,b}=10\log_{10}\!\left(\sum_j 10^{L_{p,j,b}/10}\right).
+\end{equation}
+El espectro combinado se compara con la curva NC; gobierna la banda que alcance la curva más alta \cite{ashrae_noise_control}. Se calcula por separado el camino de suministro, el de retorno, la extracción y la transmisión por cubierta o fachada desde la 30RB y los CUE. El NC unitario de Price SCD o Price 80 no se suma aritméticamente ni demuestra por sí solo el cumplimiento de la Tabla~\ref{tab:noise_criteria}.
+
+Como medidas de diseño se mantienen velocidades máximas de $4.0\,\mathrm{m/s}$ en conexiones finales y $7.5\,\mathrm{m/s}$ en troncales, transiciones suaves, compuertas de balance fuera de las caras terminales y retorno conducido. Las dos 39HQ y la 30RB se apoyarán sobre aisladores de vibración; los cuatro CUE tendrán base y unión al conducto que limiten transmisión estructural. Las penetraciones de cubierta se sellarán y los ventiladores quedarán separados de ventanas y tomas de aire. El presupuesto de $60\,\mathrm{Pa}$ por silenciador de cada UTA es una reserva de presión: la atenuación y pérdida reales se introducirán tras seleccionar el silenciador con los espectros certificados.
+
+La aceptación acústica exige verificar $NC\leq35$ en laboratorios y $NC\leq30$ en cómputo con todos los equipos del escenario de diseño en funcionamiento, y medir el resultado durante la puesta en marcha. Mientras no se disponga de los espectros y configuraciones definitivas de 39HQ, 30RB y CUE, el informe establece objetivos y procedimiento de selección, sin atribuir un NC calculado a los recintos.
 
 \section{Sistema de control de ventilación y aire acondicionado}
 \label{sec:control_hvac}
@@ -1651,6 +1713,7 @@ En la recepción se medirán y registrarán los caudales de cada UTA, aire exter
 \begin{landscape}
 \appendix
 \part{Anexos}
+\thispagestyle{fancy}
 
 \section{Reporte 1: cálculo inicial sin sombreado exterior}
 \label{anexo:reporte1_chvac}
