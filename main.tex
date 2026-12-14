@@ -28,6 +28,7 @@
 \usepackage{comment}
 \usepackage{subcaption}
 \usepackage{longtable}
+\usepackage[most]{tcolorbox}
 \usepackage{pdfpages}
 
 % Márgenes
@@ -38,6 +39,8 @@
   right=2cm
 }
 
+
+
 % Espaciado
 \singlespacing
 
@@ -45,11 +48,11 @@
 \newcommand{\mydate}{\DTMtoday}
 
 % Definir título
-\newcommand{\documenttitle}{Bases y memoria de diseño del sistema de ventilación y aire acondicionado del Módulo 1 -- Sede de La Paz}
-\newcommand{\shorttitle}{Diseño HVAC del Módulo 1 -- Sede de La Paz}
+\newcommand{\documenttitle}{Bases y memoria de diseño del sistema de ventilación y aire acondicionado del Módulo 1 -- Sede de La Paz Universidad Nacional de Colombia}
+\newcommand{\shorttitle}{Diseño HVAC del Módulo 1 -- Sede de La Paz UNAL}
 
 % Materia o proyecto
-\newcommand{\materia}{Ventilación y aire acondicionado}
+\newcommand{\materia}{Ventilación y aire acondicionado (2016197)}
 
 % aumenta el espacio entre filas
 \renewcommand{\arraystretch}{1.5}
@@ -77,17 +80,16 @@
 % Título
 \begin{document}
 \noindent
-\begin{minipage}[c]{0.20\textwidth}
+\begin{minipage}[c]{0.25\textwidth}
     \centering
     \includegraphics[width=\linewidth]{img/UN.png}
 \end{minipage}\hfill
-\begin{minipage}[c]{0.75\textwidth}
+\begin{minipage}[c]{0.70\textwidth}
     \textbf{\LARGE{\documenttitle}} \\[0.1cm]
     \hrule
     \vspace{0.1cm}
     \textbf{\materia} \\[0.3cm]
-    \large{Julián Mateo Vargas Riveros, \textit{jvargasri@unal.edu.co}} \\
-    \large{Samuel Valderrama Gomez, \textit{savalderramag@unal.edu.co}} \\[0.3cm]
+    \large{Julián Mateo Vargas Riveros, \textit{jvargasri@unal.edu.co}} \\ [0.3cm]
     $\boxed{\text{\DTMtoday}}$ % Fecha
 \end{minipage}
 
@@ -188,11 +190,11 @@ La temperatura de bulbo seco y la humedad relativa empleadas proceden de promedi
 \subsection{Condiciones interiores de confort térmico}
 \label{sec:confort_pmv}
 
-Para determinar la temperatura interior del laboratorio se utiliza el modelo de voto medio predicho (PMV) y porcentaje predicho de insatisfechos (PPD), con el procedimiento de ANSI/ASHRAE 55-2023 para espacios acondicionados mecánicamente \cite{ashrae55_2023,cbe_confort}. La norma no establece una temperatura óptima única: el resultado depende de la temperatura del aire, la temperatura radiante media, la humedad, la velocidad del aire, la actividad y el aislamiento de la vestimenta.
+Para determinar la temperatura interior del laboratorio se utiliza el modelo de voto medio predicho (PMV) y porcentaje predicho de insatisfechos (PPD), con el procedimiento de ANSI/ASHRAE 55-2023 para espacios acondicionados mecánicamente \cite{ashrae55_2023,cbe_confort}. 
 
 \subsubsection{Escenario de diseño y método}
 
-Se adopta como escenario preliminar una práctica docente con trabajo ligero de pie frente a mesones. Los valores de actividad y vestimenta de la Tabla~\ref{tab:entradas_pmv} son hipótesis de diseño, pendientes de confirmar al definir los usos de los recintos; no corresponden a mediciones de ocupantes. El aislamiento de la bata se considera dentro del conjunto de ropa, sin asignar un valor universal a cualquier bata o equipo de protección.
+Se adopta como escenario preliminar una práctica docente con trabajo ligero de pie frente a mesones. Los valores de actividad y vestimenta de la Tabla~\ref{tab:entradas_pmv} son hipótesis para el diseño, El aislamiento de la bata se considera dentro del conjunto de ropa, sin asignar un valor universal a cualquier bata o equipo de protección.
 
 \begin{table}[H]
 \centering
@@ -223,9 +225,9 @@ Se empleó \texttt{pythermalcomfort}, versión 4.8.1, función \texttt{pmv\_ppd\
 v_r &= v+0.3(M-1)=0.22\,\mathrm{m/s},\\
 I_{cl,\mathrm{din}} &= I_{cl}\left(0.6+\frac{0.4}{M}\right)=0.62\,\mathrm{clo}.
 \end{align}
-Estas expresiones se evalúan con $M$ en met. El procedimiento ASHRAE implementado considera el efecto de enfriamiento mediante SET cuando corresponde; por ello no se sustituye simplemente la velocidad relativa en una evaluación PMV sin esa corrección.
+Estas expresiones se evalúan con $M$ en met. 
 
-Se buscó la raíz $\mathrm{PMV}(t_a,t_r=t_a)=0$, manteniendo las demás entradas constantes. Esta raíz representa neutralidad térmica para el escenario seleccionado, no un óptimo energético. La relación entre los indicadores es
+Se buscó la raíz $\mathrm{PMV}(t_a,t_r=t_a)=0$, manteniendo las demás entradas constantes. Esta raíz representa neutralidad térmica para el escenario seleccionado. La relación entre los indicadores es
 \begin{equation}
 \mathrm{PPD}=100-95\exp\left(-0.03353\,\mathrm{PMV}^{4}-0.2179\,\mathrm{PMV}^{2}\right).
 \end{equation}
@@ -233,7 +235,7 @@ Como criterio de aceptación del balance térmico global se utiliza $-0.5\leq\ma
 
 \subsubsection{Resultado y temperatura adoptada}
 
-La temperatura neutra calculada es $t_a=t_r=23.74\,^\circ\mathrm{C}$, con $\mathrm{PMV}\simeq0$ y $\mathrm{PPD}\simeq5\,\%$. Se adopta una \textbf{temperatura interior de diseño de $24\,^\circ\mathrm{C}$ y humedad relativa del $50\,\%$}. En este punto se obtiene $\mathrm{PMV}=+0.06$ y $\mathrm{PPD}=5.1\,\%$, compatibles con el criterio global indicado. Bajo las mismas hipótesis, los límites de PMV de $-0.5$ y $+0.5$ se alcanzan aproximadamente a $21.52$ y $25.94\,^\circ\mathrm{C}$, respectivamente; este intervalo calculado no se adopta como banda de control del equipo.
+La temperatura neutra calculada es $t_a=t_r=23.74\,^\circ\mathrm{C}$, con $\mathrm{PMV}\simeq0$ y $\mathrm{PPD}\simeq5\,\%$. Se adopta una temperatura interior de diseño de $24\,^\circ\mathrm{C}$ y humedad relativa del $50\,\%$. En este punto se obtiene $\mathrm{PMV}=+0.06$ y $\mathrm{PPD}=5.1\,\%$, compatibles con el criterio global indicado. Bajo las mismas hipótesis, los límites de PMV de $-0.5$ y $+0.5$ se alcanzan aproximadamente a $21.52$ y $25.94\,^\circ\mathrm{C}$, respectivamente.
 
 \begin{table}[H]
 \centering
@@ -257,8 +259,6 @@ Mayor actividad, vestimenta base & 1.60 & 0.70 & 23.35 & $+0.13$ \\
 \label{tab:sensibilidad_pmv}
 \end{table}
 
-El punto de $24\,^\circ\mathrm{C}$ satisface el criterio global PMV en los escenarios comparados. Su aplicación definitiva requiere confirmar la actividad y el conjunto de ropa, así como comprobar temperatura radiante, incidencia solar y velocidad del aire en la zona ocupada. El PMV por sí solo no verifica corrientes de aire, asimetría radiante, gradiente vertical ni otras causas de disconfort local; por tanto, este cálculo no constituye una declaración de cumplimiento integral de ASHRAE 55. Si el proceso del laboratorio exige otras condiciones o protección personal especial, se revisará la consigna. La ventilación y extracción necesarias para cada uso se definirán por separado.
-
 \section{Orientación del edificio}
 
 En general, la Sede de La Paz de la Universidad Nacional de Colombia se encuentra aproximadamente en las coordenadas $10.38999^\circ$ de latitud norte y $73.20042^\circ$ de longitud oeste. Para el modelo se adopta el norte hacia la parte superior de la vista de planta, tal como lo muestra la figura \ref{fig:norte}. Bajo esta referencia nominal, el eje longitudinal del edificio se orienta en dirección este--oeste. En consecuencia, sus fachadas longitudinales se orientan hacia el norte y el sur, mientras que sus fachadas transversales se orientan hacia el este y el oeste.
@@ -274,8 +274,7 @@ Para el análisis de las cargas térmicas del sistema de aire acondicionado, se 
 
 \section{Características del edificio y criterios constructivos}
 
-Para la elaboración de la base de diseño del sistema de aire acondicionado, se consideran los siguientes materiales
-de la edificación y criterios constructivos, que se detallan a continuación. Estos elementos son fundamentales para determinar la carga térmica y el comportamiento del sistema de climatización.
+Para la elaboración de la base de diseño del sistema de aire acondicionado, se consideran los siguientes materiales de la edificación y criterios constructivos, que se detallan a continuación. Estos elementos son fundamentales para determinar la carga térmica y el comportamiento del sistema de climatización.
 
 \subsection{Alturas y espacio para instalaciones}
 
@@ -300,38 +299,32 @@ Se conservan las alturas de $3.50\,\mathrm{m}$ para el primer piso y $4.30\,\mat
     \label{tab:alturas_edificio}
 \end{table}
 
-Estas diferencias representan una reserva nominal para el plenum de instalaciones. Inicialmente se considera distribución de aire mediante ductos.
-
 \subsection{Divisiones interiores}
 
 Se propone un sistema liviano de paneles de yeso reforzado, instalados a ambos lados de una perfilería metálica galvanizada, con una capa intermedia de aislamiento de fibra de poliéster de aproximadamente $50\,\mathrm{mm}$. Esta configuración busca limitar la transmisión térmica y acústica entre recintos sin introducir una masa elevada. Para el conjunto se exige una transmitancia máxima de $0.80\,\mathrm{W/(m^2 K)}$, incluidos los puentes térmicos de la perfilería. Su aplicación al modelo se establece en la sección~\ref{sec:master_partitions}.
 
 \subsection{Muros exteriores}
 
-Como cerramiento exterior se adopta mampostería de bloques de concreto celular autoclavado de $150\,\mathrm{mm}$ y densidad de $600\,\mathrm{kg/m^3}$, con revestimiento de mortero de $15\,\mathrm{mm}$ en cada cara y pintura exterior de tonalidad clara. Su transmitancia de diseño es $U=0.91\,\mathrm{W/(m^2 K)}$, según el cálculo de la sección~\ref{sec:master_walls}.
+Como cerramiento exterior se adopta mampostería de bloques de concreto celular autoclavado de $150\,\mathrm{mm}$ y densidad de $600\,\mathrm{kg/m^3}$, con revestimiento de mortero de $15\,\mathrm{mm}$ en cada cara y pintura interior de tonalidad clara. Su transmitancia de diseño es $U=0.91\,\mathrm{W/(m^2 K)}$, según el cálculo de la sección~\ref{sec:master_walls}.
 
 \subsection{Ventanas y protección solar}
 
 Se adopta carpintería de PVC con refuerzo interno y unidades de doble acristalamiento sellado, con cámara de aire y recubrimiento selectivo de control solar y baja emisividad. Se especifican para el conjunto de ventana $U_w=1.80\,\mathrm{W/(m^2 K)}$ y $\mathrm{SHGC}=0.35$; su representación CLTD mediante $SC=0.40$ se desarrolla en la sección~\ref{sec:master_glass}.
 
-En las fachadas este y oeste se estudiarán parasoles verticales exteriores; en las demás orientaciones se evaluarán aleros según la trayectoria solar y la geometría de los vanos. Sus dimensiones y su efecto de sombreado se incorporarán al modelo a partir de los planos.
+En las fachadas este y oeste se estudiarán parasoles verticales exteriores; en las demás orientaciones se evaluarán aleros según la trayectoria solar y la geometría de los vanos.
 
 \subsection{Cubierta}
 
 Se adopta para el diseño térmico una cubierta de losa maciza de concreto de $350\,\mathrm{mm}$, con formación de pendientes, aislamiento exterior continuo de poliisocianurato (PIR) de $60\,\mathrm{mm}$ y un sistema de impermeabilización compatible con acabado reflectivo claro \cite{doe_cool_roofs}. La transmitancia y la equivalencia CLTD se desarrollan en la sección~\ref{sec:master_roofs}.
 
-El espesor adoptado para el modelo térmico no se deduce de la altura del nivel. La solución estructural y su capacidad resistente se comprobarán de forma independiente del cálculo de cargas térmicas.
-
 \subsection{Iluminación y carga interna}
 
 Se plantea iluminación general con luminarias LED lineales o modulares de potencia nominal del orden de $30$ a $35\,\mathrm{W}$ por unidad. Para la primera estimación de carga térmica se adopta una densidad de potencia instalada de $10\,\mathrm{W/m^2}$. 
 
-La potencia instalada se obtendrá de $P_{\mathrm{ilum}}=p_{\mathrm{ilum}}A$, donde $A$ es el área del recinto y $p_{\mathrm{ilum}}$ la densidad de potencia adoptada. Al definir las luminarias se reemplazará esta estimación por la suma de sus potencias de entrada, incluidos sus controladores. Para CHVAC se establecerán los horarios de operación y la fracción de calor que llega al recinto o al espacio sobre el cielo raso. 
-
 \section{Áreas y espacios}
 \label{sec:areas_plano}
 
-A partir de los archivos de dibujo de Autocad \cite{dwg_modulo_lapaz}, se realizó un análisis detallado de las áreas y la organización de los espacios. El \textit{DWG} contiene planos de planta y de corte que permiten identificar los contornos de los recintos, los módulos interiores y las agrupaciones de espacios.
+A partir de los archivos de dibujo de Autocad \cite{dwg_modulo_lapaz}, se realizó un análisis detallado de las áreas y la organización de los espacios. 
 
 \subsection{Escala y procedimiento de medición}
 
@@ -349,18 +342,18 @@ Para cada contorno se aplicó la expresión de área poligonal
     \qquad (x_{n+1},y_{n+1})=(x_1,y_1)
 \end{equation}
 
-\subsection{Planta P1: inventario de contornos existentes}
+\subsection{Planta P1}
 
-La Figura~\ref{fig:p1_areas} relaciona los identificadores del informe con la geometría de la planta inferior. Las descripciones se basan en los rótulos y el mobiliario representado. Las expresiones izquierda, derecha, superior e inferior se refieren a la lámina. Para la base geométrica se confirmó posteriormente el norte hacia arriba, según se establece en la sección~\ref{sec:base_geometrica}.
+La Figura~\ref{fig:p1_areas} relaciona los identificadores del informe con la geometría de la planta inferior. Las descripciones se basan en los rótulos y el mobiliario representado. Para la base geométrica se confirmó posteriormente el norte hacia arriba, según se establece en la sección~\ref{sec:base_geometrica}.
 
 \begin{figure}[h]
     \centering
     \includegraphics[width=\linewidth]{img/planta_1_areas.png}
-    \caption{Planta P1, cota de referencia $-1.40\,\mathrm{m}$: contornos existentes e identificadores para el inventario de áreas. Elaboración propia a partir del DWG suministrado \cite{dwg_modulo_lapaz}.}
+    \caption{Planta P1, $-1.40\,\mathrm{m}$ (Sub-suelo). Elaboración propia a partir del DWG suministrado \cite{dwg_modulo_lapaz}.}
     \label{fig:p1_areas}
 \end{figure}
 
-\begin{table}[h]
+\begin{table}[H]
     \centering
     \small
     \rowcolors{2}{black!3}{white}
@@ -396,166 +389,42 @@ La Figura~\ref{fig:p1_areas} relaciona los identificadores del informe con la ge
     \label{tab:p1_areas}
 \end{table}
 
-Los dos contornos con puestos de cómputo presentan una envolvente de $12.00\times7.00\,\mathrm{m}$ con un entrante de $1.50\times1.04\,\mathrm{m}$; por tanto, cada área se comprueba mediante $12.00(7.00)-1.50(1.04)=82.44\,\mathrm{m^2}$. 
-
-En particular, P1-M1 se interpreta como un área abierta con mesas, comunicada con la circulación y sin una envolvente continua. 
-
-\subsection{Planta P2: agrupaciones y módulos interiores}
+\subsection{Planta P2}
 
 Los contornos originales de P2 agrupan varios recintos y parte de sus núcleos de apoyo. Se muestran en la Figura~\ref{fig:p2_areas} para distinguirlos de los módulos individuales utilizados en el levantamiento interior.
 
-\begin{figure}[h]
-    \centering
-    \includegraphics[width=\linewidth]{img/planta_2_areas.png}
-    \caption{Planta P2, cota de referencia $+3.50\,\mathrm{m}$: agrupaciones de la capa de áreas del DWG. \cite{dwg_modulo_lapaz}.}
-    \label{fig:p2_areas}
-\end{figure}
-
-\begin{table}[h]
-    \centering
-    \rowcolors{2}{black!3}{white}
-    \setlength{\arrayrulewidth}{0.6pt}
-    \arrayrulecolor{black}
-    \begin{tabularx}{\linewidth}{|l|X|l|r|}
-        \hline
-        \rowcolor{black!10}
-        \textbf{ID} & \textbf{Agrupación en la lámina} & \textbf{Handle DWG} & \textbf{Área ($\mathrm{m^2}$)} \\
-        \hline
-        P2-G1 & Superior izquierda & \texttt{26A77} & 295.80 \\
-        \hline
-        P2-G2 & Superior central & \texttt{26A79} & 165.00 \\
-        \hline
-        P2-G3 & Superior derecha & \texttt{26A78} & 303.79 \\
-        \hline
-        P2-G4 & Inferior & \texttt{26A7A} & 772.58 \\
-        \hline
-        \multicolumn{3}{|l|}{Subtotal de los cuatro contornos} & 1537.17 \\
-        \hline
-    \end{tabularx}
-    \caption{Superficies de agrupación de P2. No se suman a las áreas de los módulos interiores, pues se superponen con ellas.}
-    \label{tab:p2_agrupaciones}
-\end{table}
-
 La planta permite delimitar dieciséis módulos principales: catorce con mesones de laboratorio y dos con puestos de cómputo. Cada módulo mide $7.44\times10.70\,\mathrm{m}$ según los límites geométricos indicados, por lo que su superficie es $A_{\mathrm{mod}}=7.44(10.70)=79.608\,\mathrm{m^2}\simeq79.61\,\mathrm{m^2}$. La Figura~\ref{fig:p2_modulos} muestra la identificación individual.
 
-\begin{figure}[h]
+\begin{figure}[H]
     \centering
     \includegraphics[width=\linewidth]{img/planta_2_modulos.png}
     \caption{Delimitación de módulos interiores de P2. Los identificadores L y C describen el mobiliario de laboratorio y cómputo, respectivamente; no son nombres oficiales de dependencias\cite{dwg_modulo_lapaz}.}
     \label{fig:p2_modulos}
 \end{figure}
 
-\begin{table}[h]
-    \centering
-    \small
-    \rowcolors{2}{black!3}{white}
-    \setlength{\arrayrulewidth}{0.6pt}
-    \arrayrulecolor{black}
-    \begin{tabularx}{\linewidth}{|X|c|r|r|r|}
-        \hline
-        \rowcolor{black!10}
-        \textbf{Identificadores} & \textbf{Cantidad} & \textbf{Área unitaria ($\mathrm{m^2}$)} & \textbf{Área del grupo ($\mathrm{m^2}$)} & \textbf{Volumen del grupo ($\mathrm{m^3}$)} \\
-        \hline
-        P2-L01 a P2-L06, fila superior & 6 & 79.608 & 477.648 & 1194.120 \\
-        \hline
-        P2-C1 y P2-C2, fila superior & 2 & 79.608 & 159.216 & 398.040 \\
-        \hline
-        P2-L07 a P2-L14, fila inferior & 8 & 79.608 & 636.864 & 1592.160 \\
-        \hline
-        Total de módulos principales & 16 & --- & 1273.728 & 3184.320 \\
-        \hline
-    \end{tabularx}
-    \caption{Superficie de los módulos interiores de P2 y volumen ocupado con altura libre adoptada de $2.50\,\mathrm{m}$. Se conserva precisión adicional para evitar diferencias por redondeo al sumar.}
-    \label{tab:p2_modulos}
-\end{table}
-
-El volumen geométrico de un módulo hasta el cielo raso es $79.608(2.50)=199.020\,\mathrm{m^3}$. 
-
-\subsection{Aplicación al modelo de cargas}
-
-Para Elite Soft: CHVAC se podrán identificar los módulos de P2 mediante los códigos de la Figura~\ref{fig:p2_modulos}, conservando por separado sus fachadas, particiones, ocupación y equipos. 
+El volumen geométrico de un módulo de Laboratorio hasta el cielo raso es $79.608(2.50)=199.020\,\mathrm{m^3}$. 
 
 \section{Base geométrica para el modelo térmico}
 \label{sec:base_geometrica}
 
-\subsection{Criterios de referencia adoptados}
+\subsection{Dimensiones y linderos de los módulos de P2}
 
-Se adopta el norte hacia la parte superior de P2, la unidad de trabajo se mantiene en 1 unidad $=$ 1 metro por coherencia con las dimensiones de los bloques y con la diferencia vertical de $4.30\,\mathrm{m}$ entre planta superior y cubierta.
-
-\begin{figure}[h]
+\begin{figure}[H]
     \centering
     \includegraphics[width=\linewidth]{img/geometria_p2_cotas.png}
     \caption{Geometría horizontal prioritaria de P2 y norte adoptado. Las cotas corresponden a las referencias dibujadas y no al contorno exterior total de todos los elementos salientes\cite{dwg_modulo_lapaz}.}
     \label{fig:geometria_p2_cotas}
 \end{figure}
 
-\subsection{Dimensiones y linderos de los módulos de P2}
+Los dieciséis módulos conservan $7.44\,\mathrm{m}$ de ancho y $10.70\,\mathrm{m}$ de fondo interior.
 
-Los dieciséis módulos conservan $7.44\,\mathrm{m}$ de ancho y $10.70\,\mathrm{m}$ de fondo interior. Su perímetro geométrico es $2(7.44+10.70)=36.28\,\mathrm{m}$. No se modifica el área interior de $79.608\,\mathrm{m^2}$ previamente calculada.
-
-La distancia entre las caras interiores de los extremos oeste y este es $75.68\,\mathrm{m}$. Se comprueba como la suma de ocho módulos de $7.44\,\mathrm{m}$, cuatro núcleos de anchos $3.40$, $4.50$, $4.50$ y $3.40\,\mathrm{m}$ y tres particiones de $0.12\,\mathrm{m}$:
-\[
-    8(7.44)+3.40+4.50+4.50+3.40+3(0.12)=75.68\,\mathrm{m}.
-\]
 Cada módulo tiene un frente hacia la fachada perimetral y otro hacia la circulación central, ambos de $7.44\,\mathrm{m}$, además de dos linderos laterales de $10.70\,\mathrm{m}$.
-
-\begin{table}[h]
-    \centering
-    \small
-    \rowcolors{2}{black!3}{white}
-    \setlength{\arrayrulewidth}{0.6pt}
-    \arrayrulecolor{black}
-    \begin{tabularx}{\linewidth}{|>{\centering\arraybackslash}X|>{\centering\arraybackslash}X|>{\centering\arraybackslash}X|>{\centering\arraybackslash}X|}
-        \hline
-        \rowcolor{black!10}
-        \textbf{Módulo} & \textbf{Frente perimetral} & \textbf{Lindero oeste} & \textbf{Lindero este} \\
-        \hline
-        P2-L01 & Norte & Exterior oeste & Núcleo \\
-        \hline
-        P2-L02 & Norte & Núcleo & P2-L03 \\
-        \hline
-        P2-L03 & Norte & P2-L02 & Núcleo \\
-        \hline
-        P2-C1 & Norte & Núcleo & P2-C2 \\
-        \hline
-        P2-C2 & Norte & P2-C1 & Núcleo \\
-        \hline
-        P2-L04 & Norte & Núcleo & P2-L05 \\
-        \hline
-        P2-L05 & Norte & P2-L04 & Núcleo \\
-        \hline
-        P2-L06 & Norte & Núcleo & Exterior este \\
-        \hline
-        P2-L07 & Sur & Exterior oeste & Núcleo \\
-        \hline
-        P2-L08 & Sur & Núcleo & P2-L09 \\
-        \hline
-        P2-L09 & Sur & P2-L08 & Núcleo \\
-        \hline
-        P2-L10 & Sur & Núcleo & P2-L11 \\
-        \hline
-        P2-L11 & Sur & P2-L10 & Núcleo \\
-        \hline
-        P2-L12 & Sur & Núcleo & P2-L13 \\
-        \hline
-        P2-L13 & Sur & P2-L12 & Núcleo \\
-        \hline
-        P2-L14 & Sur & Núcleo & Exterior este \\
-        \hline
-    \end{tabularx}
-    \caption{Linderos de los módulos de P2. El frente hacia la galería tiene orientación opuesta al frente perimetral.}
-    \label{tab:linderos_p2}
-\end{table}
-
-Con altura libre de $2.50\,\mathrm{m}$, cada frente de $7.44\,\mathrm{m}$ representa una superficie vertical bruta de $18.60\,\mathrm{m^2}$ hasta el cielo raso y cada lindero de $10.70\,\mathrm{m}$ una superficie de $26.75\,\mathrm{m^2}$. 
 
 \subsection{Puertas y trazado de acristalamientos}
 
-Se localizaron dieciséis accesos a los módulos principales, uno por módulo, representados mediante el bloque \texttt{P-20}. La distancia entre los extremos de referencia del bloque es $1.80\,\mathrm{m}$. El bloque de alzado \texttt{PUERTA LABS ALZADO} mide $1.80\times2.15\,\mathrm{m}$. Su altura de $2.15\,\mathrm{m}$ se registra como patrón de referencia para utilizar un área de puerta de $3.87\,\mathrm{m^2}$ en las cargas.
+El dibujo también contiene líneas de vidrio en los dos frentes largos de los recintos: hacia la fachada perimetral y hacia la galería central. Se midió la longitud de los segmentos de la capa \texttt{A\_VENT\_VIDR} del DWG, recortándolos por los límites laterales de cada módulo y eliminando duplicados. Estas longitudes se presentan en la Tabla~\ref{tab:vidrio_lineal}.
 
-El dibujo también contiene líneas de vidrio en los dos frentes largos de los recintos: hacia la fachada perimetral y hacia la galería central. Se midió la longitud de los segmentos de la capa \texttt{A\_VENT\_VIDR}, recortándolos por los límites laterales de cada módulo y eliminando duplicados. Estas longitudes se presentan en la Tabla~\ref{tab:vidrio_lineal}; representan vidrio dibujado en planta, sin incluir el ancho de los perfiles.
-
-\begin{table}[h]
+\begin{table}[H]
     \centering
     \small
     \rowcolors{2}{black!3}{white}
@@ -575,14 +444,11 @@ El dibujo también contiene líneas de vidrio en los dos frentes largos de los r
     \label{tab:vidrio_lineal}
 \end{table}
 
-El patrón de fachada perimetral del corte presenta un vano inferior entre $1.20$ y $2.35\,\mathrm{m}$ sobre el piso de P2, y otro superior entre $2.45$ y $2.95\,\mathrm{m}$. Sus alturas brutas son $1.15$ y $0.50\,\mathrm{m}$; las líneas de vidrio del detalle miden $1.03$ y $0.38\,\mathrm{m}$ en vertical, respectivamente. La revisión conjunta distingue los apoyos estructurales de las líneas de cerramiento: los planos de vidrio hacia la galería del corte son coherentes con la franja central de P2. No se interpreta la distancia entre apoyos como profundidad del laboratorio. Las alturas del patrón se vincularán a los paños de cada zona, manteniendo por separado marcos, vidrio y plenum.
-
-Con el cielo raso a $2.50\,\mathrm{m}$, el marco del vano superior cruza esa cota; su vidrio, situado aproximadamente entre $2.51$ y $2.89\,\mathrm{m}$ sobre el piso de P2, queda \textbf{por encima del cielo raso, en el plenum}. La solución debe coordinar el encuentro entre ventana, cielo raso y plenum; no se eliminará del balance la ganancia solar que llegue a ese espacio. Los paños hacia la galería requieren su propia altura y condición de borde; no se les asignará automáticamente el patrón de fachada perimetral ni se considerarán adiabáticos. Su exposición al aire exterior dependerá del cerramiento de la circulación, que se verificará al definir el alcance de acondicionamiento.
+El patrón de fachada perimetral del corte presenta un vano inferior entre $1.20$ y $2.35\,\mathrm{m}$ sobre el piso de P2, y otro superior entre $2.45$ y $2.95\,\mathrm{m}$. Sus alturas brutas son $1.15$ y $0.50\,\mathrm{m}$; las líneas de vidrio del detalle miden $1.03$ y $0.38\,\mathrm{m}$ en vertical, respectivamente. 
 
 \subsection{Niveles, losas y reserva vertical para instalaciones}
 
-El corte permite identificar una zona abierta inferior a $-1.40\,\mathrm{m}$, un datum de referencia en $0.00\,\mathrm{m}$, la planta superior en $+3.50\,\mathrm{m}$ y la cubierta en $+7.80\,\mathrm{m}$. La diferencia entre los dos últimos niveles es $4.30\,\mathrm{m}$, coherente con la altura del segundo piso adoptada para el proyecto. No se utilizará la cota $-1.40\,\mathrm{m}$ como nivel único de todos los recintos de P1: los cortes muestran desniveles y no identifican sin ambigüedad la correspondencia de todos los recintos inferiores del plano.
-
+El corte permite identificar una zona abierta inferior a $-1.40\,\mathrm{m}$, un datum de referencia en $0.00\,\mathrm{m}$, la planta superior en $+3.50\,\mathrm{m}$ y la cubierta en $+7.80\,\mathrm{m}$. La diferencia entre los dos últimos niveles es $4.30\,\mathrm{m}$. 
 
 \begin{figure}[H]
     \centering
@@ -602,60 +468,6 @@ El corte permite identificar una zona abierta inferior a $-1.40\,\mathrm{m}$, un
     \caption{Cortes arquitectónicos pasados a limpio a partir de las entidades del DWG \cite{dwg_modulo_lapaz}. Se conservan la geometría y los niveles del dibujo; se resaltan vidrio y aleros. La línea magenta discontinua representa el cielo raso de diseño a $2.50\,\mathrm{m}$ sobre P2, añadido como referencia y no como elemento original del DWG.}
     \label{fig:geometria_corte}
 \end{figure}
-
-Se mantienen las alturas nominales de $3.50$ y $4.30\,\mathrm{m}$ y el cielo raso a $2.50\,\mathrm{m}$ definidos para el diseño. No obstante, las diferencias nominales de $1.00$ y $1.80\,\mathrm{m}$ no son espacios libres garantizados. En el corte de referencia se representan espesores de $0.17\,\mathrm{m}$ en el entrepiso y $0.35\,\mathrm{m}$ en la cubierta, además de vigas que descienden respecto de las losas. Tomando P1 en el datum $0.00\,\mathrm{m}$ únicamente para esta comparación, resultan las reservas locales de la Tabla~\ref{tab:reservas_corte}.
-
-\begin{table}[h]
-    \centering
-    \rowcolors{2}{black!3}{white}
-    \setlength{\arrayrulewidth}{0.6pt}
-    \arrayrulecolor{black}
-    \begin{tabularx}{\linewidth}{|>{\centering\arraybackslash}X|>{\centering\arraybackslash}X|>{\centering\arraybackslash}X|>{\centering\arraybackslash}X|}
-
-        \hline
-        \rowcolor{black!10}
-        \textbf{Nivel} & \textbf{Nominal (m)} & \textbf{Intradós de losa (m)} & \textbf{Intradós de viga (m)} \\
-        \hline
-        P1, con piso en datum 0.00 & 1.00 & 0.83 & 0.43 \\
-        \hline
-        P2, con piso en +3.50 & 1.80 & 1.45 & 1.05 \\
-        \hline
-    \end{tabularx}
-    \caption{Reservas verticales locales obtenidas del corte, pendientes de coordinación con los recintos y la estructura de la planta prioritaria. No constituyen gálibos mínimos de todo el recorrido.}
-    \label{tab:reservas_corte}
-\end{table}
-
-Las reservas se comprobarán también frente a soportes, aislamiento y cruces de redes. En particular, la referencia de $0.43\,\mathrm{m}$ bajo viga en P1 impide dimensionar los ductos suponiendo un plenum libre de un metro en cualquier punto.
-
-\section{Criterios de diseño del sistema}
-\label{sec:criterios_bod}
-
-La caracterización anterior fija la localización, orientación, geometría, envolvente y usos que alimentan el cálculo. Para el sistema mecánico se adoptan los siguientes parámetros rectores; sus procedimientos y resultados se desarrollan en la memoria de cálculo, y la implantación se presenta en la solución diseñada.
-
-\begin{table}[H]
-\centering\small
-\begin{tabularx}{\linewidth}{|X|X|}
-\hline
-\rowcolor{black!10}\textbf{Aspecto} & \textbf{Base de diseño adoptada} \\
-\hline
-Condiciones de cálculo & Interior $24\,^\circ\mathrm{C}$ y $50\,\%$ HR; exterior usado en CHVAC $36\,^\circ\mathrm{C}$ de bulbo seco y $25\,^\circ\mathrm{C}$ de bulbo húmedo. El mes de cálculo es marzo. \\
-\hline
-Organización del sistema & Dos UTAs de volumen constante: UTA-01 para 14 laboratorios de P2 y UTA-02 para cuatro salas de cómputo de P1 y P2. Retorno por ductos; extracción independiente de laboratorios y sanitarios. \\
-\hline
-Ventilación y ocupación & Aire exterior de diseño $2548\,\mathrm{L/s}$ para UTA-01 y $696\,\mathrm{L/s}$ para UTA-02. Perfiles horarios de personas, iluminación y equipos definidos en CHVAC. \\
-\hline
-Dimensionamiento de ductos & Fricción objetivo $\leq0.80\,\mathrm{Pa/m}$; velocidad $\leq7.5\,\mathrm{m/s}$ en troncales y $\leq4.0\,\mathrm{m/s}$ en conexiones finales. Secciones rectangulares de chapa galvanizada, con sellado y aislamiento de la red fría. \\
-\hline
-Circuito de agua fría & Enfriadora de aire y baterías de agua fría de las dos UTAs; temperaturas de ida/retorno $7/12\,^\circ\mathrm{C}$ y caudal conjunto de referencia $14.15\,\mathrm{L/s}$. \\
-\hline
-Acústica y control & Objetivos $NC\leq35$ en laboratorios y $NC\leq30$ en cómputo. DDC para caudal de aire exterior medido, temperatura de impulsión, extracción, agua fría, alarmas y horarios. \\
-\hline
-\end{tabularx}
-\caption{Parámetros rectores del BOD. Los caudales y capacidades finales provienen del Reporte 2 de CHVAC; los criterios de red y de control se aplican en las partes siguientes.}
-\label{tab:criterios_bod}
-\end{table}
-
-El BOD registra qué se diseñará y bajo cuáles condiciones. Los resultados numéricos extensos de CHVAC, la verificación de secciones y presiones de ductos, la selección de terminales y la comprobación acústica se presentan por separado para distinguir datos de partida, cálculo y solución constructiva.
 
 \clearpage
 \part{Memoria de cálculo}
@@ -697,13 +509,13 @@ Opening Hour / Closing Hour & 1 / 24 \\
 \label{tab:chvac_cargas_generales}
 \end{table}
 
-La densidad de ocupación representa la propuesta de $22$ personas por laboratorio de $79.608\,\mathrm{m^2}$: $79.608/22=3.6185\,\mathrm{m^2/persona}$, redondeada a $3.62$. Es una capacidad de diseño por comprobar con los puestos y la distribución, no una densidad normativa. Se mantiene el $100\,\%$ de ocupación de diseño durante las horas activas del perfil, sin una reducción adicional de diversidad. Las salas de cómputo tendrán su ocupación y actividad especificadas por zona.
+La densidad de ocupación representa la propuesta de $22$ personas por laboratorio de $79.608\,\mathrm{m^2}$: $79.608/22=3.6185\,\mathrm{m^2/persona}$, redondeada a $3.62$. Se mantiene el $100\,\%$ de ocupación de diseño durante las horas activas del perfil, sin una reducción adicional de diversidad. 
 
-Como referencia de ganancias por ocupantes, ASHRAE Handbook---Fundamentals tabula para trabajo ligero de pie y desplazamiento, a $24\,^\circ\mathrm{C}$, $75\,\mathrm{W}$ sensibles y $55\,\mathrm{W}$ latentes por persona \cite{ashrae_ganancias_ocupantes}. La configuración mostrada conserva los $75\,\mathrm{W}$ sensibles y adopta \textbf{$60\,\mathrm{W}$ latentes}: un incremento de $5\,\mathrm{W/persona}$ respecto de esa referencia. Por tanto, el valor latente de la captura se registra como decisión de diseño con margen adicional, y no como reproducción literal de la tabla ASHRAE. Para $22$ personas resultan $1650\,\mathrm{W}$ sensibles y $1320\,\mathrm{W}$ latentes antes de aplicar el perfil horario. En las salas de cómputo se distinguirá la actividad sentada; la misma referencia tabula $70\,\mathrm{W}$ sensibles y $45\,\mathrm{W}$ latentes para trabajo sentado muy ligero.
+Como referencia de ganancias por ocupantes, ASHRAE Handbook---Fundamentals tabula para trabajo ligero de pie y desplazamiento, a $24\,^\circ\mathrm{C}$, $75\,\mathrm{W}$ sensibles y $55\,\mathrm{W}$ latentes por persona \cite{ashrae_ganancias_ocupantes}. La configuración mostrada conserva los $75\,\mathrm{W}$ sensibles y adopta \textbf{$60\,\mathrm{W}$ latentes}: un incremento de $5\,\mathrm{W/persona}$ respecto de esa referencia. Para $22$ personas resultan $1650\,\mathrm{W}$ sensibles y $1320\,\mathrm{W}$ latentes antes de aplicar el perfil horario. En las salas de cómputo se distinguirá la actividad sentada; la misma referencia tabula $70\,\mathrm{W}$ sensibles y $45\,\mathrm{W}$ latentes para trabajo sentado muy ligero.
 
-La iluminación de $10\,\mathrm{W/m^2}$ conserva la asignación de diseño del proyecto, equivalente a $796.08\,\mathrm{W}$ por módulo. No se presenta como potencia obtenida de un inventario definitivo ni como límite normativo. La entrada general de equipos se fija en cero para evitar sumar una asignación genérica a las cargas que se introducirán individualmente por zona. Este cero no representa ausencia de equipos: el inventario, sus consumos de operación y los factores aplicables deberán incorporarse antes de dar por cerrado el cálculo de cargas.
+La iluminación de $10\,\mathrm{W/m^2}$ es equivalente a $796.08\,\mathrm{W}$ por módulo. 
 
-Las horas 1 y 24 abarcan el día completo para la búsqueda del máximo de carga. No significan ocupación continua: los perfiles 1, 2 y 3 determinan la variación horaria de personas, luminarias y equipos, respectivamente, según la configuración ya documentada.
+Los perfiles 1, 2 y 3 determinan la variación horaria de personas, luminarias y equipos, respectivamente, según la configuración ya documentada.
 
 \begin{figure}[H]
     \centering
@@ -715,7 +527,7 @@ Las horas 1 y 24 abarcan el día completo para la búsqueda del máximo de carga
 \subsection{Configuración de condiciones de diseño en CHVAC}
 \label{sec:chvac_indoor_outdoor}
 
-La Figura~\ref{fig:chvac_indoor_outdoor} registra la configuración de la ventana \textit{Indoor/Outdoor Design Conditions} en unidades SI. La condición interior de $24\,^\circ\mathrm{C}$ y $50\,\%$ de humedad relativa corresponde al punto de diseño evaluado mediante PMV en la sección~\ref{sec:confort_pmv}. La captura muestra marzo como mes de cálculo y temperaturas exteriores de bulbo seco y húmedo de $36$ y $25\,^\circ\mathrm{C}$, respectivamente; estos valores documentan la configuración mostrada y difieren del estado exterior presentado en la Tabla~\ref{tab:propiedades_exteriores}.
+La Figura~\ref{fig:chvac_indoor_outdoor} registra la configuración de la ventana \textit{Indoor/Outdoor Design Conditions} en unidades SI. La condición interior de $24\,^\circ\mathrm{C}$ y $50\,\%$ de humedad relativa corresponde al punto de diseño evaluado mediante PMV en la sección~\ref{sec:confort_pmv}. La captura muestra marzo como mes de cálculo por ser el mas caluroso y temperaturas exteriores de bulbo seco y húmedo de $36$ y $25\,^\circ\mathrm{C}$, respectivamente.
 
 \begin{figure}[H]
     \centering
@@ -727,9 +539,9 @@ La Figura~\ref{fig:chvac_indoor_outdoor} registra la configuración de la ventan
 \subsection{Perfiles horarios de operación en CHVAC}
 \label{sec:chvac_perfiles}
 
-La Figura~\ref{fig:chvac_perfiles} documenta los perfiles diarios de personas, luminarias y equipos. En esta ventana, el código \texttt{C} representa el $100\,\%$ de la carga correspondiente y \texttt{0} una fracción nula. Los valores se aplican a la carga definida para cada recinto, por lo que el perfil no sustituye la determinación de ocupación ni de potencia instalada.
+La Figura~\ref{fig:chvac_perfiles} documenta los perfiles diarios de personas, luminarias y equipos. En esta ventana, el código \texttt{C} representa el $100\,\%$ de la carga correspondiente y \texttt{0} una fracción nula. 
 
-En el perfil de personas se registra \texttt{C} en las columnas horarias de 08:00 a 11:00 y de 14:00 a 18:00. Para luminarias y equipos se registra \texttt{C} de 07:00 a 11:00 y de 14:00 a 20:00. Las demás columnas de estos tres perfiles contienen \texttt{0}, incluida la pausa de 12:00 y 13:00. El perfil adicional \texttt{24HR} mantiene \texttt{C} durante las veinticuatro horas y queda disponible para cargas de operación continua. Estos intervalos identifican las columnas de la captura, incluidos sus extremos.
+En el perfil de personas se registra \texttt{C} en las columnas horarias de 08:00 a 11:00 y de 14:00 a 18:00. Para luminarias y equipos se registra \texttt{C} de 07:00 a 11:00 y de 14:00 a 20:00. Las demás columnas de estos tres perfiles contienen \texttt{0}, incluida la pausa de 12:00 y 13:00. El perfil adicional \texttt{24HR} mantiene \texttt{C} durante las veinticuatro horas y queda disponible para cargas de operación continua.
 
 \begin{figure}[H]
     \centering
@@ -742,19 +554,19 @@ En el perfil de personas se registra \texttt{C} en las columnas horarias de 08:0
 \subsection{Master Data: definición de cubierta (Roofs)}
 \label{sec:master_roofs}
 
-En \textit{Master Data}, pestaña \textit{Roofs}, se define el tipo de cubierta utilizado en el modelo de cargas. Se adopta para el diseño térmico una losa maciza de concreto de $0.35\,\mathrm{m}$, aislamiento exterior continuo de poliisocianurato (PIR) de $0.06\,\mathrm{m}$ e impermeabilización con acabado claro reflectivo. El recinto dispone de cielo raso suspendido a $2.50\,\mathrm{m}$. Esta composición es una decisión de diseño del proyecto; no constituye una identificación del sistema estructural existente ni su dimensionamiento resistente.
+En \textit{Master Data}, pestaña \textit{Roofs}, se define el tipo de cubierta utilizado en el modelo de cargas. Se adopta para el diseño térmico una losa maciza de concreto de $0.35\,\mathrm{m}$, aislamiento exterior continuo de poliisocianurato (PIR) de $0.06\,\mathrm{m}$ e impermeabilización con acabado claro reflectivo. El recinto dispone de cielo raso suspendido a $2.50\,\mathrm{m}$. 
 
 \subsubsection{Transmitancia térmica de la cubierta}
 
 Se adoptan conductividades de cálculo de $\lambda_c=1.70\,\mathrm{W/(m\,K)}$ para el concreto y $\lambda_{\mathrm{PIR}}=0.026\,\mathrm{W/(m\,K)}$ para el aislamiento. Este último valor corresponde a una especificación comercial de PIR para cubiertas en el intervalo de espesores que incluye $60\,\mathrm{mm}$ \cite{recticel_pir_cubiertas}. Para las películas superficiales se emplean $R_{si}=0.13$ y $R_{se}=0.04\,\mathrm{m^2 K/W}$, con flujo térmico descendente en refrigeración. El cálculo unidimensional por unidad de superficie es
-\begin{align}
+\begin{align*}
 R_{\mathrm{tot}}&=R_{si}+\frac{e_c}{\lambda_c}+\frac{e_{\mathrm{PIR}}}{\lambda_{\mathrm{PIR}}}+R_{se}\\
 &=0.13+\frac{0.35}{1.70}+\frac{0.06}{0.026}+0.04
-=2.684\,\mathrm{m^2 K/W},\\
+=2.684\,\mathrm{m^2 K/W}\\
 U&=\frac{1}{R_{\mathrm{tot}}}=0.373\,\mathrm{W/(m^2 K)}
-\simeq\boxed{0.37\,\mathrm{W/(m^2 K)}}.
-\end{align}
-No se acredita resistencia adicional a la impermeabilización, la formación de pendientes, el cielo raso ni la cámara del plenum. Por tanto, el valor ingresado corresponde a la composición de concreto y PIR con sus películas superficiales; la modelación del plenum se coordinará con las zonas y el sistema de retorno. Este cálculo no incluye puentes térmicos por fijaciones o discontinuidades del aislamiento.
+\simeq\boxed{0.37\,\mathrm{W/(m^2 K)}}
+\end{align*}
+El valor ingresado corresponde a la composición de concreto y PIR con sus películas superficiales; la modelación del plenum se coordinará con las zonas y el sistema de retorno. Este cálculo no incluye puentes térmicos por fijaciones o discontinuidades del aislamiento.
 
 \subsubsection{Parámetros ingresados en CHVAC}
 
@@ -783,26 +595,25 @@ El número ASHRAE 12 representa la equivalencia seleccionada dentro del catálog
 \subsection{Master Data: definición de muros exteriores (Walls)}
 \label{sec:master_walls}
 
-El proyecto utiliza el método \textbf{CLTD}, confirmado en la configuración general de CHVAC. Por ello, las definiciones de cubierta y muros se introducen en las tablas superiores de \textit{Master Data}; las tablas RTS no intervienen en este cálculo.
+El proyecto utiliza el método CLTD, confirmado en la configuración general de CHVAC. Por ello, las definiciones de cubierta y muros se introducen en las tablas superiores de \textit{Master Data}.
 
 Para los muros exteriores se adopta, de exterior a interior, revestimiento de mortero de $15\,\mathrm{mm}$ con pintura clara, bloque de concreto celular autoclavado de $150\,\mathrm{mm}$ y revestimiento interior de mortero de $15\,\mathrm{mm}$. Se especifica concreto celular de densidad $600\,\mathrm{kg/m^3}$ y conductividad de cálculo $0.17\,\mathrm{W/(m\,K)}$, consistente con los datos técnicos del fabricante de referencia \cite{solbet_aac}. Para el mortero se adoptan una densidad de $1800\,\mathrm{kg/m^3}$ y una conductividad de cálculo de $0.70\,\mathrm{W/(m\,K)}$.
 
 \subsubsection{Transmitancia y equivalencia térmica}
 
-Se consideran las resistencias superficiales $R_{si}=0.13$ y $R_{se}=0.04\,\mathrm{m^2 K/W}$ para transferencia horizontal a través del muro. Sin acreditar resistencia térmica a la pintura, se obtiene
-\begin{align}
+Se consideran las resistencias superficiales $R_{si}=0.13$ y $R_{se}=0.04\,\mathrm{m^2 K/W}$ para transferencia horizontal a través del muro se obtiene:
+\begin{align*}
 R_{\mathrm{muro}}&=0.13+\frac{0.015}{0.70}+\frac{0.15}{0.17}+\frac{0.015}{0.70}+0.04\\
 &=1.095\,\mathrm{m^2 K/W},\\
 U_{\mathrm{muro}}&=\frac{1}{R_{\mathrm{muro}}}=0.913\,\mathrm{W/(m^2 K)}
 \simeq\boxed{0.91\,\mathrm{W/(m^2 K)}}.
-\end{align}
-Este valor representa la sección corriente del cerramiento; los elementos estructurales de concreto y otras discontinuidades del aislamiento térmico del bloque requieren superficies y propiedades propias en el balance cuando estén presentes.
+\end{align*}
 
 La masa superficial calculada es
-\begin{equation}
+\begin{equation*}
 m''=0.15(600)+2(0.015)(1800)=144\,\mathrm{kg/m^2}.
-\end{equation}
-Se selecciona el \textbf{grupo F} como equivalencia del catálogo CLTD, atendiendo a la construcción de mampostería y a la cercanía de esta masa con las referencias de $142$ a $145\,\mathrm{kg/m^2}$ mostradas por CHVAC. Esta selección aproxima la respuesta térmica del cerramiento dentro de las categorías disponibles; no implica igualdad exacta de difusividad, capacidad térmica o distribución de capas con los ejemplos del catálogo. La transmitancia se introduce independientemente mediante el cálculo anterior.
+\end{equation*}
+Se selecciona el \textbf{grupo F} como equivalencia del catálogo CLTD, atendiendo a la construcción de mampostería y a la cercanía de esta masa con las referencias de $142$ a $145\,\mathrm{kg/m^2}$ mostradas por CHVAC. Esta selección aproxima la respuesta térmica del cerramiento dentro de las categorías disponibles. La transmitancia se introduce independientemente mediante el cálculo anterior.
 
 \begin{table}[H]
 \centering
@@ -822,8 +633,7 @@ Color & L (Light) & Acabado exterior de tonalidad clara en el entorno rural de l
 \label{tab:master_walls}
 \end{table}
 
-La definición se asignará a los paños opacos exteriores de concreto celular, descontando los vanos correspondientes. Las divisiones interiores de paneles de yeso con aislamiento se definirán por separado en \textit{Partitions}; no se les asigna automáticamente este muro exterior.
-
+La definición se asignará a los paños opacos exteriores de concreto celular, descontando los vanos correspondientes. Las divisiones interiores de paneles de yeso con aislamiento se definirán por separado en \textit{Partitions}.
 
 \subsection{Master Data: definición de ventanas (Glass)}
 \label{sec:master_glass}
@@ -869,9 +679,7 @@ No se acredita reducción adicional por persianas o cortinas interiores. Los par
 \subsection{Master Data: definición de divisiones interiores (Partitions)}
 \label{sec:master_partitions}
 
-En la pestaña \textit{Partitions} se definen las divisiones interiores y las diferencias de temperatura que determinan su carga por transmisión. Se adopta el sistema de paneles de yeso sobre perfilería metálica galvanizada, con aislamiento intermedio de fibra de poliéster de $50\,\mathrm{mm}$, descrito en los criterios constructivos. Para el conjunto se especifica una transmitancia máxima de $U=0.80\,\mathrm{W/(m^2 K)}$, valor utilizado en el modelo de cargas.
-
-Esta transmitancia es una \textbf{prestación exigida al sistema completo}, incluidos los perfiles, juntas y encuentros; no se presenta como resultado certificado ni como cálculo por capas del sistema descrito. La solución seleccionada deberá acreditar el cumplimiento de esa prestación. La conducción por los perfiles metálicos debe considerarse al evaluar el conjunto, pues reduce la resistencia efectiva respecto de una sección que solo atraviese el aislamiento \cite{drywall_puentes_termicos}.
+En la pestaña \textit{Partitions} se definen las divisiones interiores y las diferencias de temperatura que determinan su carga por transmisión. Se adopta el sistema de paneles de yeso sobre perfilería metálica galvanizada, con aislamiento intermedio de fibra de poliéster de $50\,\mathrm{mm}$, descrito en los criterios constructivos. Para el conjunto se especifica una transmitancia máxima de $U=0.80\,\mathrm{W/(m^2 K)}$, valor utilizado en el modelo de cargas. \cite{drywall_puentes_termicos}.
 
 \begin{table}[H]
 \centering
@@ -890,23 +698,23 @@ Esta transmitancia es una \textbf{prestación exigida al sistema completo}, incl
 \label{tab:master_partitions}
 \end{table}
 
-Para el tipo 1, ambos recintos se consideran simultáneamente acondicionados a $24\,^\circ\mathrm{C}$; por tanto, la diferencia de temperatura y la carga neta por transmisión son nulas. Esta condición se aplica únicamente cuando coinciden las condiciones de operación de ambos lados; si difieren sus horarios o consignas, se revisará el lindero correspondiente.
+Para el tipo 1, ambos recintos se consideran simultáneamente acondicionados a $24\,^\circ\mathrm{C}$; por tanto, la diferencia de temperatura y la carga neta por transmisión son nulas. Esta condición se aplica únicamente cuando coinciden las condiciones de operación de ambos lados.
 
-Para el tipo 2 se adopta $36\,^\circ\mathrm{C}$ como condición de diseño del recinto vecino cerrado sin climatizar, frente a $24\,^\circ\mathrm{C}$ en el laboratorio. Esta temperatura es una hipótesis de cálculo del espacio adyacente, no una medición ni el resultado de su balance térmico. De este modo,
-\begin{equation}
-\Delta T_{\mathrm{refrig}}=36-24=12\,^\circ\mathrm{C},
+Para el tipo 2 se adopta $36\,^\circ\mathrm{C}$ como condición de diseño del recinto vecino cerrado sin climatizar, frente a $24\,^\circ\mathrm{C}$ en el laboratorio. De este modo,
+\begin{equation*}
+\Delta T_{\mathrm{refrig}}=36-24=12\,^\circ\mathrm{C}
 \qquad
-\dot Q_{\mathrm{part}}=UA\Delta T=0.80A(12)=9.60A\,\mathrm{W},
-\end{equation}
-con $A$ en $\mathrm{m^2}$. En cada recinto se asignará la superficie neta de la división que corresponda, considerando por separado los vanos y otros elementos con distintas propiedades.
+\dot Q_{\mathrm{part}}=UA\Delta T=0.80A(12)=9.60A\,\mathrm{W}
+\end{equation*}
+con $A$ en $\mathrm{m^2}$. En cada recinto se asignará la superficie neta de la división que corresponda.
 
-Se introduce \textit{Heat T-D} = 0 porque el alcance de dimensionamiento adoptado es refrigeración y no se calcula una demanda de calefacción; este valor no afirma que en todo momento exista diferencia térmica nula. Las filas 3 y 4 quedan sin utilizar. Las particiones tipo 1 y 2 no sustituyen las definiciones de pisos ni cielos. Un cerramiento hacia una galería abierta se modelará con condición exterior, sin asignarle automáticamente el tipo 2.
+Se introduce \textit{Heat T-D} = 0 porque el alcance de dimensionamiento adoptado es refrigeración y no se calcula una demanda de calefacción.
 
 
 \subsection{Master Data: sombreado exterior (Shading)}
 \label{sec:master_shading}
 
-Se definen dos dispositivos para P2-C1: el alero exterior de la banda inferior norte (tipo 1) y la cubierta sobre la galería, frente al vidrio de la fila 2 (tipo 2). Las dimensiones se introducen en metros.
+Se definen dos de alero exterior de la banda inferior norte (tipo 1) y la cubierta sobre la galería, frente al vidrio de la fila 2 (tipo 2). Las dimensiones se introducen en metros.
 
 \begin{table}[H]
 \centering
@@ -940,7 +748,7 @@ Height of Left Fin & 0 & 0 \\
 \label{tab:master_shading}
 \end{table}
 
-El tipo 1 representa el alero continuo de $0.10\,\mathrm{m}$ de espesor; sus extensiones laterales se miden mirando el vidrio desde el exterior. El tipo 2 tiene una proyección de $3.05\,\mathrm{m}$ y una separación de $0.70\,\mathrm{m}$ sobre el vidrio modelado hasta el cielo raso. Para este segundo tipo se adopta una simplificación conservadora con extensiones laterales nulas, sin acreditar sombra adicional por continuidad lateral. No se incluyen aletas verticales.
+El tipo 1 representa el alero continuo de $0.10\,\mathrm{m}$ de espesor; sus extensiones laterales se miden mirando el vidrio desde el exterior. El tipo 2 tiene una proyección de $3.05\,\mathrm{m}$ y una separación de $0.70\,\mathrm{m}$ sobre el vidrio modelado hasta el cielo raso. Para este segundo tipo se adopta una simplificación conservadora con extensiones laterales nulas. No se incluyen aletas verticales.
 
 \begin{figure}[H]
     \centering
@@ -949,9 +757,7 @@ El tipo 1 representa el alero continuo de $0.10\,\mathrm{m}$ de espesor; sus ext
     \label{fig:chvac_shading_c1}
 \end{figure}
 
-La correspondencia en P2-C1 es \textit{Shade} 1 para la fila 1 de Glass y \textit{Shade} 2 para la fila 2. El coeficiente del acristalamiento permanece en $SC=0.40$; la sombra exterior se representa mediante la geometría del dispositivo.
-
-\subsubsection{Resumen Master Data}
+\subsection{Resumen Master Data}
 
 \begin{figure}[H]
     \centering
@@ -992,13 +798,13 @@ La correspondencia en P2-C1 es \textit{Shade} 1 para la fila 1 de Glass y \texti
 \subsection{Cargas de equipos para la definición de zonas}
 \label{sec:equipos_zonas}
 
-Se distinguen dos usos en P2: las salas de cómputo P2-C1 y P2-C2, y los catorce laboratorios docentes P2-L01 a P2-L14. Para estos últimos se adopta una misma asignación general de equipos, sin diferenciar potencias por carrera. Las siguientes cargas constituyen la base de diseño del proyecto; no son un inventario levantado en la sede ni mediciones de sus equipos. La iluminación y las ganancias por personas se calculan por separado.
+Se distinguen dos usos en P2: las salas de cómputo P2-C1 y P2-C2, y los catorce laboratorios docentes P2-L01 a P2-L14. Para estos últimos se adopta una misma asignación general de equipos. Las siguientes cargas constituyen la base de diseño del proyecto; no son un inventario levantado en la sede ni mediciones de sus equipos. La iluminación y las ganancias por personas se calculan por separado.
 
 \subsubsection{Salas de cómputo: ThinkCentre neo}
 
-Se selecciona como equipo de referencia el \textbf{Lenovo ThinkCentre neo 50s Gen 5}, sin afirmar que sea la configuración exacta instalada en la universidad. Se consideran $24$ puestos de estudiante y uno docente por sala, cada uno con un monitor Lenovo ThinkVision E24-30. La ficha del monitor indica $12\,\mathrm{W}$ típicos y $29\,\mathrm{W}$ máximos; se adopta $30\,\mathrm{W}$ por monitor para diseño \cite{lenovo_e24_consumo}.
+Se selecciona como equipo de referencia el \textbf{Lenovo ThinkCentre neo 50s Gen 5}. Se consideran $24$ puestos de estudiante y uno docente por sala, cada uno con un monitor Lenovo ThinkVision E24-30. La ficha del monitor indica $12\,\mathrm{W}$ típicos y $29\,\mathrm{W}$ máximos; se adopta $30\,\mathrm{W}$ por monitor para diseño \cite{lenovo_e24_consumo}.
 
-Para la unidad de cómputo se asignan $100\,\mathrm{W}$ de entrada eléctrica durante el uso docente, como estimación de diseño para una configuración sin tarjeta gráfica dedicada. Este valor no es un consumo activo certificado del modelo. El registro ENERGY STAR consultado para una configuración neo 50s Gen 5 informa $12.0\,\mathrm{W}$ en reposo corto y $10.6\,\mathrm{W}$ en reposo largo; estos estados no se utilizan como carga de una clase en actividad \cite{neo_energystar}. Tampoco se equipara la potencia nominal de su fuente de alimentación con el consumo del computador. La asignación se revisará si se seleccionan configuraciones con GPU dedicada o cargas intensivas sostenidas.
+Para la unidad de cómputo se asignan $100\,\mathrm{W}$ de entrada eléctrica durante el uso docente. El registro ENERGY STAR consultado para una configuración neo 50s Gen 5 informa $12.0\,\mathrm{W}$ en reposo corto y $10.6\,\mathrm{W}$ en reposo largo \cite{neo_energystar}. 
 
 \begin{table}[H]
 \centering
@@ -1020,27 +826,19 @@ Proyector Epson PowerLite W49, modo normal a 100--120 V & 1 & 345 & 345 \\
 \label{tab:equipos_computo}
 \end{table}
 
-El consumo del proyector corresponde a la especificación del fabricante para alimentación de $100$ a $120\,\mathrm{V}$ \cite{epson_w49_consumo}. Se calcula
-\begin{equation}
-\dot Q_{\mathrm{comp}}=25(100+30)+345=3595\,\mathrm{W},
-\end{equation}
-equivalente a $45.16\,\mathrm{W/m^2}$ para $79.608\,\mathrm{m^2}$. Esta carga se asigna al perfil \textbf{3, Equipos}, sin reducción adicional de simultaneidad en sus horas activas. Se supone apagado de estos equipos fuera de ese perfil; no se incluye un servidor de funcionamiento continuo en las salas.
+El consumo del proyector corresponde a la especificación del fabricante para alimentación de $100$ a $120\,\mathrm{V}$ \cite{epson_w49_consumo}. Se calcula $\dot Q_{\mathrm{comp}}=25(100+30)+345=3595\,\mathrm{W}$ equivalente a $45.16\,\mathrm{W/m^2}$ para $79.608\,\mathrm{m^2}$. 
 
 \subsubsection{Asignación común para los laboratorios docentes}
 
-ASHRAE Handbook---Fundamentals presenta un rango orientativo de ganancias por equipos de laboratorio de $50$ a $220\,\mathrm{W/m^2}$ y destaca la variabilidad de su uso \cite{ashrae_equipos_2025}. Para el alcance docente general adoptado se selecciona \textbf{$50\,\mathrm{W/m^2}$}, extremo inferior de esa referencia; no se interpreta como mínimo normativo ni como comprobación de cada laboratorio. Esta asignación reemplaza las estimaciones diferenciadas por carrera discutidas inicialmente e incluye todos los equipos de banco, cómputo de apoyo, proyección y refrigeración considerados en cada laboratorio.
+ASHRAE Handbook---Fundamentals presenta un rango orientativo de ganancias por equipos de laboratorio de $50$ a $220\,\mathrm{W/m^2}$ y destaca la variabilidad de su uso \cite{ashrae_equipos_2025}. Para el alcance docente general adoptado se selecciona \textbf{$50\,\mathrm{W/m^2}$}, extremo inferior de esa referencia. Esta asignación incluye todos los equipos de banco, cómputo de apoyo, proyección y refrigeración considerados en cada laboratorio. $\dot Q_{\mathrm{lab,total}}=50(79.608)=3980.40\,\mathrm{W}$.
 
-\begin{equation}
-\dot Q_{\mathrm{lab,total}}=50(79.608)=3980.40\,\mathrm{W}.
-\end{equation}
-
-Se incluye \textbf{un refrigerador por laboratorio}, con una asignación de ganancia sensible continua de \textbf{$200\,\mathrm{W}$}. Es una decisión de diseño con margen: una referencia de la OMS presenta potencias eléctricas indicativas de $60$ a $160\,\mathrm{W}$ para refrigeradores de laboratorio \cite{oms_equipos_salud}. No se atribuyen $200\,\mathrm{W}$ medidos a un modelo específico. Se modela este aporte al $100\,\%$ durante las veinticuatro horas, sin descuento por ciclado del compresor, como envolvente de diseño y no como predicción del consumo diario. El refrigerador dispone de condensador dentro del recinto; no se suma por separado su capacidad frigorífica a esta asignación neta de calor al local.
+Se incluye un refrigerador por laboratorio, con una asignación de ganancia sensible continua de \textbf{$200\,\mathrm{W}$}. Es una decisión de diseño con margen: una referencia de la OMS presenta potencias eléctricas indicativas de $60$ a $160\,\mathrm{W}$ para refrigeradores de laboratorio \cite{oms_equipos_salud}. Se modela este aporte al $100\,\%$ durante las veinticuatro horas, sin descuento por ciclado del compresor.
 
 Para conservar el total adoptado sin doble conteo se separan dos componentes:
-\begin{align}
+\begin{align*}
 \dot Q_{\mathrm{lab,clase}}&=3980.40-200=3780.40\,\mathrm{W},\\
 \dot Q_{\mathrm{lab}}(h)&=3780.40\,f_3(h)+200\,f_4(h),
-\end{align}
+\end{align*}
 donde $f_3$ es la fracción horaria del perfil \textbf{3, Equipos}, y $f_4=1$ corresponde al perfil \textbf{4, 24HR}. Fuera de las horas activas de clase permanecen los $200\,\mathrm{W}$ del refrigerador. El perfil 24HR ya existente no se modifica.
 
 \begin{table}[H]
@@ -1063,9 +861,9 @@ Cada laboratorio, total coincidente en horas activas & 3980.40 & Combinado \\
 \label{tab:equipos_perfiles}
 \end{table}
 
-Se conserva en cero la entrada general \textit{Equipment Watts per Square Meter}; las cargas anteriores se introducirán por zona, representando separadamente sus perfiles. No se asignará todo el laboratorio al perfil 3, pues ello apagaría también el refrigerador en el modelo. Si la pantalla de zona admite un único perfil para la entrada agregada de equipos, se utilizará una entrada adicional compatible o un perfil combinado equivalente, manteniendo el mismo balance horario; esta representación deberá comprobarse al configurar Zones.
+Se conserva en cero la entrada general \textit{Equipment Watts per Square Meter}; las cargas anteriores se introducirán por zona, representando separadamente sus perfiles.
 
-Para esta base se tratan las potencias indicadas como ganancias sensibles liberadas al recinto. No se agrega una carga latente genérica por equipos. Procesos con evaporación, campanas, hornos de gran potencia o equipos de refrigeración especiales requieren una definición propia de carga y ventilación, y no se consideran cubiertos automáticamente por la asignación docente general.
+Para esta base se tratan las potencias indicadas como ganancias sensibles liberadas al recinto. 
 
 \subsection{Zones: configuración de recintos}
 \label{sec:zones}
@@ -1079,7 +877,25 @@ La cubierta referencia el tipo 1 sobre toda el área de la zona, con G.Refl. = 2
 
 Se fijan $22$ personas, con $75\,\mathrm{W}$ sensibles y $60\,\mathrm{W}$ latentes por persona heredados de la configuración general. La iluminación hereda $10\,\mathrm{W/m^2}$ (aproximadamente $796\,\mathrm{W}$) y se ingresan $3780\,\mathrm{W}$ de equipos de clase, según el valor registrado en la captura. Los perfiles efectivos son 1 para personas, 2 para iluminación y 3 para equipos.
 
-
+\begin{figure}[H]
+    \centering
+    \begin{subfigure}[t]{0.49\linewidth}
+        \centering
+        \vspace{0pt}
+        \includegraphics[width=\linewidth]{img/chvac_zona_p2_l01_main.png}
+        \caption{Main: geometría y cargas internas.}
+        \label{fig:zona_p2_l01_main}
+    \end{subfigure}\hfill
+    \begin{subfigure}[t]{0.49\linewidth}
+        \centering
+        \vspace{0pt}
+        \includegraphics[width=\linewidth]{img/chvac_zona_p2_l01_misc.png}
+        \caption{Miscellaneous: ventilación y parámetros de cálculo.}
+        \label{fig:zona_p2_l01_misc}
+    \end{subfigure}
+    \caption{Configuración de la zona 1, P2-L01, en CHVAC.}
+    \label{fig:zona_p2_l01_configuracion}
+\end{figure}
 
 \paragraph{Miscellaneous.}
 \label{sec:zona_p2_l01_misc}
@@ -1128,30 +944,10 @@ Se fijan $22$ personas, con $75\,\mathrm{W}$ sensibles y $60\,\mathrm{W}$ latent
     \label{tab:zona_p2_l01_misc}
 \end{table}
 
-\begin{figure}[H]
-    \centering
-    \begin{subfigure}[t]{0.49\linewidth}
-        \centering
-        \vspace{0pt}
-        \includegraphics[width=\linewidth]{img/chvac_zona_p2_l01_main.png}
-        \caption{Main: geometría y cargas internas.}
-        \label{fig:zona_p2_l01_main}
-    \end{subfigure}\hfill
-    \begin{subfigure}[t]{0.49\linewidth}
-        \centering
-        \vspace{0pt}
-        \includegraphics[width=\linewidth]{img/chvac_zona_p2_l01_misc.png}
-        \caption{Miscellaneous: ventilación y parámetros de cálculo.}
-        \label{fig:zona_p2_l01_misc}
-    \end{subfigure}
-    \caption{Configuración de la zona 1, P2-L01, en CHVAC.}
-    \label{fig:zona_p2_l01_configuracion}
-\end{figure}
-
 \subsubsection{Zona 4: P2-C1, sala de cómputo}
 \label{sec:zona_p2_c1}
 
-\begin{figure}[H]
+\begin{figure}[h]
     \centering
     \begin{subfigure}[t]{0.49\linewidth}
         \centering
@@ -1213,12 +1009,12 @@ Se fijan $22$ personas, con $75\,\mathrm{W}$ sensibles y $60\,\mathrm{W}$ latent
     \label{fig:uta01_main_general}
 \end{figure}
 
-\subsection{Resultados del cálculo y consideración del sombreado}
+\subsection{Resultados del cálculo de cargas y consideración del sombreado}
 \label{sec:resultados_chvac}
 
 Se efectuaron dos corridas de cálculo con CHVAC mediante el método CLTD. El Reporte 1, incluido en el Anexo~\ref{anexo:reporte1_chvac}, corresponde al modelo inicial sin asignación de dispositivos de sombreado exterior a los vidrios. Posteriormente se incorporaron las definiciones de \textit{Shading} a las zonas y se generó el Reporte 2, presentado en el Anexo~\ref{anexo:reporte2_chvac}, que se adopta como resultado final del cálculo de cargas del proyecto.
 
-En la segunda corrida se emplean dos tipos de protección: alero exterior de $1.10\,\mathrm{m}$ de proyección, separado $0.06\,\mathrm{m}$ sobre el vidrio, y cubierta hacia la galería de $3.05\,\mathrm{m}$ de proyección, separada $0.70\,\mathrm{m}$. La repetición de estas protecciones en ambas mitades de P2 es una simplificación de simetría adoptada para el diseño, no una correspondencia exacta de todos los cortes del DWG. El Reporte 2 también registra los tipos 1 y 2 en los vidrios norte y sur de las dos salas de P1; esta asignación se conserva como parte de la simplificación geométrica del modelo adoptado.
+En la segunda corrida se emplean dos tipos de protección: alero exterior de $1.10\,\mathrm{m}$ de proyección, separado $0.06\,\mathrm{m}$ sobre el vidrio, y cubierta hacia la galería de $3.05\,\mathrm{m}$ de proyección, separada $0.70\,\mathrm{m}$. El Reporte 2 también registra los tipos 1 y 2 en los vidrios norte y sur de las dos salas de P1; esta asignación se conserva como parte de la simplificación geométrica del modelo adoptado.
 
 \begin{table}[H]
 \centering
@@ -1250,7 +1046,7 @@ Máximo del edificio en marzo & 14:00 & 15:00 \\
 \label{tab:comparacion_reportes_chvac}
 \end{table}
 
-La reducción de la carga total entre corridas es de aproximadamente $2.08\,\mathrm{kW}$, equivalente al $0.70\,\%$. Los valores corresponden a máximos calculados a horas distintas; por tanto, la comparación expresa el cambio de demanda máxima entre modelos, no una reducción uniforme de la carga solar durante toda la jornada ni un ahorro anual de energía. El Reporte 2 distingue superficies de vidrio sombreadas y no sombreadas; un porcentaje de sombra nulo en determinada orientación y hora no implica ausencia de un dispositivo asignado.
+La reducción de la carga total entre corridas es de aproximadamente $2.08\,\mathrm{kW}$, equivalente al $0.70\,\%$. Los valores corresponden a máximos calculados a horas distintas; por tanto, la comparación expresa el cambio de demanda máxima entre modelos
 
 \subsubsection{Balance final adoptado}
 
@@ -1286,20 +1082,63 @@ Reserva calculada & 0.114 & 0.04 \\
 
 La carga sensible es $213.191\,\mathrm{kW}$ y la latente $82.431\,\mathrm{kW}$. La ventilación aporta $59.451\,\mathrm{kW}$ de carga latente, por lo que el tratamiento del aire exterior exige considerar tanto enfriamiento como deshumidificación. Las condiciones interiores utilizadas son $24\,^{\circ}\mathrm{C}$ y $50\,\%$ de humedad relativa; el aire exterior de diseño es de $36\,^{\circ}\mathrm{C}$ de bulbo seco y $25\,^{\circ}\mathrm{C}$ de bulbo húmedo.
 
-La UTA-01 atiende los 14 laboratorios de P2, con suministro calculado de $9564\,\mathrm{L/s}$ y aire exterior de $2548\,\mathrm{L/s}$. La UTA-02 atiende las cuatro salas de cómputo de P1 y P2, con suministro de $2898\,\mathrm{L/s}$ y aire exterior de $696\,\mathrm{L/s}$. La diferencia de $1\,\mathrm{L/s}$ entre la suma de los suministros mostrados por manejador y el resumen del edificio procede del redondeo de presentación.
+La UTA-01 atiende los 14 laboratorios de P2, con suministro calculado de $9564\,\mathrm{L/s}$ y aire exterior de $2548\,\mathrm{L/s}$. La UTA-02 atiende las cuatro salas de cómputo de P1 y P2, con suministro de $2898\,\mathrm{L/s}$ y aire exterior de $696\,\mathrm{L/s}$. 
 
-El resultado adoptado conserva las cargas de equipos efectivamente introducidas: $3780\,\mathrm{W}$ por laboratorio y $3595\,\mathrm{W}$ por sala de cómputo, con el perfil operativo 3. No se adiciona en esta corrida una carga independiente de refrigerador de $200\,\mathrm{W}$ con perfil 24HR. La cifra final de $295.62\,\mathrm{kW}$ corresponde a potencia térmica de refrigeración y no a demanda eléctrica del sistema.
+El resultado adoptado conserva las cargas de equipos efectivamente introducidas: $3780\,\mathrm{W}$ por laboratorio y $3595\,\mathrm{W}$ por sala de cómputo, con el perfil operativo 3. No se adiciona en esta corrida una carga independiente de refrigerador de $200\,\mathrm{W}$ con perfil 24HR. 
 
 \subsection{Conclusiones del cálculo térmico}
 \label{sec:conclusiones_chvac}
 
-El modelo adoptado comprende 18 zonas acondicionadas, aproximadamente $1439\,\mathrm{m^2}$ y una ocupación de 408 personas. El cálculo final establece una demanda máxima de refrigeración de $295.62\,\mathrm{kW}$ ($84.06\,\mathrm{TR}$), equivalente a aproximadamente $205\,\mathrm{W/m^2}$, bajo las condiciones de diseño y los perfiles de uso definidos en este informe.
+\begin{tcolorbox}[
+    colback=black,
+    colframe=black,
+    coltext=white,
+    boxrule=0pt,
+    arc=2mm,
+    left=4mm,
+    right=4mm,
+    top=3mm,
+    bottom=3mm
+]
+El modelo adoptado comprende 18 zonas acondicionadas, aproximadamente
+$1439\,\mathrm{m^2}$ y una ocupación de 408 personas en aforo completo. El cálculo final establece una demanda máxima de refrigeración de $\mathbf{295.62\,\mathrm{kW}}$ o lo que es lo mismo unas $\mathbf{84.06\,\mathrm{TR}}$, equivalente a aproximadamente $205\,\mathrm{W/m^2}$, bajo las condiciones de diseño y los perfiles de uso definidos en este informe.
+\end{tcolorbox}
 
 La ventilación y las cargas internas dominan el balance: el aire exterior representa el $36.06\,\%$ de la demanda y los equipos y ocupantes suman el $40.73\,\%$. Por ello, el acondicionamiento debe atender simultáneamente la extracción de calor sensible y la remoción de humedad, especialmente en el tratamiento del aire de renovación.
 
-La incorporación del sombreado exterior reduce la demanda máxima calculada respecto al caso inicial. Su efecto sobre el total es moderado porque no elimina las cargas de ventilación, equipos ni ocupación. Esta comparación respalda la función de los dispositivos solares como medida complementaria al desempeño térmico de la envolvente.
+La incorporación del sombreado exterior reduce la demanda máxima calculada respecto al caso inicial. Su efecto sobre el total es moderado porque no elimina las cargas de ventilación, equipos ni ocupación.
 
-Se adopta la distribución en dos manejadores: $229.64\,\mathrm{kW}$ para los laboratorios de P2 y $65.98\,\mathrm{kW}$ para las salas de cómputo. Estos valores, junto con los caudales calculados, constituyen el dimensionamiento térmico de referencia del proyecto. La selección comercial debe comprobar esas capacidades en las condiciones de operación especificadas, sin confundir toneladas de refrigeración con consumo eléctrico ni añadir márgenes arbitrarios al balance calculado.
+Se adopta la distribución en dos manejadores:
+
+\begin{tcolorbox}[
+    colback=black,
+    colframe=black,
+    coltext=white,
+    boxrule=0pt,
+    arc=2mm,
+    left=4mm,
+    right=4mm,
+    top=3mm,
+    bottom=3mm
+]
+$229.64\,\mathrm{kW}$ ($65.30\,\mathrm{TR}$) para los laboratorios de P2.
+\end{tcolorbox}
+
+\begin{tcolorbox}[
+    colback=black,
+    colframe=black,
+    coltext=white,
+    boxrule=0pt,
+    arc=2mm,
+    left=4mm,
+    right=4mm,
+    top=3mm,
+    bottom=3mm
+]
+$65.98\,\mathrm{kW}$ ($18.76\,\mathrm{TR}$) para las salas de cómputo.
+\end{tcolorbox}
+
+Estos valores, junto con los caudales calculados, constituyen el dimensionamiento térmico de referencia del proyecto. 
 
 \begin{figure}[H]
     \centering
@@ -1311,24 +1150,24 @@ Se adopta la distribución en dos manejadores: $229.64\,\mathrm{kW}$ para los la
 \section{Dimensionamiento de conductos y pérdidas de presión}
 \label{sec:dimensionamiento_ductos}
 
-Se dimensionan las redes del recorrido propuesto, representado en los planos de la Sección~\ref{sec:distribucion_aire}, mediante el cálculo de fricción y pérdidas dinámicas descrito en ASHRAE \cite{ashrae_duct_design_2017,ashrae_fitting_2021}. Se establece un cálculo de diseño con geometría de ejes, caudales y accesorios adoptados; las pérdidas de los elementos comerciales se contabilizan separadamente como presupuestos de selección, no como prestaciones verificadas de fabricantes.
+Se dimensionan las redes del recorrido propuesto, representado en los planos de la Sección~\ref{sec:distribucion_aire}, mediante el cálculo de fricción y pérdidas dinámicas descrito en ASHRAE \cite{ashrae_duct_design_2017,ashrae_fitting_2021}. Se establece un cálculo de diseño con geometría de ejes, caudales y accesorios adoptados.
 
 \subsection{Datos de cálculo y selección de secciones}
 
-Se adoptan conductos rectangulares de chapa galvanizada, rugosidad absoluta $\varepsilon=0.09\,\mathrm{mm}$, densidad representativa $\rho=1.18\,\mathrm{kg/m^3}$ y viscosidad cinemática $\nu=1.53\times10^{-5}\,\mathrm{m^2/s}$. Son valores de cálculo del proyecto. Las dimensiones interiores se seleccionan en pasos de $50\,\mathrm{mm}$, con relación de lados no superior a 3. Se busca la menor sección que cumpla simultáneamente una fricción no mayor de $0.80\,\mathrm{Pa/m}$ y velocidades no superiores a $7.5\,\mathrm{m/s}$ en conductos principales o $4.0\,\mathrm{m/s}$ en conexiones finales a los recintos. Estos límites son criterios de diseño adoptados, no una demostración del cumplimiento de Noise Criteria.
+Se adoptan conductos rectangulares de chapa galvanizada, rugosidad absoluta $\varepsilon=0.09\,\mathrm{mm}$, densidad representativa $\rho=1.18\,\mathrm{kg/m^3}$ y viscosidad cinemática $\nu=1.53\times10^{-5}\,\mathrm{m^2/s}$. Son valores de cálculo del proyecto. Las dimensiones interiores se seleccionan en pasos de $50\,\mathrm{mm}$, con relación de lados no superior a 3. Se busca la menor sección que cumpla simultáneamente una fricción no mayor de $0.80\,\mathrm{Pa/m}$ y velocidades no superiores a $7.5\,\mathrm{m/s}$ en conductos principales o $4.0\,\mathrm{m/s}$ en conexiones finales a los recintos.
 
 Para cada tramo se emplea $Q$ en $\mathrm{m^3/s}$ y dimensiones $a,b$ en metros:
-\begin{align}
-A &= ab, & v &= Q/A, & D_h &= \frac{2ab}{a+b}, & Re &= \frac{vD_h}{\nu},\\
-f &= \frac{0.25}{\left[\log_{10}\left(\frac{\varepsilon}{3.7D_h}+\frac{5.74}{Re^{0.9}}\right)\right]^2}, &
-\Delta p_f &= f\frac{L}{D_h}\frac{\rho v^2}{2}, &
-\Delta p_K &= K\frac{\rho v^2}{2}.
-\end{align}
-El factor $f$ es el de Darcy, calculado con la aproximación explícita de Swamee--Jain; $D_h$ es el diámetro hidráulico, no un diámetro circular equivalente de igual fricción. La suma $\Delta p_f+\Delta p_K$ representa pérdida de presión total del tramo. Las redes de extracción se recorren desde el recinto hacia el extractor, aunque su registro de cálculo enumere los tramos desde el colector hasta cada conexión.
+\begin{align*}
+A &= ab & v &= Q/A & D_h &= \frac{2ab}{a+b} & Re &= \frac{vD_h}{\nu}\\
+f &= \frac{0.25}{\left[\log_{10}\left(\frac{\varepsilon}{3.7D_h}+\frac{5.74}{Re^{0.9}}\right)\right]^2} &
+\Delta p_f &= f\frac{L}{D_h}\frac{\rho v^2}{2} &
+\Delta p_K &= K\frac{\rho v^2}{2}
+\end{align*}
+El factor $f$ es el de Darcy, calculado con la aproximación explícita de Swamee--Jain; $D_h$ es el diámetro hidráulico. La suma $\Delta p_f+\Delta p_K$ representa pérdida de presión total del tramo. 
 
-Las longitudes horizontales proceden de los ejes dibujados. Se añaden $2.0\,\mathrm{m}$ de desarrollo vertical a cada conexión de P2, $6.0\,\mathrm{m}$ a las bajantes de P1 y $3.0\,\mathrm{m}$ a las conexiones de descarga alta de extracción de laboratorios. Son desarrollos de instalación adoptados para el cálculo, no cotas medidas de pasos existentes. Para extracción sanitaria se consideran $7.0\,\mathrm{m}$ horizontales y $6.0\,\mathrm{m}$ verticales. Las dos plantas se calculan a sus niveles respectivos: la coincidencia de proyecciones de una bajante no implica un tramo de ida y vuelta en una misma planta.
+Las longitudes horizontales proceden de los ejes dibujados. Se añaden $2.0\,\mathrm{m}$ de desarrollo vertical a cada conexión de P2, $6.0\,\mathrm{m}$ a las bajantes de P1 y $3.0\,\mathrm{m}$ a las conexiones de descarga alta de extracción de laboratorios. Son desarrollos de instalación adoptados para el cálculo. Para extracción sanitaria se consideran $7.0\,\mathrm{m}$ horizontales y $6.0\,\mathrm{m}$ verticales. Las dos plantas se calculan a sus niveles respectivos.
 
-El suministro de laboratorios se distribuye con $4102\,\mathrm{L/s}$ al bloque norte y $5462\,\mathrm{L/s}$ al sur. Se asigna $1\,\mathrm{L/s}$ adicional a L14 respecto al valor impreso redondeado para cerrar exactamente los $9564\,\mathrm{L/s}$ del manejador. El retorno por recinto es el suministro menos $182\,\mathrm{L/s}$ de extracción, totalizando $7016\,\mathrm{L/s}$. En cómputo, suministro y retorno de salas suman $2898\,\mathrm{L/s}$; el alivio del manejador se trata por separado.
+El suministro de laboratorios se distribuye con $4102\,\mathrm{L/s}$ ($8692\,\mathrm{CFM}$) al bloque norte y $5462\,\mathrm{L/s}$ ($11573\,\mathrm{CFM}$) al sur. Se asigna $1\,\mathrm{L/s}$ ($2\,\mathrm{CFM}$) adicional a L14 respecto al valor impreso redondeado para cerrar exactamente los $9564\,\mathrm{L/s}$ ($20265\,\mathrm{CFM}$) del manejador. El retorno por recinto es el suministro menos $182\,\mathrm{L/s}$ ($386\,\mathrm{CFM}$) de extracción, totalizando $7016\,\mathrm{L/s}$ ($14866\,\mathrm{CFM}$). En cómputo, el suministro y el retorno de las salas suman $2898\,\mathrm{L/s}$ ($6141\,\mathrm{CFM}$) cada uno. El alivio del manejador se trata por separado.
 
 \subsection{Comprobación del troncal S1-00 con McQuay DuctSizer}
 
@@ -1338,16 +1177,16 @@ La herramienta muestra un diámetro equivalente de $48.4\,\mathrm{in}$ y una pé
 
 \begin{figure}[H]
     \centering
-    \includegraphics[height=0.62\textheight,keepaspectratio]{img/mcquay_ductsizer_s1_00.png}
+    \includegraphics[height=0.31\textheight,keepaspectratio]{img/mcquay_ductsizer_s1_00.png}
     \caption{Comprobación del troncal S1-00 en McQuay DuctSizer: $20265\,\mathrm{cfm}$ y sección aproximada $63\times32\,\mathrm{in}$. Se observan el diámetro equivalente y la pérdida de presión por longitud indicados por la herramienta.}
     \label{fig:mcquay_s1_00}
 \end{figure}
 
 \subsection{Accesorios y terminales considerados}
 
-Se adopta el siguiente inventario paramétrico: $K=0.30$ por codo, $K=0.15$ por transición de tramo, $K=0.10$ por paso de colector, $K=0.75$ por conexión derivada a recinto y $K=0.50$ por compuerta de balance inicialmente abierta. Cada ramal final considera además dos codos para su conexión vertical; los quiebres de su polilínea añaden codos al inventario. Las descargas de extracción incluyen $K=1.0$ adicional. Los $K$ son hipótesis explícitas de dimensionamiento referidas a la velocidad del tramo; no se atribuyen como coeficientes exactos de una pieza ASHRAE seleccionada. La geometría de cada accesorio y la relación de caudales deberán corresponder al coeficiente confirmado en su selección \cite{ashrae_fitting_2021}.
+Se adopta el siguiente inventario paramétrico: $K=0.30$ por codo, $K=0.15$ por transición de tramo, $K=0.10$ por paso de colector, $K=0.75$ por conexión derivada a recinto y $K=0.50$ por compuerta de balance inicialmente abierta. Cada ramal final considera además dos codos para su conexión vertical. Las descargas de extracción incluyen $K=1.0$ adicional. \cite{ashrae_fitting_2021}.
 
-Se reservan $70\,\mathrm{Pa}$ para el conjunto terminal de suministro de cada camino, $30\,\mathrm{Pa}$ para retorno y $50\,\mathrm{Pa}$ para terminales de extracción. Estas asignaciones no son pérdidas calculadas de una rejilla elegida y no se multiplican por el número de terminales en paralelo. Las compuertas podrán añadir pérdida para equilibrar recorridos menos resistentes; esa pérdida de ajuste no se suma de nuevo al camino crítico.
+Se reservan $70\,\mathrm{Pa}$ para el conjunto terminal de suministro de cada camino, $30\,\mathrm{Pa}$ para retorno y $50\,\mathrm{Pa}$ para terminales de extracción. Estas asignaciones no son pérdidas calculadas de una rejilla elegida y no se multiplican por el número de terminales en paralelo. 
 
 \begin{table}[H]
 \centering\small
@@ -1450,32 +1289,42 @@ Cada laboratorio y sala de cómputo recibe \textbf{cuatro difusores de suministr
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.92\linewidth]{img/terminales_rejillas_laboratorio.png}
-    \caption{Planta tipo del laboratorio: cuatro difusores de suministro, dos rejillas de retorno y una toma de extracción independiente, conectados a sus respectivos ductos sobre cielo raso.}
-    \label{fig:terminales_tipicos}
-\end{figure}
-
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.92\linewidth]{img/terminales_rejillas_computo.png}
-    \caption{Planta tipo de la sala de cómputo: cuatro difusores conectados a S2 y dos rejillas conectadas a R2 de UTA-02. Se muestran tablero, puesto docente y 24 puestos de estudiantes, coherentes con la ocupación de diseño de 25 personas.}
-    \label{fig:terminales_computo}
+    \begin{subfigure}[t]{0.49\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{img/terminales_rejillas_laboratorio.png}
+        \caption{Planta tipo del laboratorio con cuatro difusores de suministro, dos rejillas de retorno y una toma de extracción independiente, conectados a sus respectivos ductos sobre cielo raso.}
+        \label{fig:terminales_tipicos}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[t]{0.49\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{img/terminales_rejillas_computo.png}
+        \caption{Planta tipo de la sala de cómputo con cuatro difusores conectados a S2 y dos rejillas conectadas a R2 de UTA-02. Se muestran el tablero, el puesto docente y 24 puestos de estudiantes.}
+        \label{fig:terminales_computo}
+    \end{subfigure}
+    \caption{Distribución de terminales de suministro, retorno y extracción en los recintos típicos del sistema de climatización.}
+    \label{fig:distribucion_terminales}
 \end{figure}
 
 Las Figuras~\ref{fig:render_laboratorio_ductos} y~\ref{fig:render_computo_ductos} representan la integración propuesta de terminales y redes sobre el cielo raso en un laboratorio y una sala de cómputo. Los rótulos distinguen suministro (S), retorno (R) y la extracción independiente del laboratorio (EX-L). Se muestra una franja abierta únicamente para visualizar los ductos; en la solución terminada quedarían ocultos por el cielo raso registrable. El mobiliario, las ventanas y los parasoles ilustran la propuesta arquitectónica y no representan una instalación existente ni una selección comercial de equipos.
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=\linewidth]{img/render_laboratorio_ductos.png}
-    \caption{Visualización conceptual de un laboratorio docente con mobiliario, parasoles y los ductos identificados: S1 para suministro, R1 para retorno y EX-L para extracción independiente. La franja abierta del cielo raso permite apreciar su recorrido bajo la losa de concreto aparente.}
-    \label{fig:render_laboratorio_ductos}
-\end{figure}
-
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=\linewidth]{img/render_computo_ductos.png}
-    \caption{Visualización conceptual de la sala de cómputo con tablero, puestos de trabajo y cuatro difusores visibles conectados al suministro S2; las dos rejillas se conectan al retorno R2 de UTA-02. No se dispone extracción de laboratorio en esta sala.}
-    \label{fig:render_computo_ductos}
+    \begin{subfigure}[t]{0.49\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{img/render_laboratorio_ductos.png}
+        \caption{Laboratorio docente con mobiliario, parasoles y ductos de suministro S1, retorno R1 y extracción independiente EX-L. La franja abierta del cielo raso permite apreciar su recorrido bajo la losa de concreto aparente.}
+        \label{fig:render_laboratorio_ductos}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[t]{0.49\linewidth}
+        \centering
+        \includegraphics[width=\linewidth]{img/render_computo_ductos.png}
+        \caption{Sala de cómputo con tablero, puestos de trabajo, cuatro difusores conectados al suministro S2 y dos rejillas conectadas al retorno R2 de UTA-02, sin extracción independiente.}
+        \label{fig:render_computo_ductos}
+    \end{subfigure}
+    \caption{Visualización conceptual de la integración arquitectónica de los sistemas de distribución de aire en laboratorios docentes y salas de cómputo.}
+    \label{fig:render_distribucion_ductos}
 \end{figure}
 
 \begin{table}[H]
@@ -1549,7 +1398,6 @@ Para cerrar la comprobación se requerirán las potencias sonoras por banda de o
 
 El proyecto fija así objetivos NC y medidas de control compatibles con el trazado y las velocidades calculadas. No se declara cumplimiento acústico numérico mientras no existan espectros certificados de los equipos y terminales comerciales; el informe de cargas CHVAC y la herramienta DuctSizer no proporcionan esos espectros.
 
-\clearpage
 \part{Solución diseñada}
 
 \section{Distribución de aire: ubicación de UTAs y recorrido de ductos}
@@ -1717,7 +1565,6 @@ En la recepción se medirán y registrarán los caudales de cada UTA, aire exter
 \bibliography{bibliografia}
 \bibliographystyle{IEEEtran}
 
-\clearpage
 \appendix
 \part{Anexos}
 \section{Reporte 1: cálculo inicial sin sombreado exterior}
