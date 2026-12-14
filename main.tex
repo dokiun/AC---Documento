@@ -84,6 +84,9 @@
   right=2cm
 }
 
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric}
+\usepackage{float}
 
 
 % Espaciado
@@ -252,7 +255,7 @@ Actividad metabólica $M$ & $1.40\,\mathrm{met}$ & Trabajo ligero de pie; $1\,\m
 \hline
 Vestimenta $I_{cl}$ & $0.70\,\mathrm{clo}$ & Conjunto estimado de ropa ligera, calzado cerrado y bata; $1\,\mathrm{clo}=0.155\,\mathrm{m^2 K/W}$. \\
 \hline
-Velocidad media del aire $v$ & $0.10\,\mathrm{m/s}$ & Valor previsto en la zona ocupada, por verificar al distribuir el aire. \\
+Velocidad media del aire $v$ & $0.10\,\mathrm{m/s}$ & Valor previsto en la zona ocupada. \\
 \hline
 Humedad relativa & $50\,\%$ & Objetivo de diseño para el cálculo; no se presenta como exigencia única de ASHRAE 55. \\
 \hline
@@ -1468,72 +1471,6 @@ El presupuesto de presión del cálculo de ductos reservó $70\,\mathrm{Pa}$ en 
 
 \part{Solución diseñada}
 
-\section{Distribución de aire: ubicación de UTAs y recorrido de ductos}
-\label{sec:distribucion_aire}
-
-Se propone el trazado de las redes a partir de las plantas vectoriales del DWG y de los caudales del Reporte 2. Las Figuras~\ref{fig:ductos_p2} y~\ref{fig:ductos_p1} muestran ejes de conductos y puntos de conexión a los recintos; el grosor de las líneas no representa el tamaño del ducto y los símbolos de conexión no equivalen a una cantidad de difusores seleccionada.
-
-\subsection{Ubicación de los manejadores y criterio de instalación}
-
-Se sitúan UTA-01 y UTA-02 en una \textbf{plataforma técnica exterior propuesta junto al borde norte, a nivel de cubierta}, próxima al sector central de las salas de cómputo. La plataforma es una adición de diseño con estructura propia, no un recinto ni una instalación existente en el DWG. Los rectángulos de los equipos indican posición de implantación y no dimensiones de un modelo comercial. Su disposición contempla acceso de mantenimiento, aislamiento de vibraciones y evacuación de condensados; la geometría de apoyos y las distancias de servicio se definirán con el equipo seleccionado y la coordinación estructural.
-
-UTA-01 alimenta exclusivamente los 14 laboratorios de P2. UTA-02 alimenta P2-C1, P2-C2, P1-C1 y P1-C2. Las tomas de aire exterior se sitúan en el sector norte de los manejadores y las descargas de extracción de laboratorios se proponen en el extremo este de las bandas de cubierta. Esta separación espacial es parte del trazado; la altura y distancia definitivas de las descargas requieren comprobar dispersión y evitar recirculación hacia tomas y ventanas.
-
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=\linewidth]{img/render_ubicacion_equipos_sede_rotulado.jpg}
-    \caption{Visualización conceptual de la implantación propuesta sobre la fotografía de la Sede de La Paz de la Figura~\ref{fig:edificio_la_paz}: UTA-01 y UTA-02 Carrier 39HQ, enfriadora Carrier 30RB-110 y extractores Greenheck CUE. La plataforma, los equipos y sus posiciones se representan con fines de diseño; las dimensiones, cargas sobre la estructura, accesos y distancias de servicio requieren coordinación de proyecto.}
-    \label{fig:render_ubicacion_equipos}
-\end{figure}
-
-\subsection{Redes de P2}
-
-Los conductos principales de suministro y retorno discurren sobre las dos bandas edificadas, con aislamiento térmico y protección exterior. Los ramales bajan a cada recinto por pasos dedicados y se distribuyen sobre el cielo raso. Se mantiene el retorno por ductos: el espacio técnico sobre el cielo raso no se utiliza como plenum de retorno.
-
-La red de UTA-01 se divide en una rama norte, para L01--L06, y una rama sur, para L07--L14. El suministro y el retorno hacia el bloque sur atraviesan \textbf{la mitad de la galería central} mediante un cruce técnico elevado propuesto, con apoyos propios que deben coordinarse con la estructura. Ambos conductos conectan con las troncales completas de la banda sur, desde las que parten ramales definidos hacia cada laboratorio. El suministro se representa en azul y el retorno en magenta discontinuo. Los ejes que se proyectan sobre recintos de cómputo corresponden a conductos cerrados, sin conexiones a esos recintos.
-
-La extracción de laboratorios dispone de dos colectores independientes del retorno: EX-LN, de $1092\,\mathrm{L/s}$ para los seis laboratorios del bloque norte, y EX-LS, de $1456\,\mathrm{L/s}$ para los ocho del bloque sur. Se mantienen los $182\,\mathrm{L/s}$ de extracción por laboratorio introducidos en CHVAC. Este esquema corresponde al uso docente general adoptado; no representa campanas ni extracción localizada de procesos. La recirculación prevista por el modelo exige que el uso y los contaminantes de los laboratorios sean compatibles con ella.
-
-La red de UTA-02 se representa en verde para el suministro y en magenta discontinuo, identificada R2, para el retorno. Sus troncales se acercan al eje de P2-C1 y P2-C2; alimentan ambas salas y se prolongan hasta dos bajantes dedicadas B1 y B2. Las conexiones de cada sistema permanecen separadas.
-En la planta general de P2 se dibuja una conexión de S2 y R2 por sala para mantener legible el recorrido entre recintos. La planta interior de la Figura~\ref{fig:terminales_computo} desglosa esa conexión en cuatro ramales de suministro a difusores y dos conexiones de retorno a rejillas por sala; la misma disposición de terminales se representa en el render de la Figura~\ref{fig:render_computo_ductos}.
-
-\subsection{Bajantes y distribución en P1}
-
-B1 atiende P1-C1 y B2 atiende P1-C2, cada una con conductos separados de suministro y retorno. Se proponen pasos técnicos junto a los núcleos, sin utilizar huecos de ascensor ni cuartos eléctricos como conductos o pasos de aire. El trazado interior discurre sobre el cielo raso a $2.50\,\mathrm{m}$ de altura libre. Los ramales de cada sala parten de la bajante correspondiente y sirven como origen de la posterior distribución a terminales.
-
-Los sanitarios S1 y S2 tienen extracción independiente EX-S1 y EX-S2, de $315\,\mathrm{L/s}$ por batería. El aire de reposición procede de la circulación abierta; no se conecta retorno sanitario a ninguna UTA. Las líneas naranjas señalan el eje horizontal de conexión al extractor y su continuación vertical hasta descarga exterior alta, no una descarga a nivel de P1. La galería abierta se mantiene fuera de la distribución de aire acondicionado.
-
-\subsection{Caudales de referencia y alcance del trazado}
-
-\begin{table}[H]
-\centering
-\small
-\begin{tabularx}{\linewidth}{|X|r|r|}
-\hline
-\rowcolor{black!10}\textbf{Red o grupo} & \textbf{Suministro (L/s)} & \textbf{Extracción (L/s)} \\
-\hline
-UTA-01: 14 laboratorios & 9564 & 2548 \\
-\hline
-UTA-02: cuatro salas de cómputo & 2898 & 0 \\
-\hline
-P2-C1 / P2-C2, cada sala & 668 & 0 \\
-\hline
-P1-C1 / P1-C2, cada sala & 781 & 0 \\
-\hline
-Sanitarios S1 / S2, cada batería & -- & 315 \\
-\hline
-\end{tabularx}
-\caption{Caudales utilizados para establecer el recorrido. Las filas por sala desglosan UTA-02 y no se suman nuevamente al total del manejador.}
-\label{tab:caudales_trazado}
-\end{table}
-
-Para UTA-01, el balance agregado de suministro y extracción conduce a un retorno de aproximadamente $7016\,\mathrm{L/s}$. En UTA-02 se prevé retorno desde las salas y alivio de $696\,\mathrm{L/s}$ en el manejador para compensar el aire exterior; el caudal recirculado resultante es aproximadamente $2202\,\mathrm{L/s}$. Los caudales de suministro rotulados por recinto proceden del resumen de zonas del Reporte 2; sus redondeos no sustituyen el balance final por tramo.
-
-Se entregan los ejes en el archivo editable \texttt{datos/recorrido\_ductos.dxf} y el registro de coordenadas y longitudes horizontales en \texttt{datos/recorridos\_ductos.csv}. El DXF contiene los ejes propuestos, con P2 y P1 separados para consulta, y no modifica el DWG arquitectónico. Las coordenadas son locales: el origen horizontal corresponde al borde oeste de P2, el eje $x$ aumenta hacia el este y el eje gráfico vertical sigue la convención del archivo CAD.
-
-Este apartado fija la implantación y la topología de las redes. Las secciones, accesorios y pérdidas de presión figuran en la Sección~\ref{sec:dimensionamiento_ductos}; los terminales se desarrollan en la Sección~\ref{sec:rejillas_difusores}. Las plantas no son planos de fabricación. En particular, los $0.5\,\mathrm{kPa}$ empleados en CHVAC no son una pérdida de presión verificada de la red dibujada. Los cruces de líneas en planta se resolverán con niveles de instalación distintos; no indican interconexión entre sistemas. Los pasos por cerramientos y los apoyos requieren coordinación con estructura, impermeabilización y protección contra incendio.
-
-
 \section{Selección comercial de equipos y componentes}
 \label{sec:seleccion_comercial}
 
@@ -1562,15 +1499,13 @@ Temperatura de salida del aire, $^\circ\mathrm{C}$ & 13 & 13 \\
 Presión total presupuestada del circuito, Pa & 968.3 & 697.6 \\
 \hline
 \end{tabularx}
-\caption{Puntos de trabajo de las dos configuraciones comerciales de manejadora. El aire exterior se mezcla con el retorno antes de la batería. La presión incluye reservas de filtros, batería y silenciador y debe desglosarse con las curvas reales del equipo.}
+\caption{Puntos de trabajo de las dos configuraciones comerciales de manejadora.}
 \label{tab:seleccion_utas}
 \end{table}
 
-Se solicita ventilador de accionamiento directo con variación de velocidad y curva certificada en el punto de la tabla, con corrección por densidad local y espacio para filtro y silenciador. La referencia comercial queda aceptada solo si la hoja de selección muestra simultáneamente el caudal, la capacidad total y latente, la temperatura de descarga, la presión disponible, la potencia de motor, las dimensiones exteriores y las potencias sonoras por bandas de octava. La potencia aerodinámica aproximada es $Q\Delta p=9.26\,\mathrm{kW}$ para UTA-01 y $2.02\,\mathrm{kW}$ para UTA-02; a rendimiento global de $60\,\%$, la potencia eléctrica estimada es $15.4$ y $3.4\,\mathrm{kW}$, respectivamente. Estos valores sirven para revisar la curva y la alimentación, no para asignar una potencia nominal de motor sin selección.
+Para alimentar las baterías se selecciona como referencia una \textbf{enfriadora de aire Carrier AquaSnap 30RB, tamaño 110}, con $372.8\,\mathrm{kW}$ nominales publicados en condiciones AHRI \cite{carrier_30rb}. La carga simultánea calculada de las dos UTAs es $295.62\,\mathrm{kW}$. Se fija agua fría de proyecto a $7/12\,^\circ\mathrm{C}$; con $c_p=4.18\,\mathrm{kJ/(kg\,K)}$, el caudal conjunto es aproximadamente $14.15\,\mathrm{L/s}$, distribuido en $10.99\,\mathrm{L/s}$ para UTA-01 y $3.16\,\mathrm{L/s}$ para UTA-02. El tamaño 110 se conservará si su selección corregida acredita al menos $295.62\,\mathrm{kW}$ a $36\,^\circ\mathrm{C}$, con el caudal y las temperaturas de agua definidos.
 
-Para alimentar las baterías se selecciona como referencia una \textbf{enfriadora de aire Carrier AquaSnap 30RB, tamaño 110}, con $372.8\,\mathrm{kW}$ nominales publicados en condiciones AHRI \cite{carrier_30rb}. La carga simultánea calculada de las dos UTAs es $295.62\,\mathrm{kW}$. Se fija agua fría de proyecto a $7/12\,^\circ\mathrm{C}$; con $c_p=4.18\,\mathrm{kJ/(kg\,K)}$, el caudal conjunto es aproximadamente $14.15\,\mathrm{L/s}$, distribuido en $10.99\,\mathrm{L/s}$ para UTA-01 y $3.16\,\mathrm{L/s}$ para UTA-02. El tamaño 110 se conservará si su selección corregida acredita al menos $295.62\,\mathrm{kW}$ a $36\,^\circ\mathrm{C}$, con el caudal y las temperaturas de agua definidos; la cifra nominal de $372.8\,\mathrm{kW}$ por sí sola no acredita ese punto. La bomba, el vaso de expansión y las tuberías se dimensionarán sobre $14.15\,\mathrm{L/s}$ y las pérdidas hidráulicas de las baterías y la red, que no se infieren del cálculo de ductos.
-
-Para extracción general se selecciona la familia comercial de ventilador centrífugo de descarga vertical \textbf{Greenheck CUE}, apta para montaje en cubierta y con rango de caudal y presión que engloba los cuatro puntos de la Tabla~\ref{tab:extraccion_presiones} \cite{greenheck_cue}. El cuadro de compra exige una unidad EX-LN a $1092\,\mathrm{L/s}$ y $200\,\mathrm{Pa}$, una EX-LS a $1456\,\mathrm{L/s}$ y $200\,\mathrm{Pa}$, y dos unidades EX-S1/EX-S2 a $315\,\mathrm{L/s}$ y $100\,\mathrm{Pa}$ cada una. Se elegirá la variante concreta en la curva certificada, incluyendo velocidad, potencia, espectro sonoro y separación entre descarga, tomas de aire y ventanas. Estas unidades aplican al uso docente general definido en este informe; una campana o un proceso con contaminantes específicos requiere extracción y tratamiento propios.
+Para extracción general se selecciona la familia comercial de ventilador centrífugo de descarga vertical \textbf{Greenheck CUE}, apta para montaje en cubierta y con rango de caudal y presión que engloba los cuatro puntos de la Tabla~\ref{tab:extraccion_presiones} \cite{greenheck_cue}. El cuadro de compra exige una unidad EX-LN a $1092\,\mathrm{L/s}$ y $200\,\mathrm{Pa}$, una EX-LS a $1456\,\mathrm{L/s}$ y $200\,\mathrm{Pa}$, y dos unidades EX-S1/EX-S2 a $315\,\mathrm{L/s}$ y $100\,\mathrm{Pa}$ cada una.
 
 \begin{figure}[H]
     \centering
@@ -1592,24 +1527,64 @@ Para extracción general se selecciona la familia comercial de ventilador centr�
         \caption{Extractor de cubierta Greenheck CUE.}
         \label{fig:equipo_greenheck_cue}
     \end{subfigure}
-    \caption{Referencias visuales de las familias de equipos seleccionadas. Las imágenes de fabricante no fijan el tamaño ni la configuración exacta de compra; esta se determina con las hojas de selección para los puntos de trabajo de las Tablas~\ref{tab:seleccion_utas} y~\ref{tab:extraccion_presiones}. Fuentes: Carrier y Greenheck \cite{carrier_39hq,carrier_30rb,greenheck_cue_manual}.}
+    \caption{Referencias visuales de las familias de equipos seleccionadas. Fuentes: Carrier y Greenheck \cite{carrier_39hq,carrier_30rb,greenheck_cue_manual}.}
     \label{fig:equipos_seleccionados}
 \end{figure}
 
 \subsection{Terminales comerciales y fabricación de ductos}
 
-El pedido de terminales queda definido por \textbf{72 Price SCD de módulo $600\times600\,\mathrm{mm}$ con cuello de 10 pulgadas}, \textbf{36 Price 80 de $610\times610\,\mathrm{mm}$} para retorno, \textbf{14 Price 80 de $405\times305\,\mathrm{mm}$} para extracción de laboratorio y \textbf{cuatro Price 80 de $405\times305\,\mathrm{mm}$} para extracción sanitaria. Las tablas de los fabricantes y los caudales, velocidades y pérdidas comprobados se presentan en la Sección~\ref{sec:rejillas_difusores} \cite{price_scd_catalogo,price_80_catalogo}. Se especifican marcos compatibles con el cielo raso realmente instalado y compuertas de balance en las conexiones, accesibles desde registros. Los $70/30/50\,\mathrm{Pa}$ reservados para suministro, retorno y extracción siguen siendo presupuestos de conjunto que deberán sustituirse por la suma de terminal, caja, conexión y accesorios seleccionados.
+El pedido de terminales queda definido por \textbf{72 Price SCD de módulo $600\times600\,\mathrm{mm}$ con cuello de 10 pulgadas}, \textbf{36 Price 80 de $610\times610\,\mathrm{mm}$} para retorno, \textbf{14 Price 80 de $405\times305\,\mathrm{mm}$} para extracción de laboratorio y \textbf{cuatro Price 80 de $405\times305\,\mathrm{mm}$} para extracción sanitaria. Las tablas de los fabricantes y los caudales, velocidades y pérdidas comprobados se presentan en la Sección~\ref{sec:rejillas_difusores} \cite{price_scd_catalogo,price_80_catalogo}. 
 
-Para la red se adopta \textbf{conducto rectangular de chapa de acero galvanizado en caliente, familia Lindab rectangular o fabricación equivalente}, con piezas especiales de la misma construcción \cite{lindab_rectangular}. Las secciones interiores son las de las Tablas~\ref{tab:ductos_principales} y~\ref{tab:ductos_tramos}; en particular, S1-00 es $1600\times800\,\mathrm{mm}$ y las bajantes de cómputo son $500\times400\,\mathrm{mm}$ por conducto. El calibre, los refuerzos, las uniones, los soportes y el espaciamiento se elegirán por la \textit{SMACNA HVAC Duct Construction Standards---Metal and Flexible}, cuarta edición, para clase constructiva positiva de $1000\,\mathrm{Pa}$ en suministro y negativa de $750\,\mathrm{Pa}$ en retorno; la extracción se comprobará con su presión negativa de servicio \cite{smacna_ductos}. Se exigirán sellado continuo y prueba de fugas por sectores antes de cerrar el cielo raso.
+Para la red se adopta \textbf{conducto rectangular de chapa de acero galvanizado en caliente, familia Lindab rectangular o fabricación equivalente}, con piezas especiales de la misma construcción \cite{lindab_rectangular}. Las secciones interiores son las de las Tablas~\ref{tab:ductos_principales} y~\ref{tab:ductos_tramos}; en particular, S1-00 es $1600\times800\,\mathrm{mm}$ y las bajantes de cómputo son $500\times400\,\mathrm{mm}$ por conducto. El calibre, los refuerzos, las uniones, los soportes y el espaciamiento se elegirán por la \textit{SMACNA HVAC Duct Construction Standards---Metal and Flexible}, cuarta edición, para clase constructiva positiva de $1000\,\mathrm{Pa}$ en suministro y negativa de $750\,\mathrm{Pa}$ en retorno.
 
-Se selecciona aislamiento elastomérico de celda cerrada \textbf{AF/ArmaFlex} o equivalente, de $25\,\mathrm{mm}$ en conductos fríos interiores y dos capas de $25\,\mathrm{mm}$ en los tramos fríos exteriores, con juntas y pasos sellados como barrera de vapor. La ficha declara conductividad del orden de $0.036\,\mathrm{W/(m\,K)}$ y exige protección para exposición UV \cite{armaflex_ficha}. En cubierta se añadirá revestimiento metálico impermeable y protección mecánica. El espesor interior ofrece una resistencia plana aproximada $R=0.025/0.036=0.69\,\mathrm{m^2K/W}$; el detalle ejecutado debe evitar puentes térmicos en colgantes, bridas y compuertas frente al punto de rocío exterior de $31.8\,^\circ\mathrm{C}$ calculado en la caracterización climática. Ningún conducto de $800\,\mathrm{mm}$ se alojará en el plenum de P1.
+Se selecciona aislamiento elastomérico de celda cerrada \textbf{AF/ArmaFlex} o equivalente, de $25\,\mathrm{mm}$ en conductos fríos interiores y dos capas de $25\,\mathrm{mm}$ en los tramos fríos exteriores, con juntas y pasos sellados como barrera de vapor. La ficha declara conductividad del orden de $0.036\,\mathrm{W/(m\,K)}$ y exige protección para exposición UV \cite{armaflex_ficha}. En cubierta se añadirá revestimiento metálico impermeable y protección mecánica. El espesor interior ofrece una resistencia plana aproximada $R=0.025/0.036=0.69\,\mathrm{m^2K/W}$; el detalle ejecutado debe evitar puentes térmicos en colgantes, bridas y compuertas frente al punto de rocío exterior de $31.8\,^\circ\mathrm{C}$ calculado en la caracterización climática. 
+
+\section{Distribución de aire: ubicación de UTAs y recorrido de ductos}
+\label{sec:distribucion_aire}
+
+Se propone el trazado de las redes a partir de las plantas vectoriales del DWG y de los caudales del Reporte 2. Las Figuras~\ref{fig:ductos_p2} y~\ref{fig:ductos_p1} muestran ejes de conductos y puntos de conexión a los recintos.
+
+\subsection{Ubicación de los manejadores y criterio de instalación}
+
+Se sitúan UTA-01 y UTA-02 en una plataforma técnica exterior propuesta junto al borde norte, a nivel de cubierta. 
+
+UTA-01 alimenta exclusivamente los 14 laboratorios de P2. UTA-02 alimenta P2-C1, P2-C2, P1-C1 y P1-C2. Las tomas de aire exterior se sitúan en el sector norte de los manejadores y las descargas de extracción de laboratorios se proponen en el extremo este de las bandas de cubierta. Esta separación espacial es parte del trazado.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\linewidth]{img/render_ubicacion_equipos_sede_rotulado.jpg}
+    \caption{Visualización conceptual de la implantación propuesta sobre la fotografía de la Sede de La Paz de la Figura~\ref{fig:edificio_la_paz}: UTA-01 y UTA-02 Carrier 39HQ, enfriadora Carrier 30RB-110 y extractores Greenheck CUE.}
+    \label{fig:render_ubicacion_equipos}
+\end{figure}
+
+\subsection{Redes de P2}
+
+Los conductos principales de suministro y retorno discurren sobre las dos bandas edificadas, con aislamiento térmico y protección exterior. Los ramales bajan a cada recinto por pasos dedicados y se distribuyen sobre el cielo raso. 
+
+La red de UTA-01 se divide en una rama norte, para L01--L06, y una rama sur, para L07--L14. El suministro y el retorno hacia el bloque sur atraviesan la mitad de la galería central mediante un cruce técnico elevado propuesto, con apoyos propios que deben coordinarse con la estructura. Ambos conductos conectan con las troncales completas de la banda sur, desde las que parten ramales definidos hacia cada laboratorio. El suministro se representa en azul y el retorno en magenta discontinuo. 
+
+La extracción de laboratorios dispone de dos colectores independientes del retorno: EX-LN, de $1092\,\mathrm{L/s}$ para los seis laboratorios del bloque norte, y EX-LS, de $1456\,\mathrm{L/s}$ para los ocho del bloque sur. Se mantienen los $182\,\mathrm{L/s}$ de extracción por laboratorio introducidos en CHVAC. 
+
+La red de UTA-02 se representa en verde para el suministro y en magenta discontinuo, identificada R2, para el retorno. Sus troncales se acercan al eje de P2-C1 y P2-C2; alimentan ambas salas y se prolongan hasta dos bajantes dedicadas B1 y B2. Las conexiones de cada sistema permanecen separadas.
+En la planta general de P2 se dibuja una conexión de S2 y R2 por sala para mantener legible el recorrido entre recintos. La planta interior de la Figura~\ref{fig:terminales_computo} desglosa esa conexión en cuatro ramales de suministro a difusores y dos conexiones de retorno a rejillas por sala; la misma disposición de terminales se representa en el render de la Figura~\ref{fig:render_computo_ductos}.
+
+\subsection{Bajantes y distribución en P1}
+
+B1 atiende P1-C1 y B2 atiende P1-C2, cada una con conductos separados de suministro y retorno. Se proponen pasos técnicos junto a los núcleos, sin utilizar huecos de ascensor ni cuartos eléctricos como conductos o pasos de aire.
+
+Los sanitarios S1 y S2 tienen extracción independiente EX-S1 y EX-S2, de $315\,\mathrm{L/s}$ por batería. El aire de reposición procede de la circulación abierta; no se conecta retorno sanitario a ninguna UTA. 
+
+\subsection{Trazado}
+
+Este apartado fija la implantación y la topología de las redes. Las secciones, accesorios y pérdidas de presión figuran en la Sección~\ref{sec:dimensionamiento_ductos}; los terminales se desarrollan en la Sección~\ref{sec:rejillas_difusores}. 
+
 
 \section{Criterios y comprobación acústica (Noise Criteria)}
 \label{sec:noise_criteria}
 
 \subsection{Objetivos por recinto}
 
-El ruido de fondo del sistema HVAC se limita a \textbf{NC~35} en los 14 laboratorios docentes de P2 y \textbf{NC~30} en las cuatro salas de cómputo, utilizadas como aulas. El primer objetivo toma el extremo inferior del intervalo NC/RC 35--50 indicado por ASHRAE para laboratorios de ciencias; el segundo corresponde al valor recomendado para salones de clase \cite{ashrae_educational_acoustics,ashrae_noise_control}. Los objetivos comprenden el ruido de suministro, retorno, extracción y equipos exteriores transmitido a los recintos; no incluyen la actividad docente ni los computadores.
+El ruido de fondo del sistema HVAC se limita a \textbf{NC~35} en los 14 laboratorios docentes de P2 y \textbf{NC~30} en las cuatro salas de cómputo, utilizadas como aulas. El primer objetivo toma el extremo inferior del intervalo NC/RC 35--50 indicado por ASHRAE para laboratorios de ciencias \cite{ashrae_educational_acoustics,ashrae_noise_control}. Los objetivos comprenden el ruido de suministro, retorno, extracción y equipos exteriores transmitido a los recintos; no incluyen la actividad docente ni los computadores.
 
 \begin{table}[H]
 \centering\small
@@ -1659,51 +1634,389 @@ L_{p,\Sigma,b}=10\log_{10}\!\left(\sum_j 10^{L_{p,j,b}/10}\right).
 \end{equation}
 El espectro combinado se compara con la curva NC; gobierna la banda que alcance la curva más alta \cite{ashrae_noise_control}. Se calcula por separado el camino de suministro, el de retorno, la extracción y la transmisión por cubierta o fachada desde la 30RB y los CUE. El NC unitario de Price SCD o Price 80 no se suma aritméticamente ni demuestra por sí solo el cumplimiento de la Tabla~\ref{tab:noise_criteria}.
 
-Como medidas de diseño se mantienen velocidades máximas de $4.0\,\mathrm{m/s}$ en conexiones finales y $7.5\,\mathrm{m/s}$ en troncales, transiciones suaves, compuertas de balance fuera de las caras terminales y retorno conducido. Las dos 39HQ y la 30RB se apoyarán sobre aisladores de vibración; los cuatro CUE tendrán base y unión al conducto que limiten transmisión estructural. Las penetraciones de cubierta se sellarán y los ventiladores quedarán separados de ventanas y tomas de aire. El presupuesto de $60\,\mathrm{Pa}$ por silenciador de cada UTA es una reserva de presión: la atenuación y pérdida reales se introducirán tras seleccionar el silenciador con los espectros certificados.
+Como medidas de diseño se mantienen velocidades máximas de $4.0\,\mathrm{m/s}$ en conexiones finales y $7.5\,\mathrm{m/s}$ en troncales, transiciones suaves, compuertas de balance fuera de las caras terminales y retorno conducido. Las dos 39HQ y la 30RB se apoyarán sobre aisladores de vibración; los cuatro CUE tendrán base y unión al conducto que limiten transmisión estructural. Las penetraciones de cubierta se sellarán y los ventiladores quedarán separados de ventanas y tomas de aire. El presupuesto de $60\,\mathrm{Pa}$ por silenciador de cada UTA es una reserva de presión.
 
-La aceptación acústica exige verificar $NC\leq35$ en laboratorios y $NC\leq30$ en cómputo con todos los equipos del escenario de diseño en funcionamiento, y medir el resultado durante la puesta en marcha. Mientras no se disponga de los espectros y configuraciones definitivas de 39HQ, 30RB y CUE, el informe establece objetivos y procedimiento de selección, sin atribuir un NC calculado a los recintos.
+La aceptación acústica exige verificar $NC\leq35$ en laboratorios y $NC\leq30$ en cómputo con todos los equipos del escenario de diseño en funcionamiento, y medir el resultado durante la puesta en marcha. Mientras no se disponga de los espectros y configuraciones definitivas de 39HQ, 30RB y CUE, el informe establece objetivos y procedimiento de selección.
 
 \section{Sistema de control de ventilación y aire acondicionado}
 \label{sec:control_hvac}
 
-Se adopta un sistema de control digital directo (DDC) con una supervisión central para UTA-01, UTA-02, la enfriadora, la bomba de agua fría y los cuatro extractores. La secuencia sigue el esquema de \textbf{volumen constante} calculado en CHVAC: el ventilador de cada UTA mantiene el caudal de proyecto cuando su sistema está habilitado; la variación de velocidad compensa el ensuciamiento de filtros y las variaciones de resistencia del circuito, no convierte las zonas en VAV. Se toman de ASHRAE Guideline 36 los criterios de secuencias verificables, alarmas y tendencias, adaptados a esta configuración \cite{ashrae_g36_control}. Los caudales mínimos de aire exterior se miden directamente, en lugar de inferirlos de una posición fija de compuerta \cite{ashrae_control_2023,ashrae_ventilacion_2025}.
+\begin{figure}[H]
+\centering
+\resizebox{\linewidth}{!}{%
+\begin{tikzpicture}[
+    font=\scriptsize,
+    bloque/.style={
+        rectangle,
+        rounded corners=2mm,
+        draw=black!65,
+        fill=black!3,
+        align=center,
+        inner sep=7pt
+    },
+    controlador/.style={
+        bloque,
+        fill=black!85,
+        text=white,
+        text width=4cm,
+        minimum height=1.6cm
+    },
+    sensor/.style={
+        bloque,
+        text width=3.7cm,
+        minimum height=2.4cm
+    },
+    equipo/.style={
+        bloque,
+        text width=3.35cm,
+        minimum height=4.2cm
+    },
+    senal/.style={
+        thick,
+        dashed,
+        -{Latex[length=2.5mm]}
+    },
+    mando/.style={
+        thick,
+        -{Latex[length=2.5mm]}
+    },
+    comunicacion/.style={
+        thick,
+        {Latex[length=2.5mm]}-{Latex[length=2.5mm]}
+    }
+]
 
-\subsection{Puntos de control y consignas}
+% SUPERVISIÓN
+\node[bloque, text width=5.3cm] (supervision) at (0,0) {
+    \textbf{PANTALLA DE SUPERVISIÓN}\\[2mm]
+    Horarios y extensión de ocupación\\
+    Consignas y estados de equipos\\
+    Alarmas y tendencias
+};
 
-\begin{table}[H]
-\centering\small
-\begin{tabularx}{\linewidth}{|X|X|X|}
-\hline
-\rowcolor{black!10}\textbf{Sistema} & \textbf{Medición y actuación} & \textbf{Consigna de diseño} \\
-\hline
-UTA-01, laboratorios & Caudal de suministro y aire exterior; presión diferencial de filtros; temperaturas de mezcla, impulsión y retorno; humedad de retorno; velocidad del ventilador; compuertas exterior/retorno. & Suministro $9564\,\mathrm{L/s}$; aire exterior $2548\,\mathrm{L/s}$; impulsión $13\,^\circ\mathrm{C}$ en máxima carga. \\
-\hline
-UTA-02, cómputo & Las mismas mediciones; además caudal de alivio y estado de B1/B2. & Suministro $2898\,\mathrm{L/s}$; aire exterior y alivio $696\,\mathrm{L/s}$ cada uno. \\
-\hline
-Recintos acondicionados & Temperatura y humedad relativa en una zona representativa de cada agrupación; termostato de sala para registro y alarma; compuertas manuales de balance en ramales. & Punto interior de diseño $24\,^\circ\mathrm{C}$ y $50\,\%$ HR. \\
-\hline
-Agua fría & Temperaturas de ida y retorno; caudal e interruptor de flujo; estado de bomba y enfriadora; válvula modulante de tres vías por batería. & Ida/retorno de proyecto $7/12\,^\circ\mathrm{C}$; caudal total de cálculo $14.15\,\mathrm{L/s}$. \\
-\hline
-Extracción & Prueba de marcha y caudal o presión de conducto por colector; alarma de fallo. & EX-LN $1092$, EX-LS $1456$ y EX-S1/EX-S2 $315\,\mathrm{L/s}$ cada uno. \\
-\hline
-\end{tabularx}
-\caption{Instrumentación mínima y consignas para las redes definidas en el informe. Las compuertas de balance de cada recinto se ajustan durante puesta en marcha; no son actuadores de regulación térmica individual.}
-\label{tab:puntos_control}
-\end{table}
+% CONTROLADOR CENTRAL
+\node[controlador] (ddc) at (0,-2.8) {
+    \textbf{\large CONTROLADOR DDC}\\[2mm]
+    Regulación, secuencias\\
+    y coordinación de equipos
+};
 
-La ventilación de diseño representa el $26.6\,\%$ del suministro de UTA-01 y el $24.0\,\%$ del de UTA-02, pero esos porcentajes \textbf{no son posiciones de compuerta}: el DDC modula cada toma exterior hasta obtener $2548$ y $696\,\mathrm{L/s}$ medidos. Los catorce ramales de extracción de laboratorios se equilibran a $182\,\mathrm{L/s}$ cada uno. Su suma, $2548\,\mathrm{L/s}$, iguala el aire exterior de UTA-01; el resto del suministro se devuelve por R1. En UTA-02, el alivio regulado de $696\,\mathrm{L/s}$ iguala la admisión exterior, y el retorno restante se recircula. EX-S1 y EX-S2 extraen aire de los sanitarios que se repone desde la circulación abierta y no se integra al retorno de las UTAs. El balance real se confirmará por medición en la puesta en marcha.
+% SENSORES
+\node[sensor] (aire) at (-5.7,-2.8) {
+    \textbf{SENSORES DE AIRE}\\[2mm]
+    Temperatura y humedad\\
+    Caudal de suministro\\
+    Caudal exterior y alivio\\
+    Presión diferencial de filtros
+};
+
+\node[sensor] (agua) at (5.7,-2.8) {
+    \textbf{SENSORES Y ESTADOS}\\[2mm]
+    Temperaturas de agua\\
+    Caudal y prueba de flujo\\
+    Prueba de marcha y fallos\\
+    Condensado y señal de incendio
+};
+
+% EQUIPOS CONTROLADOS
+\node[equipo] (uta1) at (-6.3,-8) {
+    \textbf{UTA-01}\\
+    \textit{Laboratorios}\\[2mm]
+    Ventilador con variador\\
+    Compuertas exterior/retorno\\
+    Válvula de tres vías\\[2mm]
+    \textbf{Suministro}\\
+    $9564\,\mathrm{L/s}$\\
+    \textbf{Aire exterior}\\
+    $2548\,\mathrm{L/s}$\\
+    \textbf{Retorno R1}\\
+    $7016\,\mathrm{L/s}$
+};
+
+\node[equipo] (uta2) at (-2.1,-8) {
+    \textbf{UTA-02}\\
+    \textit{Salas de cómputo}\\[2mm]
+    Ventilador con variador\\
+    Compuertas exterior/alivio\\
+    Válvula de tres vías\\[2mm]
+    \textbf{Suministro y retorno}\\
+    $2898\,\mathrm{L/s}$ cada uno\\
+    \textbf{Aire exterior y alivio}\\
+    $696\,\mathrm{L/s}$ cada uno\\
+    \textbf{Retorno recirculado}\\
+    $2202\,\mathrm{L/s}$
+};
+
+\node[equipo] (frio) at (2.1,-8) {
+    \textbf{AGUA FRÍA}\\
+    \textit{Enfriadora y bomba}\\[2mm]
+    Habilitación de equipos\\
+    Confirmación de flujo\\
+    Supervisión de fallos\\[2mm]
+    \textbf{Temperatura de proyecto}\\
+    Ida $7\,^\circ\mathrm{C}$\\
+    Retorno $12\,^\circ\mathrm{C}$\\[2mm]
+    \textbf{Caudal total}\\
+    $14.15\,\mathrm{L/s}$
+};
+
+\node[equipo] (extraccion) at (6.3,-8) {
+    \textbf{EXTRACTORES}\\
+    \textit{Laboratorios y sanitarios}\\[2mm]
+    Arranque y parada\\
+    Prueba de marcha\\
+    Interbloqueos y alarmas\\[2mm]
+    \textbf{Laboratorios}\\
+    EX-LN $1092\,\mathrm{L/s}$\\
+    EX-LS $1456\,\mathrm{L/s}$\\[2mm]
+    \textbf{Sanitarios}\\
+    EX-S1 y EX-S2\\
+    $315\,\mathrm{L/s}$ cada uno
+};
+
+% SUPERVISIÓN Y ENTRADAS
+\draw[comunicacion] (supervision.south) -- (ddc.north);
+\draw[senal] (aire.east) --
+    node[above,font=\scriptsize]{Medida}
+    (ddc.west);
+\draw[senal] (agua.west) --
+    node[above,font=\scriptsize]{Estados}
+    (ddc.east);
+
+% DISTRIBUCIÓN DE ÓRDENES
+\coordinate (bus) at (0,-4.65);
+\draw[thick] (ddc.south) -- (bus);
+\draw[thick] (-6.3,-4.65) -- (6.3,-4.65);
+
+\node[fill=white,inner sep=2pt,font=\scriptsize]
+    at (0,-4.65) {Órdenes y consignas a los equipos};
+
+\draw[mando] (-6.3,-4.65) -- (uta1.north);
+\draw[mando] (-2.1,-4.65) -- (uta2.north);
+\draw[mando] (2.1,-4.65) -- (frio.north);
+\draw[mando] (6.3,-4.65) -- (extraccion.north);
+
+% CRITERIOS DE OPERACIÓN
+\node[bloque, text width=15.8cm, anchor=north]
+    at (0,-10.6) {
+    \textbf{CRITERIOS DE REGULACIÓN Y BALANCE}\\[2mm]
+    Las UTAs mantienen el caudal de suministro de proyecto.
+    El variador compensa cambios de resistencia del circuito.
+    El aire exterior y el alivio se regulan por caudal medido.\\[1mm]
+};
+
+\end{tikzpicture}%
+}
+\caption{Esquema funcional del sistema de control digital directo.}
+\label{fig:arquitectura_control_hvac}
+\end{figure}
 
 \subsection{Secuencia de operación}
 
-El horario normal abarca la actividad de luminarias y equipos registrada en CHVAC, de 07:00 a 20:00, con arranque anticipado a las 06:30 y parada a las 20:30 como ajuste operativo inicial. El campo \textit{Opening Hour / Closing Hour} de 1/24 en CHVAC define la ventana del cálculo y no obliga a mantener las UTAs encendidas todo el día. Los perfiles de personas de 08:00 a 11:00 y de 14:00 a 18:00 describen cargas de cálculo, no una orden de cerrar la ventilación durante el intervalo de mediodía. Un pulsador o una orden del supervisor permite extender la ocupación manteniendo todos los caudales de ventilación y extracción. El perfil 24HR mencionado en la Sección~\ref{sec:equipos_zonas} no obliga a operar continuamente la UTA: el Reporte 2 no añadió una carga independiente de refrigeradores fuera del perfil 3.
+La Figura~\ref{fig:secuencia_operacion} resume el arranque, la
+regulación y la parada del sistema. El horario inicial comprende
+arranque a las 06:30 y parada a las 20:30, con posibilidad de
+extensión mediante pulsador u orden del supervisor. La ventilación
+se mantiene durante el intervalo de mediodía.
 
-Al habilitarse, el DDC comprueba ausencia de alarma de incendio, comunicación con la enfriadora, disponibilidad de bomba y flujo de agua fría. Arranca primero la bomba, habilita la enfriadora y confirma agua a temperatura utilizable. Abre las compuertas de aire exterior y retorno, inicia los extractores EX-LN y EX-LS y, tras comprobar su marcha, inicia el ventilador de UTA-01. La extracción sanitaria se habilita con la ocupación de P1 o por pulsador temporizado. UTA-02 arranca después de abrir su toma exterior y comprobar la vía de alivio. Los ventiladores aumentan velocidad hasta su caudal de suministro, mientras las compuertas exteriores y de alivio se regulan por sus \textbf{caudales medidos}. Al parar, se cierran las válvulas de batería, se detienen los ventiladores y extractores asociados, se cierran las tomas exteriores y la enfriadora se deshabilita cuando ya no exista demanda; la bomba cumple el tiempo de poscirculación indicado por su fabricante.
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[
+    font=\scriptsize,
+    node distance=4mm,
+    proceso/.style={
+        rectangle,
+        rounded corners=2mm,
+        draw=black!65,
+        fill=black!4,
+        text width=0.32\textwidth,
+        align=center,
+        inner sep=5pt
+    },
+    extremo/.style={
+        proceso,
+        fill=black!85,
+        text=white,
+        draw=black
+    },
+    decision/.style={
+        diamond,
+        aspect=3,
+        draw=black!65,
+        fill=black!8,
+        text width=0.23\textwidth,
+        align=center,
+        inner sep=1pt
+    },
+    flecha/.style={
+        -{Latex[length=2mm]},
+        thick,
+        draw=black!75
+    }
+]
 
-En refrigeración, la válvula de tres vías de cada batería modula para mantener la temperatura de impulsión requerida. Los $13\,^\circ\mathrm{C}$ de CHVAC son el punto de máxima carga. A carga parcial, la consigna de impulsión puede elevarse gradualmente según la temperatura de las salas representativas, siempre que la humedad medida permanezca controlada. Si la humedad relativa supera $60\,\%$ durante la ocupación, se anula ese aumento y se prioriza la deshumidificación; se genera una alarma si la condición persiste. No se dispone humidificador ni recalentamiento terminal en el diseño adoptado, por lo que una consigna estricta e independiente de $24\,^\circ\mathrm{C}$ y $50\,\%$ HR en los 18 recintos no queda garantizada por estas dos UTAs de volumen constante. Este límite se verificará durante balance y puesta en marcha antes de atribuir control individual a cada sala.
+% ARRANQUE
+\node[extremo] (inicio)
+    {\textbf{ARRANQUE}\\
+     Horario programado o extensión de ocupación};
 
-Las protecciones automáticas incluyen alarma por falta de flujo de agua, fallo de bomba o enfriadora, ventilador sin prueba de marcha, filtro con presión diferencial alta, condensado en bandeja, temperatura o humedad fuera de rango y pérdida de caudal exterior. Una pérdida de extracción de laboratorios detiene el suministro asociado y genera alarma para evitar operar sin el balance de aire previsto; una pérdida de UTA-01 detiene EX-LN y EX-LS durante la operación docente general. Esta secuencia corresponde únicamente a los laboratorios sin procesos peligrosos definidos en el proyecto: si se incorporan campanas o sustancias que exijan contención, la extracción y su respuesta de seguridad se diseñarán con los requisitos específicos del proceso \cite{ashrae_laboratorios_2023}. La señal de incendio anula la secuencia ordinaria y entrega el mando de ventiladores y compuertas al diseño de protección contra incendios aprobado.
+\node[decision, below=of inicio] (permisos)
+    {¿Permisos de arranque disponibles?};
 
-En la recepción se medirán y registrarán los caudales de cada UTA, aire exterior, alivio, 14 extracciones de laboratorio y cuatro terminales sanitarios, junto con temperaturas, humedad y presión diferencial de filtros. Se probarán arranque, parada, extensión de horario, fallo de extractor, fallo de flujo de agua y alarma de incendio. El supervisor conservará tendencias de caudal, temperatura, humedad, posición de válvulas, velocidad de ventiladores y estados de alarma para comprobar que la operación reproduce los balances calculados.
+\node[proceso, below=7mm of permisos] (agua)
+    {\textbf{Preparar agua fría}\\
+     Arrancar bomba y comprobar flujo.\\
+     Habilitar enfriadora y confirmar temperatura utilizable.};
+
+\node[proceso, below=of agua] (extraccion)
+    {\textbf{Preparar UTA-01}\\
+     Abrir compuertas de aire exterior y retorno.\\
+     Arrancar EX-LN y EX-LS y comprobar su marcha.};
+
+\node[proceso, below=of extraccion] (utas)
+    {\textbf{Arrancar las UTAs}\\
+     UTA-01 después de confirmar extracción.\\
+     UTA-02 después de abrir la toma exterior
+     y comprobar la vía de alivio.};
+
+\node[proceso, below=of utas] (caudales)
+    {\textbf{Establecer caudales de diseño}\\
+     Aumentar velocidad de ventiladores.\\
+     Regular aire exterior y alivio
+     mediante caudales medidos.};
+
+\node[proceso, below=of caudales] (sanitarios)
+    {\textbf{Extracción sanitaria}\\
+     Habilitar con ocupación de P1
+     o mediante pulsador temporizado.};
+
+% OPERACIÓN
+\node[extremo, right=0.10\textwidth of inicio] (operacion)
+    {\textbf{OPERACIÓN Y PARADA}\\
+     Supervisión continua de temperatura,
+     humedad, caudales y alarmas};
+
+\node[proceso, below=of operacion] (temperatura)
+    {\textbf{Regular la refrigeración}\\
+     Modular las válvulas de tres vías
+     para mantener la consigna de impulsión.\\
+     Referencia a máxima carga:
+     $13\,^\circ\mathrm{C}$.};
+
+\node[decision, below=of temperatura] (humedad)
+    {¿HR superior al $60\,\%$ durante la ocupación?};
+
+\node[proceso, below=7mm of humedad] (deshumidificar)
+    {\textbf{Priorizar deshumidificación}\\
+     Anular el aumento de la consigna
+     de impulsión.\\
+     Generar alarma si la condición persiste.};
+
+\node[proceso, below=of deshumidificar] (parcial)
+    {\textbf{A carga parcial y con HR controlada}\\
+     Permitir elevar gradualmente la consigna
+     según las temperaturas de las salas
+     representativas.};
+
+\node[decision, below=of parcial] (fin)
+    {¿Fin de horario sin extensión?};
+
+\node[proceso, below=7mm of fin] (parada)
+    {\textbf{Parar el sistema}\\
+     Cerrar válvulas de batería.\\
+     Detener ventiladores y extractores asociados.\\
+     Cerrar tomas de aire exterior.\\
+     Deshabilitar la enfriadora sin demanda
+     y completar la poscirculación de la bomba.};
+
+% CONEXIONES DE ARRANQUE
+\draw[flecha] (inicio) -- (permisos);
+\draw[flecha] (permisos) --
+    node[right]{Sí} (agua);
+\draw[flecha] (agua) -- (extraccion);
+\draw[flecha] (extraccion) -- (utas);
+\draw[flecha] (utas) -- (caudales);
+\draw[flecha] (caudales) -- (sanitarios);
+
+% PERMISOS NO DISPONIBLES
+\draw[flecha]
+    (permisos.west) -- ++(-5mm,0)
+    |- node[pos=0.25,left,align=right]
+       {No\\Bloquear arranque}
+    (inicio.west);
+
+% TRANSICIÓN A OPERACIÓN
+\draw[flecha]
+    (sanitarios.east) -- ++(6mm,0)
+    |- (operacion.west);
+
+% CONEXIONES DE OPERACIÓN
+\draw[flecha] (operacion) -- (temperatura);
+\draw[flecha] (temperatura) -- (humedad);
+\draw[flecha] (humedad) --
+    node[right]{Sí} (deshumidificar);
+
+\draw[flecha]
+    (humedad.east) -- ++(5mm,0)
+    |- node[pos=0.25,right]{No}
+    (parcial.east);
+
+\draw[flecha]
+    (deshumidificar.west) -- ++(-4mm,0)
+    |- (fin.west);
+
+\draw[flecha] (parcial) -- (fin);
+\draw[flecha] (fin) --
+    node[right]{Sí} (parada);
+
+\draw[flecha]
+    (fin.east) -- ++(10mm,0)
+    |- node[pos=0.25,right]{No}
+    (operacion.east);
+
+\end{tikzpicture}
+\caption{Secuencia de arranque, regulación y parada del sistema
+de climatización. Las protecciones automáticas tienen prioridad
+sobre la operación ordinaria.}
+\label{fig:secuencia_operacion}
+\end{figure}
+
+\noindent\textbf{Permisos de arranque.}
+Ausencia de alarma de incendio, comunicación con la enfriadora
+y disponibilidad de bomba. El flujo de agua se confirma después
+de arrancar la bomba y antes de habilitar la enfriadora.
+
+\medskip
+\noindent\textbf{Protecciones e interbloqueos.}
+Se supervisan flujo de agua, bomba, enfriadora, prueba de marcha
+de ventiladores, presión diferencial de filtros, condensado
+en bandeja, temperatura, humedad y caudal exterior. La pérdida
+de extracción de laboratorios detiene el suministro asociado
+y genera alarma. La pérdida de UTA-01 detiene EX-LN y EX-LS
+durante la operación docente general. Ante una señal de incendio,
+el mando pasa al diseño de protección contra incendios aprobado.
+
+\medskip
+\noindent\textbf{Alcance del control.}
+Los perfiles de CHVAC representan las cargas de cálculo.
+No imponen operación continua ni suspensión de la ventilación
+al mediodía. Sin humidificador ni recalentamiento terminal,
+las dos UTAs de volumen constante no garantizan simultáneamente
+$24\,^\circ\mathrm{C}$ y $50\,\%$ HR en cada recinto.
+Los interbloqueos descritos corresponden a laboratorios
+docentes sin procesos peligrosos. La incorporación de campanas
+o sustancias que requieran contención exige revisar la secuencia
+según el proceso \cite{ashrae_laboratorios_2023}.
+
+\medskip
+\noindent\textbf{Verificación en puesta en marcha.}
+Medir los caudales de las UTAs, aire exterior, alivio,
+14 extracciones de laboratorio y cuatro terminales sanitarios.
+Registrar temperaturas, humedad y presión diferencial de filtros.
+Probar arranque, parada, extensión de horario, fallo de extractor,
+falta de flujo de agua y señal de incendio. Conservar tendencias
+de caudales, temperaturas, humedad, válvulas, velocidades
+de ventiladores y alarmas.
 
 \bibliography{bibliografia}
 \bibliographystyle{IEEEtran}
@@ -1718,7 +2031,7 @@ En la recepción se medirán y registrarán los caudales de cada UTA, aire exter
 \section{Reporte 1: cálculo inicial sin sombreado exterior}
 \label{anexo:reporte1_chvac}
 
-Se reproduce la primera corrida de CHVAC como antecedente de comparación. Las hojas conservan los encabezados originales del software.
+Se reproduce la primera corrida de CHVAC como antecedente de comparación.
 
 \vspace{0.3cm}
 
@@ -1729,7 +2042,7 @@ Se reproduce la primera corrida de CHVAC como antecedente de comparación. Las h
 \section{Reporte 2: cálculo final adoptado con sombreado exterior}
 \label{anexo:reporte2_chvac}
 
-Se reproduce la corrida adoptada para el cierre del cálculo de cargas térmicas, con los dispositivos de sombreado exterior asignados y la zona 16 identificada como P2-L14. Las hojas conservan los encabezados originales del software.
+Se reproduce la corrida adoptada para el cierre del cálculo de cargas térmicas, con los dispositivos de sombreado exterior asignados.
 
 \vspace{0.3cm}
 
