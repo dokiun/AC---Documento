@@ -30,7 +30,52 @@
 \usepackage{longtable}
 \usepackage[most]{tcolorbox}
 \usepackage{pdfpages}
+\usepackage{pdflscape}
+\usepackage{pgffor}
 
+\newcommand{\incluirreporte}[1]{%
+    \pdfximage{#1}%
+    \edef\totalpaginas{\the\pdflastximagepages}%
+    \pgfmathtruncatemacro{\totalpares}{ceil(\totalpaginas/2)}%
+    \foreach \i in {1,...,\totalpares}{%
+        \pgfmathtruncatemacro{\paginaA}{2*\i-1}%
+        \pgfmathtruncatemacro{\paginaB}{2*\i}%
+        \ifnum\i>1
+            \clearpage
+        \fi
+        \thispagestyle{plain}
+        \ifnum\i=1
+            \def\alturareporte{\textwidth}%
+        \else
+            \def\alturareporte{\textwidth}%
+        \fi
+        \noindent
+        \begin{minipage}[t]{0.5\linewidth}
+            \centering
+            \includegraphics[
+                page=\paginaA,
+                width=\linewidth,
+                height=\alturareporte,
+                keepaspectratio
+            ]{#1}
+        \end{minipage}%
+        \hfill
+        \begin{minipage}[t]{0.5\linewidth}
+            \centering
+            \ifnum\paginaB>\totalpaginas
+                \mbox{}
+            \else
+                \includegraphics[
+                    page=\paginaB,
+                    width=\linewidth,
+                    height=\alturareporte,
+                    keepaspectratio
+                ]{#1}
+            \fi
+        \end{minipage}
+        \par
+    }%
+}
 % Márgenes
 \geometry{
   top=2.5cm,
@@ -469,7 +514,6 @@ El corte permite identificar una zona abierta inferior a $-1.40\,\mathrm{m}$, un
     \label{fig:geometria_corte}
 \end{figure}
 
-\clearpage
 \part{Memoria de cálculo}
 
 \section{Cálculo de cargas térmicas en CHVAC}
@@ -879,14 +923,14 @@ Se fijan $22$ personas, con $75\,\mathrm{W}$ sensibles y $60\,\mathrm{W}$ latent
 
 \begin{figure}[H]
     \centering
-    \begin{subfigure}[t]{0.49\linewidth}
+    \begin{subfigure}[t]{0.35\linewidth}
         \centering
         \vspace{0pt}
         \includegraphics[width=\linewidth]{img/chvac_zona_p2_l01_main.png}
         \caption{Main: geometría y cargas internas.}
         \label{fig:zona_p2_l01_main}
     \end{subfigure}\hfill
-    \begin{subfigure}[t]{0.49\linewidth}
+    \begin{subfigure}[t]{0.35\linewidth}
         \centering
         \vspace{0pt}
         \includegraphics[width=\linewidth]{img/chvac_zona_p2_l01_misc.png}
@@ -897,12 +941,9 @@ Se fijan $22$ personas, con $75\,\mathrm{W}$ sensibles y $60\,\mathrm{W}$ latent
     \label{fig:zona_p2_l01_configuracion}
 \end{figure}
 
-\paragraph{Miscellaneous.}
-\label{sec:zona_p2_l01_misc}
-
 \begin{table}[H]
     \centering
-    \small
+    \scriptsize
     \begin{tabularx}{\linewidth}{|X|l|}
         \hline
         \rowcolor{black!10}\textbf{Campo} & \textbf{Configuración} \\
@@ -947,16 +988,16 @@ Se fijan $22$ personas, con $75\,\mathrm{W}$ sensibles y $60\,\mathrm{W}$ latent
 \subsubsection{Zona 4: P2-C1, sala de cómputo}
 \label{sec:zona_p2_c1}
 
-\begin{figure}[h]
+\begin{figure}[H]
     \centering
-    \begin{subfigure}[t]{0.49\linewidth}
+    \begin{subfigure}[t]{0.35\linewidth}
         \centering
         \vspace{0pt}
         \includegraphics[width=\linewidth]{img/chvac_zona_p2_c1_main.png}
         \caption{Main: geometría y cargas internas.}
         \label{fig:zona_p2_c1_main}
     \end{subfigure}\hfill
-    \begin{subfigure}[t]{0.49\linewidth}
+    \begin{subfigure}[t]{0.35\linewidth}
         \centering
         \vspace{0pt}
         \includegraphics[width=\linewidth]{img/chvac_zona_p2_c1_misc.png}
@@ -1142,7 +1183,7 @@ Estos valores, junto con los caudales calculados, constituyen el dimensionamient
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=\linewidth]{img/chvac_proyecto_mateo_vargas.png}
+    \includegraphics[width=0.67\linewidth]{img/chvac_proyecto_mateo_vargas.png}
     \caption{Vista general del proyecto en CHVAC: organización de las zonas por manejador y datos de identificación del modelo elaborado por Mateo Vargas, en unidades SI.}
     \label{fig:chvac_proyecto_autoria}
 \end{figure}
@@ -1167,11 +1208,11 @@ El factor $f$ es el de Darcy, calculado con la aproximación explícita de Swame
 
 Las longitudes horizontales proceden de los ejes dibujados. Se añaden $2.0\,\mathrm{m}$ de desarrollo vertical a cada conexión de P2, $6.0\,\mathrm{m}$ a las bajantes de P1 y $3.0\,\mathrm{m}$ a las conexiones de descarga alta de extracción de laboratorios. Son desarrollos de instalación adoptados para el cálculo. Para extracción sanitaria se consideran $7.0\,\mathrm{m}$ horizontales y $6.0\,\mathrm{m}$ verticales. Las dos plantas se calculan a sus niveles respectivos.
 
-El suministro de laboratorios se distribuye con $4102\,\mathrm{L/s}$ ($8692\,\mathrm{CFM}$) al bloque norte y $5462\,\mathrm{L/s}$ ($11573\,\mathrm{CFM}$) al sur. Se asigna $1\,\mathrm{L/s}$ ($2\,\mathrm{CFM}$) adicional a L14 respecto al valor impreso redondeado para cerrar exactamente los $9564\,\mathrm{L/s}$ ($20265\,\mathrm{CFM}$) del manejador. El retorno por recinto es el suministro menos $182\,\mathrm{L/s}$ ($386\,\mathrm{CFM}$) de extracción, totalizando $7016\,\mathrm{L/s}$ ($14866\,\mathrm{CFM}$). En cómputo, el suministro y el retorno de las salas suman $2898\,\mathrm{L/s}$ ($6141\,\mathrm{CFM}$) cada uno. El alivio del manejador se trata por separado.
+El suministro de laboratorios se distribuye con $4102\,\mathrm{L/s}$ ($8692\,\mathrm{CFM}$) al bloque norte y $5462\,\mathrm{L/s}$ ($11573\,\mathrm{CFM}$) al sur. Se asigna $1\,\mathrm{L/s}$ ($2\,\mathrm{CFM}$) adicional a L14 respecto al valor impreso redondeado para cerrar exactamente los $9564\,\mathrm{L/s}$ ($20265\,\mathrm{CFM}$) del manejador. El retorno por recinto es el suministro menos $182\,\mathrm{L/s}$ ($386\,\mathrm{CFM}$) de extracción, totalizando $7016\,\mathrm{L/s}$ ($14866\,\mathrm{CFM}$). En cómputo, el suministro y el retorno de las salas suman $2898\,\mathrm{L/s}$ ($6141\,\mathrm{CFM}$) cada uno.
 
 \subsection{Plantas y nodos de los tramos calculados}
 
-La Figura~\ref{fig:ductos_p2} muestra el recorrido completo sobre la planta arquitectónica. Las Figuras~\ref{fig:ductos_p2_norte_tramos}--\ref{fig:ductos_p1} amplían las bandas de distribución y rotulan los tramos calculados sobre sus ejes. Los círculos marcan nodos de conexión; cada ramal final se identifica con el código del recinto al que llega. Los tramos de cabecera sin desarrollo horizontal se consignan en la tabla, sin un rótulo superpuesto a la planta. Los códigos y dimensiones interiores se relacionan en la Tabla~\ref{tab:ductos_tramos}. Los cruces de líneas en planta no indican unión entre redes.
+La Figura~\ref{fig:ductos_p2} muestra el recorrido completo sobre la planta arquitectónica. Las Figuras~\ref{fig:ductos_p2_norte_tramos}--\ref{fig:ductos_p1} amplían las bandas de distribución y rotulan los tramos calculados sobre sus ejes. Los círculos marcan nodos de conexión. Los códigos y dimensiones interiores se relacionan en la Tabla~\ref{tab:ductos_tramos}. Los cruces de líneas en planta no indican unión entre redes.
 
 \begin{figure}[H]
     \centering
@@ -1182,21 +1223,21 @@ La Figura~\ref{fig:ductos_p2} muestra el recorrido completo sobre la planta arqu
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=\linewidth]{img/ductos_p2_norte_tramos.png}
+    \includegraphics[width=0.8\linewidth]{img/ductos_p2_norte_tramos.png}
     \caption{Tramos calculados sobre la banda norte de P2: suministro S1, retorno R1 y extracción EX-LN hacia P2-L01 a P2-L06.}
     \label{fig:ductos_p2_norte_tramos}
 \end{figure}
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=\linewidth]{img/ductos_p2_sur_tramos.png}
+    \includegraphics[width=0.8\linewidth]{img/ductos_p2_sur_tramos.png}
     \caption{Tramos calculados sobre la banda sur de P2: suministro S1, retorno R1 y extracción EX-LS hacia P2-L07 a P2-L14.}
     \label{fig:ductos_p2_sur_tramos}
 \end{figure}
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.78\linewidth]{img/ductos_p2_computo_tramos.png}
+    \includegraphics[width=\linewidth]{img/ductos_p2_computo_tramos.png}
     \caption{Detalle de los tramos S2 y R2 de las salas de cómputo de P2 y sus conexiones a las bajantes B1 y B2.}
     \label{fig:ductos_p2_computo_tramos}
 \end{figure}
@@ -1208,19 +1249,7 @@ La Figura~\ref{fig:ductos_p2} muestra el recorrido completo sobre la planta arqu
     \label{fig:ductos_p1}
 \end{figure}
 
-\subsection{Comprobación del troncal S1-00 con McQuay DuctSizer}
-
-Para contrastar la selección del troncal de suministro de UTA-01 se utilizó \textit{DesignTools DuctSizer} de McQuay, en la opción de aire a $68\,^{\circ}\mathrm{F}$ y unidades inglesas. Se ingresaron $20265\,\mathrm{cfm}$, equivalentes a $9564\,\mathrm{L/s}$, y un ducto rectangular de $63\times32\,\mathrm{in}$, equivalente por redondeo a aproximadamente $1600\times813\,\mathrm{mm}$. La sección nominal calculada en esta memoria es $1600\times800\,\mathrm{mm}$.
-
-La herramienta muestra un diámetro equivalente de $48.4\,\mathrm{in}$ y una pérdida de $0.058\,\mathrm{in.WC}/100\,\mathrm{ft}$, aproximadamente $0.474\,\mathrm{Pa/m}$. La memoria obtiene $0.439\,\mathrm{Pa/m}$ para la sección nominal, con $\rho=1.18\,\mathrm{kg/m^3}$ y la rugosidad adoptada. La diferencia, cercana al $8\,\%$, es compatible con la sección redondeada en pulgadas y los parámetros de aire y fricción propios de cada cálculo. El valor de velocidad presentado por DuctSizer corresponde a su diámetro circular equivalente y no se utiliza para reemplazar la velocidad rectangular $Q/(ab)$ de la Tabla~\ref{tab:ductos_principales}.
-
-\begin{figure}[H]
-    \centering
-    \includegraphics[height=0.31\textheight,keepaspectratio]{img/mcquay_ductsizer_s1_00.png}
-    \caption{Comprobación del troncal S1-00 en McQuay DuctSizer: $20265\,\mathrm{cfm}$ y sección aproximada $63\times32\,\mathrm{in}$. Se observan el diámetro equivalente y la pérdida de presión por longitud indicados por la herramienta.}
-    \label{fig:mcquay_s1_00}
-\end{figure}
-
+\newpage
 \subsection{Accesorios y terminales considerados}
 
 Se adopta el siguiente inventario paramétrico: $K=0.30$ por codo, $K=0.15$ por transición de tramo, $K=0.10$ por paso de colector, $K=0.75$ por conexión derivada a recinto y $K=0.50$ por compuerta de balance inicialmente abierta. Cada ramal final considera además dos codos para su conexión vertical. Las descargas de extracción incluyen $K=1.0$ adicional. \cite{ashrae_fitting_2021}.
@@ -1256,10 +1285,23 @@ EX-S1-01 & 315 & $400\times 200$ & 3.94 \\
 \label{tab:ductos_principales}
 \end{table}
 
-La Tabla~\ref{tab:ductos_tramos} presenta los 112 tramos de suministro, retorno y extracción utilizados para calcular los caminos de presión. La longitud $L$ incluye el desarrollo vertical adoptado; las pérdidas por fricción y accesorios se muestran por separado. El inventario con coordenadas y accesorios está en \texttt{datos/ductos\_tramos.csv}; los caminos completos y el presupuesto de ventiladores se registran en \texttt{datos/ductos\_caminos.csv} y \texttt{datos/ductos\_ventiladores.csv}.
+La Tabla~\ref{tab:ductos_tramos} presenta los 112 tramos de suministro, retorno y extracción utilizados para calcular los caminos de presión. La longitud $L$ incluye el desarrollo vertical adoptado; las pérdidas por fricción y accesorios se muestran por separado. 
 \input{datos/tramos_ductos.tex}
 
-Los conductos de mayor sección se mantienen en cubierta, en la plataforma exterior o sobre la estructura propuesta para el cruce central: la altura de $800\,\mathrm{mm}$ del troncal S1 no se introduce en el espacio técnico de P1. Las bajantes de cómputo se seleccionan en $500\times400\,\mathrm{mm}$ interiores por conducto, con suministro y retorno separados. El aislamiento, soportes y separación entre redes requieren espacio adicional a esas dimensiones. El cruce central exige verificar luz libre, cargas, anclajes y acceso de mantenimiento antes de fijar su posición constructiva.
+Los conductos de mayor sección se mantienen en cubierta, en la plataforma exterior o sobre la estructura propuesta para el cruce central: la altura de $800\,\mathrm{mm}$ del troncal S1 no se introduce en el espacio técnico de P1. Las bajantes de cómputo se seleccionan en $500\times400\,\mathrm{mm}$ interiores por conducto, con suministro y retorno separados. 
+
+\subsection{Comprobación del troncal S1-00 con McQuay DuctSizer}
+
+Para contrastar la selección del troncal de suministro de UTA-01 se utilizó \textit{DesignTools DuctSizer} de McQuay, en la opción de aire a $68\,^{\circ}\mathrm{F}$ y unidades inglesas. Se ingresaron $20265\,\mathrm{cfm}$, equivalentes a $9564\,\mathrm{L/s}$, y un ducto rectangular de $63\times32\,\mathrm{in}$, equivalente por redondeo a aproximadamente $1600\times813\,\mathrm{mm}$. La sección nominal calculada en esta memoria es $1600\times800\,\mathrm{mm}$.
+
+La herramienta muestra un diámetro equivalente de $48.4\,\mathrm{in}$ y una pérdida de $0.058\,\mathrm{in.WC}/100\,\mathrm{ft}$, aproximadamente $0.474\,\mathrm{Pa/m}$. La memoria obtiene $0.439\,\mathrm{Pa/m}$ para la sección nominal, con $\rho=1.18\,\mathrm{kg/m^3}$ y la rugosidad adoptada. La diferencia, cercana al $8\,\%$, es compatible con la sección redondeada en pulgadas y los parámetros de aire y fricción propios de cada cálculo. El valor de velocidad presentado por DuctSizer corresponde a su diámetro circular equivalente y no se utiliza para reemplazar la velocidad rectangular $Q/(ab)$ de la Tabla~\ref{tab:ductos_principales}.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[height=0.51\textheight,keepaspectratio]{img/mcquay_ductsizer_s1_00.png}
+    \caption{Comprobación del troncal S1-00 en McQuay DuctSizer: $20265\,\mathrm{cfm}$ y sección aproximada $63\times32\,\mathrm{in}$. Se observan el diámetro equivalente y la pérdida de presión por longitud indicados por la herramienta.}
+    \label{fig:mcquay_s1_00}
+\end{figure}
 
 \subsection{Caminos críticos y presión de los ventiladores}
 
@@ -1288,11 +1330,11 @@ Presupuesto de silenciador & 60.0 & 60.0 \\
 Total del circuito con componentes previstos & 968.3 & 697.6 \\ 
 \hline
 \end{tabularx}
-\caption{Presupuesto de presión total de los circuitos críticos. Los componentes no seleccionados se distinguen de las pérdidas de conductos calculadas.}
+\caption{Presupuesto de presión total de los circuitos críticos.}
 \label{tab:presion_utas}
 \end{table}
 
-Como objetivo de selección se reservan aproximadamente $1.00\,\mathrm{kPa}$ de presión total para UTA-01 a $9564\,\mathrm{L/s}$ y $0.75\,\mathrm{kPa}$ para UTA-02 a $2898\,\mathrm{L/s}$. Son presupuestos del circuito con componentes, no presiones estáticas certificadas del ventilador. El punto final de selección debe respetar la frontera del equipo y distinguir presión total y estática; no se añadirán otra vez filtros o batería si ya están incluidos en la presión interna declarada por el fabricante. Los presupuestos de filtro, batería y silenciador deben sustituirse por sus curvas a los caudales especificados.
+Como objetivo de selección se reservan aproximadamente $1.00\,\mathrm{kPa}$ de presión total para UTA-01 a $9564\,\mathrm{L/s}$ y $0.75\,\mathrm{kPa}$ para UTA-02 a $2898\,\mathrm{L/s}$. 
 
 \begin{table}[H]
 \centering\small
@@ -1309,25 +1351,41 @@ EX-S1 & 315 & 86.7 & 100 \\
 EX-S2 & 315 & 86.7 & 100 \\ 
 \hline
 \end{tabularx}
-\caption{Pérdidas calculadas y objetivos de selección de extracción. Incluyen los presupuestos terminales y la descarga adoptada; cualquier elemento adicional debe incorporarse a su camino.}
+\caption{Pérdidas calculadas y objetivos de selección de extracción.}
 \label{tab:extraccion_presiones}
 \end{table}
 
 El suministro crítico de UTA-01 recorre aproximadamente $151.3\,\mathrm{m}$ y presenta $96.4\,\mathrm{Pa}$ de fricción recta y $109.2\,\mathrm{Pa}$ de pérdidas dinámicas, antes de los $70\,\mathrm{Pa}$ terminales. El retorno del mismo recinto recorre $152.4\,\mathrm{m}$. Estas longitudes incorporan el cruce central propuesto y las ramas de distribución de ambos bloques.
 
-\textbf{Relación con CHVAC.} Los $0.50\,\mathrm{kPa}$ introducidos inicialmente no bastan para el presupuesto completo de UTA-01 obtenido con este recorrido; incluso el circuito exterior considerado requiere aproximadamente $558\,\mathrm{Pa}$. REPORTE2 se conserva como la corrida de cargas adoptada a la presión original. La selección posterior del ventilador y el calor que este aporta deberán ser coherentes con la presión y el rendimiento finalmente elegidos: el cálculo de ductos no convierte automáticamente aquella corrida en una simulación actualizada del ventilador.
-
-La memoria detallada comprende 112 tramos y 52 caminos de cálculo, con secciones, longitudes, velocidades, factores de fricción y pérdidas. Los códigos S1/R1 corresponden a suministro/retorno de laboratorios; S2/R2 a cómputo; EX a extracción. Los sufijos de los colectores identifican su sucesión de derivaciones; los tramos con nombre de recinto son sus conexiones finales.
-
+Los $0.50\,\mathrm{kPa}$ introducidos inicialmente no bastan para el presupuesto completo de UTA-01 obtenido con este recorrido; incluso el circuito exterior considerado requiere aproximadamente $558\,\mathrm{Pa}$. REPORTE2 se conserva como la corrida de cargas adoptada a la presión original. La selección posterior del ventilador y el calor que este aporta deberán ser coherentes con la presión y el rendimiento finalmente elegidos:.
 
 \section{Difusores, rejillas y puntos de extracción}
 \label{sec:rejillas_difusores}
 
-La selección de terminales se hace con los caudales por zona del Reporte 2 y los ramales dibujados en la Sección~\ref{sec:distribucion_aire}. Se adoptan difusores cuadrados de techo de cuatro vías Price SCD y rejillas de retícula de alta área libre Price 80, con tamaños y puntos de catálogo definidos más adelante y resumidos en la Sección~\ref{sec:seleccion_comercial} \cite{price_scd_catalogo,price_80_catalogo}.
+La selección de terminales se realiza a partir de los caudales por zona del Reporte 2 y los ramales definidos en la Sección~\ref{sec:distribucion_aire}. Se adoptan difusores cuadrados de techo de cuatro vías Price SCD y rejillas de retícula de alta área libre Price 80, ilustrados en la Figura~\ref{fig:terminales_comerciales}. Las dimensiones, los puntos de operación y las especificaciones técnicas de cada terminal se presentan en la Sección~\ref{sec:seleccion_comercial}, de acuerdo con los catálogos del fabricante \cite{price_scd_catalogo,price_80_catalogo}.
+
+\begin{figure}[H]
+    \centering
+    \begin{subfigure}[t]{0.48\linewidth}
+        \centering
+        \includegraphics[width=0.6\linewidth]{img/Cuatro_vias.png}
+        \caption{Difusor cuadrado de techo de cuatro vías Price SCD para suministro de aire.}
+        \label{fig:price_scd}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[t]{0.48\linewidth}
+        \centering
+        \includegraphics[width=0.4\linewidth]{img/Rejilla.png}
+        \caption{Rejilla de retícula de alta área libre Price 80 para retorno de aire.}
+        \label{fig:price_80}
+    \end{subfigure}
+    \caption{Terminales comerciales seleccionados para el sistema de distribución de aire \cite{price_scd_catalogo,price_80_catalogo}.}
+    \label{fig:terminales_comerciales}
+\end{figure}
 
 \subsection{Reparto de aire por recinto}
 
-Cada laboratorio y sala de cómputo recibe \textbf{cuatro difusores de suministro} en una retícula $2\times2$ sobre el cielo raso a $2.50\,\mathrm{m}$: centros a un cuarto y tres cuartos del ancho y de la longitud del recinto. Se colocan \textbf{dos rejillas de retorno} hacia el lado de acceso, separadas de los difusores para evitar cortocircuito de aire. En los laboratorios se añade \textbf{una toma de extracción} alta hacia el fondo del recinto, conectada al colector EX-LN o EX-LS. El patrón se espeja en los recintos del bloque sur; en P1 se ajusta al contorno con entrante sin instalar terminales sobre el vacío del entrante. La disposición conserva acceso a compuertas y registros sobre el cielo raso. Las Figuras~\ref{fig:terminales_tipicos} y~\ref{fig:terminales_computo} muestran por separado las plantas tipo de laboratorio y cómputo, con ramales superpuestos a mobiliario de referencia; no sustituyen planos de fabricación de plafones.
+Cada laboratorio y sala de cómputo recibe cuatro difusores de suministro en una retícula $2\times2$ sobre el cielo raso a $2.50\,\mathrm{m}$: centros a un cuarto y tres cuartos del ancho y de la longitud del recinto. Se colocan dos rejillas de retorno hacia el lado de acceso, separadas de los difusores para evitar cortocircuito de aire. En los laboratorios se añade una toma de extracción alta hacia el fondo del recinto, conectada al colector EX-LN o EX-LS. El patrón se espeja en los recintos del bloque sur. La disposición conserva acceso a compuertas y registros sobre el cielo raso. Las Figuras~\ref{fig:terminales_tipicos} y~\ref{fig:terminales_computo} muestran por separado las plantas tipo de laboratorio y cómputo, con ramales superpuestos a mobiliario de referencia.
 
 \begin{figure}[H]
     \centering
@@ -1348,21 +1406,21 @@ Cada laboratorio y sala de cómputo recibe \textbf{cuatro difusores de suministr
     \label{fig:distribucion_terminales}
 \end{figure}
 
-Las Figuras~\ref{fig:render_laboratorio_ductos} y~\ref{fig:render_computo_ductos} representan la integración propuesta de terminales y redes sobre el cielo raso en un laboratorio y una sala de cómputo. Los rótulos distinguen suministro (S), retorno (R) y la extracción independiente del laboratorio (EX-L). Se muestra una franja abierta únicamente para visualizar los ductos; en la solución terminada quedarían ocultos por el cielo raso registrable. El mobiliario, las ventanas y los parasoles ilustran la propuesta arquitectónica y no representan una instalación existente ni una selección comercial de equipos.
+Las Figuras~\ref{fig:render_laboratorio_ductos} y~\ref{fig:render_computo_ductos} representan la integración propuesta de terminales y redes sobre el cielo raso en un laboratorio y una sala de cómputo. Los rótulos distinguen suministro (S), retorno (R) y la extracción independiente del laboratorio (EX-L). Se muestra una franja abierta únicamente para visualizar los ductos.
 
 \begin{figure}[H]
     \centering
     \begin{subfigure}[t]{0.49\linewidth}
         \centering
         \includegraphics[width=\linewidth]{img/render_laboratorio_ductos.png}
-        \caption{Laboratorio docente con mobiliario, parasoles y ductos de suministro S1, retorno R1 y extracción independiente EX-L. La franja abierta del cielo raso permite apreciar su recorrido bajo la losa de concreto aparente.}
+        \caption{Laboratorio docente con mobiliario, parasoles y ductos.}
         \label{fig:render_laboratorio_ductos}
     \end{subfigure}
     \hfill
     \begin{subfigure}[t]{0.49\linewidth}
         \centering
         \includegraphics[width=\linewidth]{img/render_computo_ductos.png}
-        \caption{Sala de cómputo con tablero, puestos de trabajo, cuatro difusores conectados al suministro S2 y dos rejillas conectadas al retorno R2 de UTA-02, sin extracción independiente.}
+        \caption{Sala de cómputo con tablero, puestos de trabajo y ductos.}
         \label{fig:render_computo_ductos}
     \end{subfigure}
     \caption{Visualización conceptual de la integración arquitectónica de los sistemas de distribución de aire en laboratorios docentes y salas de cómputo.}
@@ -1396,17 +1454,17 @@ P1-C1 y C2 & 2 & 781 & 195.3 & 390.5 \\
 \label{tab:terminales_por_zona}
 \end{table}
 
-El inventario resultante es de \textbf{72 difusores de suministro}, \textbf{36 rejillas de retorno} y \textbf{14 tomas de extracción de laboratorio}. Para P1 se proponen adicionalmente dos rejillas de extracción sanitaria por batería, cuatro en total, a $157.5\,\mathrm{L/s}$ cada una. Estas últimas se conectan a EX-S1 y EX-S2, sin retorno a las UTAs. En cada zona la suma de los cuatro difusores reproduce el suministro de CHVAC; el retorno de laboratorio resulta del suministro menos los $182\,\mathrm{L/s}$ extraídos. Para cerrar exactamente el caudal de UTA-01, el último balance de L14 se ajusta en $1\,\mathrm{L/s}$ al valor total del manejador, diferencia causada por el redondeo del reporte.
+El inventario resultante es de 72 difusores de suministro, 36 rejillas de retorno y 14 tomas de extracción de laboratorio. Para P1 se proponen adicionalmente dos rejillas de extracción sanitaria por batería, cuatro en total, a $157.5\,\mathrm{L/s}$ cada una. Estas últimas se conectan a EX-S1 y EX-S2, sin retorno a las UTAs. En cada zona la suma de los cuatro difusores reproduce el suministro de CHVAC; el retorno de laboratorio resulta del suministro menos los $182\,\mathrm{L/s}$ extraídos. Para cerrar exactamente el caudal de UTA-01, el último balance de L14 se ajusta en $1\,\mathrm{L/s}$ al valor total del manejador, diferencia causada por el redondeo del reporte.
 
 \subsection{Tamaño, alcance, presión y ruido de terminales}
 
-Se selecciona el difusor comercial \textbf{Price SCD de módulo $600\times600\,\mathrm{mm}$ y cuello de 10 pulgadas}, con descarga horizontal de cuatro vías; el catálogo agrupa esta cara con la versión de $24\times24$ pulgadas \cite{price_scd_catalogo}. Los $167$--$176.5\,\mathrm{L/s}$ de P2 equivalen a aproximadamente $354$--$374\,\mathrm{cfm}$ por difusor; los $195.3\,\mathrm{L/s}$ de P1 equivalen a $414\,\mathrm{cfm}$. En la tabla vigente de esta configuración, $382\,\mathrm{cfm}$ corresponden a $NC\,17$ y $0.060\,\mathrm{in.WC}$ ($14.9\,\mathrm{Pa}$) de presión total, mientras que $436\,\mathrm{cfm}$ corresponden a $NC\,21$ y $0.078\,\mathrm{in.WC}$ ($19.4\,\mathrm{Pa}$). La presión y el NC unitarios de todos los puntos de diseño quedan acotados por estos datos; el alcance se comprobará con la disposición de cuatro difusores y la altura de montaje de $2.50\,\mathrm{m}$.
+Se selecciona el difusor comercial \textbf{Price SCD de módulo $600\times600\,\mathrm{mm}$ y cuello de 10 pulgadas}, con descarga horizontal de cuatro vías; el catálogo agrupa esta cara con la versión de $24\times24$ pulgadas \cite{price_scd_catalogo}. Los $167$--$176.5\,\mathrm{L/s}$ de P2 equivalen a aproximadamente $354$--$374\,\mathrm{cfm}$ por difusor; los $195.3\,\mathrm{L/s}$ de P1 equivalen a $414\,\mathrm{cfm}$. En la tabla vigente de esta configuración, $382\,\mathrm{cfm}$ corresponden a $NC\,17$ y $0.060\,\mathrm{in.WC}$ ($14.9\,\mathrm{Pa}$) de presión total, mientras que $436\,\mathrm{cfm}$ corresponden a $NC\,21$ y $0.078\,\mathrm{in.WC}$ ($19.4\,\mathrm{Pa}$). La presión y el NC unitarios de todos los puntos de diseño quedan acotados por estos datos.
 
 Para las 36 rejillas de retorno se selecciona \textbf{Price 80 de $610\times610\,\mathrm{mm}$ nominales, marco F}, sin filtro ni compuerta integrada. Su núcleo de $0.327\,\mathrm{m^2}$ da velocidades de $0.75$ a $1.19\,\mathrm{m/s}$ con los caudales de diseño de $246$ a $391\,\mathrm{L/s}$. En ese intervalo, el catálogo indica menos de $3\,\mathrm{Pa}$ de presión estática negativa y un nivel inferior a NC 15 para una rejilla individual \cite{price_80_catalogo}. La compuerta de balance se sitúa en el ramal de ducto.
 
-Para las 14 tomas de extracción de laboratorio y las cuatro sanitarias se selecciona \textbf{Price 80 de $405\times305\,\mathrm{mm}$ nominales, marco F}. Su núcleo publicado de $0.119\,\mathrm{m^2}$ produce $1.53\,\mathrm{m/s}$ a $182\,\mathrm{L/s}$ y $1.32\,\mathrm{m/s}$ a $157.5\,\mathrm{L/s}$. Ambos puntos cumplen el límite de $2.0\,\mathrm{m/s}$ fijado para estas tomas. La pieza se instalará en posición alta, con caja de conexión accesible y sin filtro que invalide la tabla consultada.
+Para las 14 tomas de extracción de laboratorio y las cuatro sanitarias se selecciona \textbf{Price 80 de $405\times305\,\mathrm{mm}$ nominales, marco F}. Su núcleo publicado de $0.119\,\mathrm{m^2}$ produce $1.53\,\mathrm{m/s}$ a $182\,\mathrm{L/s}$ y $1.32\,\mathrm{m/s}$ a $157.5\,\mathrm{L/s}$. Ambos puntos cumplen el límite de $2.0\,\mathrm{m/s}$ fijado para estas tomas.
 
-El presupuesto de presión del cálculo de ductos reservó $70\,\mathrm{Pa}$ en suministro, $30\,\mathrm{Pa}$ en retorno y $50\,\mathrm{Pa}$ en extracción por camino crítico. Los datos del difusor SCD representan aproximadamente $15$--$19\,\mathrm{Pa}$ de presión total en los puntos tabulados próximos; el resto del presupuesto de suministro cubre conexión y caja terminal. Estas reservas no se suman por cada terminal en paralelo. El NC de catálogo corresponde a un dispositivo en condiciones de ensayo y \textbf{no prueba el NC del recinto con cuatro difusores, rejillas y ruido propagado por ductos}; se hará la suma acústica por bandas indicada en la Sección~\ref{sec:noise_criteria}.
+El presupuesto de presión del cálculo de ductos reservó $70\,\mathrm{Pa}$ en suministro, $30\,\mathrm{Pa}$ en retorno y $50\,\mathrm{Pa}$ en extracción por camino crítico. Los datos del difusor SCD representan aproximadamente $15$--$19\,\mathrm{Pa}$ de presión total en los puntos tabulados próximos; el resto del presupuesto de suministro cubre conexión y caja terminal. Estas reservas no se suman por cada terminal en paralelo.
 
 \section{Criterios y método de verificación acústica (Noise Criteria)}
 \label{sec:noise_criteria}
@@ -1421,24 +1479,12 @@ El ruido de fondo admisible se fija según el uso de los recintos. Para los labo
 \hline
 14 laboratorios docentes P2 & NC 35 & Equipos, terminales y extracción compatibles con la comunicación docente. \\
 \hline
-Cuatro salas de cómputo P1 y P2 & NC 30 & Prioridad a la inteligibilidad de la voz y a la baja emisión de los terminales. \\
-\hline
-Galerías abiertas y sanitarios sin acondicionamiento & -- & Se controlará la transmisión de los extractores a los recintos docentes; no se asigna un objetivo NC de sala acondicionada. \\
+4 salas de cómputo P1 y P2 & NC 30 & Prioridad a la inteligibilidad de la voz y a la baja emisión de los terminales. \\
 \hline
 \end{tabularx}
 \caption{Objetivos de ruido de fondo HVAC adoptados para los recintos del proyecto.}
 \label{tab:noise_criteria}
 \end{table}
-
-\subsection{Comprobación acústica de la red diseñada}
-
-El NC de un recinto se determina comparando su \textbf{nivel de presión sonora en bandas de octava} con las curvas NC; gobierna la banda que alcanza la curva más alta. Por ello, una velocidad de ducto o una presión del ventilador no equivalen por sí solas a un valor NC \cite{ashrae_noise_control}. Se consideran, como mínimo, las bandas centrales de 63, 125, 250, 500, 1000, 2000 y 4000\,Hz y las contribuciones de suministro, retorno, radiación por el conducto y transmisión desde las UTAs y extractores. El sonido de fuentes independientes se suma energéticamente por banda antes de compararlo con la curva objetivo.
-
-El dimensionamiento anterior limita las conexiones finales a $4.0\,\mathrm{m/s}$ y los conductos principales a $7.5\,\mathrm{m/s}$ como criterio inicial para evitar generación excesiva de ruido en ductos. Las UTAs se ubican en una plataforma exterior propuesta, con aislamiento de vibraciones; se ha reservado una pérdida de $60\,\mathrm{Pa}$ por silenciador en el presupuesto de cada circuito. La posición, longitud y atenuación del silenciador se definirán según el espectro del ventilador seleccionado y la pérdida admisible. En las derivaciones se prevén transiciones suaves y compuertas de balance accesibles, evitando estrangulamientos en los terminales. Para la extracción de laboratorios y sanitarios se verificará la transmisión hacia ventanas y tomas exteriores.
-
-Para cerrar la comprobación se requerirán las potencias sonoras por banda de octava de las UTAs, extractores, difusores y rejillas al caudal y presión seleccionados; la atenuación por conducto, accesorios y silenciadores; y la corrección de sala según volumen y absorción. Con esos datos se calculará el nivel por banda en el punto ocupado y se verificará $NC\leq35$ en laboratorios y $NC\leq30$ en salas de cómputo. La pérdida de presión del silenciador elegido sustituirá el presupuesto de $60\,\mathrm{Pa}$ en la selección del ventilador.
-
-El proyecto fija así objetivos NC y medidas de control compatibles con el trazado y las velocidades calculadas. No se declara cumplimiento acústico numérico mientras no existan espectros certificados de los equipos y terminales comerciales; el informe de cargas CHVAC y la herramienta DuctSizer no proporcionan esos espectros.
 
 \part{Solución diseñada}
 
@@ -1547,6 +1593,14 @@ Para la red se adopta \textbf{conducto rectangular de chapa de acero galvanizado
 
 Se selecciona aislamiento elastomérico de celda cerrada \textbf{AF/ArmaFlex} o equivalente, de $25\,\mathrm{mm}$ en conductos fríos interiores y dos capas de $25\,\mathrm{mm}$ en los tramos fríos exteriores, con juntas y pasos sellados como barrera de vapor. La ficha declara conductividad del orden de $0.036\,\mathrm{W/(m\,K)}$ y exige protección para exposición UV \cite{armaflex_ficha}. En cubierta se añadirá revestimiento metálico impermeable y protección mecánica. El espesor interior ofrece una resistencia plana aproximada $R=0.025/0.036=0.69\,\mathrm{m^2K/W}$; el detalle ejecutado debe evitar puentes térmicos en colgantes, bridas y compuertas frente al punto de rocío exterior de $31.8\,^\circ\mathrm{C}$ calculado en la caracterización climática. Ningún conducto de $800\,\mathrm{mm}$ se alojará en el plenum de P1.
 
+\section{Comprobación acústica de la red diseñada}
+
+El NC de un recinto se determina comparando su \textbf{nivel de presión sonora en bandas de octava} con las curvas NC; gobierna la banda que alcanza la curva más alta. Por ello, una velocidad de ducto o una presión del ventilador no equivalen por sí solas a un valor NC \cite{ashrae_noise_control}. Se consideran, como mínimo, las bandas centrales de 63, 125, 250, 500, 1000, 2000 y 4000\,Hz y las contribuciones de suministro, retorno, radiación por el conducto y transmisión desde las UTAs y extractores. 
+
+El dimensionamiento anterior limita las conexiones finales a $4.0\,\mathrm{m/s}$ y los conductos principales a $7.5\,\mathrm{m/s}$ como criterio inicial para evitar generación excesiva de ruido en ductos. Las UTAs se ubican en una plataforma exterior propuesta, con aislamiento de vibraciones; se ha reservado una pérdida de $60\,\mathrm{Pa}$ por silenciador en el presupuesto de cada circuito. 
+
+Para cerrar la comprobación se requerirán las potencias sonoras por banda de octava de las UTAs, extractores, difusores y rejillas al caudal y presión seleccionados; la atenuación por conducto, accesorios y silenciadores; y la corrección de sala según volumen y absorción. Con esos datos se calculará el nivel por banda en el punto ocupado y se verificará $NC\leq35$ en laboratorios y $NC\leq30$ en salas de cómputo. La pérdida de presión del silenciador elegido sustituirá el presupuesto de $60\,\mathrm{Pa}$ en la selección del ventilador.
+
 \section{Sistema de control de ventilación y aire acondicionado}
 \label{sec:control_hvac}
 
@@ -1589,21 +1643,36 @@ Las protecciones automáticas incluyen alarma por falta de flujo de agua, fallo 
 
 En la recepción se medirán y registrarán los caudales de cada UTA, aire exterior, alivio, 14 extracciones de laboratorio y cuatro terminales sanitarios, junto con temperaturas, humedad y presión diferencial de filtros. Se probarán arranque, parada, extensión de horario, fallo de extractor, fallo de flujo de agua y alarma de incendio. El supervisor conservará tendencias de caudal, temperatura, humedad, posición de válvulas, velocidad de ventiladores y estados de alarma para comprobar que la operación reproduce los balances calculados.
 
-\clearpage
 \bibliography{bibliografia}
 \bibliographystyle{IEEEtran}
 
+
+
+\begin{landscape}
 \appendix
 \part{Anexos}
+
 \section{Reporte 1: cálculo inicial sin sombreado exterior}
 \label{anexo:reporte1_chvac}
-Se reproduce la primera corrida de CHVAC como antecedente de comparación. Las hojas conservan los encabezados originales del software.
-\includepdf[pages=-,pagecommand={\thispagestyle{plain}},width=\textwidth,height=0.93\textheight,keepaspectratio]{datos/chvac_reporte_1.pdf}
 
-\section{Reporte 2: cálculo final adoptado con Shading}
+Se reproduce la primera corrida de CHVAC como antecedente de comparación. Las hojas conservan los encabezados originales del software.
+
+\vspace{0.3cm}
+
+\incluirreporte{datos/chvac_reporte_1.pdf}
+
+\clearpage
+
+\section{Reporte 2: cálculo final adoptado con sombreado exterior}
 \label{anexo:reporte2_chvac}
-Se reproduce la corrida adoptada para el cierre del cálculo de cargas, con los dispositivos de sombreado asignados y la zona 16 identificada como P2-L14. Las hojas conservan los encabezados originales del software.
-\includepdf[pages=-,pagecommand={\thispagestyle{plain}},width=\textwidth,height=0.93\textheight,keepaspectratio]{datos/chvac_reporte_2.pdf}
+
+Se reproduce la corrida adoptada para el cierre del cálculo de cargas térmicas, con los dispositivos de sombreado exterior asignados y la zona 16 identificada como P2-L14. Las hojas conservan los encabezados originales del software.
+
+\vspace{0.3cm}
+
+\incluirreporte{datos/chvac_reporte_2.pdf}
+
+\end{landscape}
 
 
 \end{document}
