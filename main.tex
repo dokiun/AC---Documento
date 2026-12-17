@@ -125,29 +125,55 @@
 % Línea inferior activada
 \renewcommand{\footrulewidth}{0.4pt}
 
+% Portada con título y autores
+\title{
+    \begin{center}
+        \textbf{Universidad Nacional de Colombia}  \\
+        Facultad de Ingeniería  \\
+        Departamento de Ingeniería Mecánica y Mecatrónica  \\
+        \begin{center}
+            \includegraphics[width=0.4\textwidth]{img/UN.png}
+        \end{center}
+        % TÍTULO DEL DOCUMENTO <---------------
+        \vspace{0.5cm}
+        \textbf{\documenttitle}  \\
+        % INTEGRANTES DEL EQUIPO <---------------
+        \vspace{1cm}
+        Presentado por:  \\
+        \large{Julián Mateo Vargas Riveros, \textit{jvargasri@unal.edu.co}} \\ [-0.1cm]
+        \large{Juan Pablo Chacón León, \textit{juchaconl@unal.edu.co}} \\ [-0.1cm]
+        \large{Samuel Valderrama Gómez, \textit{savalderramag@unal.edu.co}} \\ [-0.1cm]
+        \large{Alejandro vargas Rojas, \textit{alevargasro@unal.edu.co}} \\ [0.1cm]
+        % NOMBRE DEL PROFESOR <---------------
+        \vspace{1cm}
+        Presentado a: \\
+        Juan Gustavo Mahecha Bautista
+        \vspace{1cm}
+    \end{center}
+}
+\author{}
+\date{\DTMtoday}
+
+
 % Título
 \begin{document}
-\noindent
-\begin{minipage}[c]{0.25\textwidth}
-    \centering
-    \includegraphics[width=\linewidth]{img/UN.png}
-\end{minipage}\hfill
-\begin{minipage}[c]{0.70\textwidth}
-    \textbf{\LARGE{\documenttitle}} \\[0.1cm]
-    \hrule
-    \vspace{0.1cm}
-    \textbf{\materia} \\[0.3cm]
-    \large{Julián Mateo Vargas Riveros, \textit{jvargasri@unal.edu.co}} \\ [0.3cm]
-    $\boxed{\text{\DTMtoday}}$ % Fecha
-\end{minipage}
+% Desactiva la numeración
+\pagenumbering{gobble} 
+% Portada
+\maketitle
+\newpage
 
-
-% Portada con título y autores
-
-
-% Contenido del documento:
-
+% Tabla de contenido
 \tableofcontents
+\newpage
+
+% Inicio de numeración
+\pagenumbering{arabic} 
+\setcounter{page}{1}   
+
+
+
+
 \clearpage
 \part{Bases de diseño (BOD)}
 
@@ -1597,7 +1623,7 @@ B1 atiende P1-C1 y B2 atiende P1-C2, cada una con conductos separados de suminis
 
 Los sanitarios S1 y S2 tienen extracción independiente EX-S1 y EX-S2, de $315\,\mathrm{L/s}$ por batería. El aire de reposición procede de la circulación abierta; no se conecta retorno sanitario a ninguna UTA. 
 
-\subsection{Trazado}
+\paragraph{Trazado}
 
 Este apartado fija la implantación y la topología de las redes. Las secciones, accesorios y pérdidas de presión figuran en la Sección~\ref{sec:dimensionamiento_ductos}; los terminales se desarrollan en la Sección~\ref{sec:rejillas_difusores}. 
 
@@ -1784,7 +1810,7 @@ El diseño limita las conexiones finales a $4.0\,\mathrm{m/s}$ y los troncales a
 \label{fig:arquitectura_control_hvac}
 \end{figure}
 
-\subsection{Secuencia de operación}
+\paragraph{Secuencia de operación}
 
 La Figura~\ref{fig:secuencia_operacion} resume el arranque, la
 regulación y la parada del sistema. El horario inicial comprende
@@ -1991,6 +2017,7 @@ falta de flujo de agua y señal de incendio. Conservar tendencias
 de caudales, temperaturas, humedad, válvulas, velocidades
 de ventiladores y alarmas.
 
+
 \bibliography{bibliografia}
 \bibliographystyle{IEEEtran}
 
@@ -2000,6 +2027,9 @@ de ventiladores y alarmas.
 \appendix
 \part{Anexos}
 \thispagestyle{fancy}
+
+\section{Cumplimiento RETSIT}
+\incluirreporte{datos/RETSIT.pdf}
 
 \section{Reporte 1: cálculo inicial sin sombreado exterior}
 \label{anexo:reporte1_chvac}
