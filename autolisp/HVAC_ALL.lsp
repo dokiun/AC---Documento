@@ -508,28 +508,6 @@
       (prompt "\nHVACDIFF: simbolos y caudales de difusores/rejillas procesados."))
     (prompt "\nHVACDIFF: ejecute HVACCAL primero."))
   (princ))
-(defun c:HVACFIXP1 (/ ss i e key removed)
-  ;; Move only the generated room branches and terminals of P1-C1/C2.
-  ;; Calculated approach ducts, P2 and roof entities remain untouched.
-  (if (hv:ready)
-    (progn
-      (setq ss (ssget "_X" '((8 . "HVAC_*") (410 . "Model"))) i 0 removed 0)
-      (if ss (while (< i (sslength ss))
-        (setq e (ssname ss i) key (hv:xkey e))
-        (if (or (wcmatch key "DUCT|*|ROOM-P1-C*")
-                (wcmatch key "FILL|DUCT|*|ROOM-P1-C*")
-                (wcmatch key "TERMINAL|D|P1-C*,TERMINAL|R|P1-C*")
-                (wcmatch key "TERMINALNO|D|P1-C*,TERMINALNO|R|P1-C*")
-                (wcmatch key "BLADE|TERMINAL|D|P1-C*,BLADE|TERMINAL|R|P1-C*"))
-          (progn (entdel e) (setq removed (1+ removed))))
-        (setq i (1+ i))))
-      (hv:room-terminals "P1-C1" "P1" 19.84 8.5 nil)
-      (hv:room-terminals "P1-C2" "P1" 55.84 8.5 nil)
-      (c:HVACSTYLE)
-      (prompt (strcat "\nHVACFIXP1: " (itoa removed)
-                      " entidades de terminales/ramales P1 sustituidas.")))
-    (prompt "\nHVACFIXP1: abra la copia de trabajo primero."))
-  (princ))
 (prompt "\nHVACDIFF cargado.") (princ)
 
 ;;; Plan legends and basic design notes. No compliance certification is implied.

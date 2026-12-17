@@ -5,15 +5,15 @@
 - `HVAC_ALL.lsp`: carga única por `APPLOAD`. Incluye todas las rutinas.
 - `HVACSCAN.lsp`: inventario geométrico del DWG, sin modificarlo.
 - `HVAC_CORE.lsp`, `HVAC_DATA.lsp` y los archivos por disciplina: fuentes de `HVAC_ALL.lsp`.
-- `trabajo/LABS_LA_PAZ_HVAC_TRABAJO_V10.dwg`: copia de trabajo actualizada. El DWG arquitectónico original no se modifica.
+- `trabajo/LABS_LA_PAZ_HVAC_TRABAJO_V12.dwg`: copia de trabajo actualizada. El DWG arquitectónico original no se modifica.
 
 ## Uso
 
-1. Abrir `trabajo/LABS_LA_PAZ_HVAC_TRABAJO_V10.dwg` en AutoCAD MEP 2024.
+1. Abrir `trabajo/LABS_LA_PAZ_HVAC_TRABAJO_V12.dwg` en AutoCAD MEP 2024.
 2. `APPLOAD` → `HVAC_ALL.lsp`.
 3. Ejecutar `HVACALL`. La rutina coteja dos referencias del DWG arquitectónico, alinea P1/P2 y aplica el acabado gráfico. Si el dibujo cambió y no coinciden, ejecutar `HVACCAL` y marcar tres puntos conocidos por planta.
 4. Ejecutar `HVACAUDIT`. Cantidades esperadas: 72 difusores, 36 rejillas de retorno, 18 rejillas de extracción, 8 equipos y 6 rutas principales de agua helada.
-5. Las presentaciones `HVAC_P1`, `HVAC_P2` y `HVAC_CUBIERTA` ya están creadas en A3 horizontal y llevan cajetín de la Universidad Nacional de Colombia en la esquina inferior derecha. Las vistas vigentes son `HVAC_P1_V10`, `HVAC_P2_V10` y `HVAC_CUBIERTA_V10` (PDF y PNG) en `vistas/`.
+5. Las presentaciones `HVAC_P1`, `HVAC_P2` y `HVAC_CUBIERTA` ya están creadas en A3 horizontal y llevan cajetín de la Universidad Nacional de Colombia en la esquina inferior derecha. La vista corregida de P1 es `HVAC_P1_V12` (PDF y PNG) en `vistas/`. Las vistas P2 y cubierta conservan sus salidas `V10`; el DWG V12 mantiene esas presentaciones.
 6. Revisar las capas `HVAC_*`, interferencias, alturas y espacio de mantenimiento; guardar la copia con otro nombre.
 
 Se pueden ejecutar por separado `HVACDUCT`, `HVACPIPE`, `HVACEQUIP`, `HVACACCESS`, `HVACDIFF`, `HVACANNO`, `HVACPLANS` y `HVACROOF`. Las entidades llevan datos extendidos `HVACGEN` y cada rutina evita duplicar sus propias entidades al repetirse.
@@ -38,4 +38,9 @@ Los planos identifican redes, equipos, caudales y tamaños para las memorias de 
 
 
 
+
+
+## Corrección P1
+
+Los contornos P1-C1 y P1-C2 del DWG ocupan la franja local Y=5 a 12 m. Los difusores de UTA-02 están ahora en Y=6,5 y 10,5 m y las rejillas de retorno en Y=10,8 m, dentro de ambos recintos. Los conductos de llegada desde B1/B2 se mantienen.
 
