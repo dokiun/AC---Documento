@@ -1,0 +1,25 @@
+DWG=LABS_LA_PAZ_HVAC_TRABAJO.dwg
+DWGPREFIX=C:\Users\Mateo\Documents\Codex\2026-12-09\pued\autolisp\
+INSUNITS=4
+MEASUREMENT=1
+LUNITS=2
+Coordinates and areas use raw DWG units (du).
+INSUNITS is recorded but never used for automatic scaling.
+expanded_entities=18238
+nested_entities=16396
+block_references=1285
+closed_polylines=4536
+skipped_block_expansions=252
+type.ARC=606
+type.ATTDEF=62
+type.CIRCLE=473
+type.DIMENSION=3
+type.ELLIPSE=144
+type.HATCH=1187
+type.INSERT=1285
+type.LINE=6473
+type.LWPOLYLINE=7179
+type.MTEXT=82
+type.SPLINE=688
+type.TEXT=2
+type.XLINE=54

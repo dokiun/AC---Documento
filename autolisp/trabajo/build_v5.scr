@@ -1,0 +1,74 @@
+FILEDIA
+0
+(load "C:/Users/Mateo/Documents/GitHub/AC---Documento/autolisp/HVAC_ALL.lsp")
+HVACALL
+HVACSHEETS
+HVACAUDIT
+(setvar "CTAB" "HVAC_P1")
+_.-PAGESETUP
+DWG To PDF.pc3
+ISO A3 (420.00 x 297.00 MM)
+_Millimeters
+_Landscape
+_No
+_Layout
+
+
+_No
+.
+_Yes
+_No
+
+
+(setvar "CTAB" "HVAC_P2")
+_.-PAGESETUP
+DWG To PDF.pc3
+ISO A3 (420.00 x 297.00 MM)
+_Millimeters
+_Landscape
+_No
+_Layout
+
+
+_No
+.
+_Yes
+_No
+
+
+(setvar "CTAB" "HVAC_CUBIERTA")
+_.-PAGESETUP
+DWG To PDF.pc3
+ISO A3 (420.00 x 297.00 MM)
+_Millimeters
+_Landscape
+_No
+_Layout
+
+
+_No
+.
+_Yes
+_No
+
+
+_.QSAVE
+(setvar "CTAB" "HVAC_P1")
+_-EXPORT
+_PDF
+_Current
+_No
+C:/Users/Mateo/Documents/GitHub/AC---Documento/autolisp/vistas/HVAC_P1_V5.pdf
+(setvar "CTAB" "HVAC_P2")
+_-EXPORT
+_PDF
+_Current
+_No
+C:/Users/Mateo/Documents/GitHub/AC---Documento/autolisp/vistas/HVAC_P2_V5.pdf
+(setvar "CTAB" "HVAC_CUBIERTA")
+_-EXPORT
+_PDF
+_Current
+_No
+C:/Users/Mateo/Documents/GitHub/AC---Documento/autolisp/vistas/HVAC_CUBIERTA_V5.pdf
+_.QUIT

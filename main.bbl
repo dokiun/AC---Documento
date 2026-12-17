@@ -152,9 +152,17 @@
   \url{https://bdd.pseau.org/outils/ouvrages/oms_oms_oms_oms_modern_energy_services_for_health_facilities_in_resource_constrained_settings_2014.pdf}
 \BIBentrySTDinterwordspacing
 
+\bibitem{ashrae_621_adenda_w}
+\BIBentryALTinterwordspacing
+{ASHRAE}, ``Addendum w to ansi/ashrae standard 62.1-2022: Minimum ventilation
+  rates in breathing zone,'' 2025, tabla 6-1: laboratorios universitarios y
+  salas de computo. Consulta: 14 de diciembre de 2026. [Online]. Available:
+  \url{https://www.ashrae.org/file%20library/technical%20resources/standards%20and%20guidelines/standards%20addenda/62_1_2022_w_20250930.pdf}
+\BIBentrySTDinterwordspacing
+
 \bibitem{ashrae_duct_design_2017}
 \BIBentryALTinterwordspacing
-{ASHRAE}, ``2017 ashrae handbook---fundamentals, si: Chapter 21, duct design,''
+------, ``2017 ashrae handbook---fundamentals, si: Chapter 21, duct design,''
   2017, consulta: 12 de diciembre de 2026. Fundamentos de fricción y pérdidas
   dinámicas de redes de aire. [Online]. Available:
   \url{https://handbook.ashrae.org/Handbooks/F17/SI/f17_ch21/f17_ch21_si.aspx}
@@ -227,14 +235,6 @@
   \url{https://www.lindab.com/Catalog/ventilation-systems/air-distribution/rectangular-air-duct-system/}
 \BIBentrySTDinterwordspacing
 
-\bibitem{smacna_ductos}
-\BIBentryALTinterwordspacing
-{SMACNA}, ``Hvac duct construction standards: Metal and flexible, 4th
-  edition,'' referencia de fabricación de conductos metálicos, refuerzos,
-  uniones y soportes. Consulta: 12 de diciembre de 2026. [Online]. Available:
-  \url{https://www.smacna.org/technical-standards}
-\BIBentrySTDinterwordspacing
-
 \bibitem{armaflex_ficha}
 \BIBentryALTinterwordspacing
 {Armacell}, ``Af/armaflex: Technical specifications,'' conductividad térmica,
@@ -259,32 +259,6 @@
   control de ruido HVAC. Consulta: 12 de diciembre de 2026. [Online].
   Available:
   \url{https://handbook.ashrae.org/Handbooks/A23/IP/A23_Ch49/a23_ch49_ip.aspx}
-\BIBentrySTDinterwordspacing
-
-\bibitem{ashrae_g36_control}
-\BIBentryALTinterwordspacing
-------, ``Guideline 36-2024: High-performance sequences of operation for hvac
-  systems,'' 2024, alcance de secuencias de operación, pruebas funcionales y
-  diagnóstico. Consulta: 12 de diciembre de 2026. [Online]. Available:
-  \url{https://resourcecenter.ashrae.org/technical-resources/standards-and-guidelines/titles-purposes-and-scopes}
-\BIBentrySTDinterwordspacing
-
-\bibitem{ashrae_control_2023}
-\BIBentryALTinterwordspacing
-------, ``2023 ashrae handbook---hvac applications: Chapter 48, design and
-  application of controls,'' 2023, control del caudal mínimo de aire exterior
-  mediante medición directa y limitaciones de la posición fija de compuerta.
-  Consulta: 12 de diciembre de 2026. [Online]. Available:
-  \url{https://handbook.ashrae.org/handbooks/A23/IP/A23_Ch48/a23_ch48_ip.aspx}
-\BIBentrySTDinterwordspacing
-
-\bibitem{ashrae_ventilacion_2025}
-\BIBentryALTinterwordspacing
-------, ``2025 ashrae handbook---fundamentals, si: Chapter 16, ventilation and
-  infiltration,'' 2025, mantenimiento de caudales de ventilación exterior bajo
-  las condiciones de carga del sistema. Consulta: 12 de diciembre de 2026.
-  [Online]. Available:
-  \url{https://handbook.ashrae.org/handbooks/F25/SI/F25_Ch16/F25_Ch16_si.aspx}
 \BIBentrySTDinterwordspacing
 
 \bibitem{ashrae_laboratorios_2023}

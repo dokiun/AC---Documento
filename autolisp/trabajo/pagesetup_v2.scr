@@ -1,0 +1,52 @@
+FILEDIA
+0
+(setvar "CTAB" "HVAC_P1")
+_.-PAGESETUP
+DWG To PDF.pc3
+ISO A3 (420.00 x 297.00 MM)
+_Millimeters
+_Landscape
+_No
+_Layout
+
+
+_No
+.
+_Yes
+_No
+
+
+(setvar "CTAB" "HVAC_P2")
+_.-PAGESETUP
+DWG To PDF.pc3
+ISO A3 (420.00 x 297.00 MM)
+_Millimeters
+_Landscape
+_No
+_Layout
+
+
+_No
+.
+_Yes
+_No
+
+
+(setvar "CTAB" "HVAC_CUBIERTA")
+_.-PAGESETUP
+DWG To PDF.pc3
+ISO A3 (420.00 x 297.00 MM)
+_Millimeters
+_Landscape
+_No
+_Layout
+
+
+_No
+.
+_Yes
+_No
+
+
+_.QSAVE
+_.QUIT

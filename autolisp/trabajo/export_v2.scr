@@ -1,0 +1,21 @@
+FILEDIA
+0
+(setvar "CTAB" "HVAC_P1")
+_-EXPORT
+_PDF
+_Current
+_No
+C:/Users/Mateo/Documents/GitHub/AC---Documento/autolisp/vistas/HVAC_P1_V2.pdf
+(setvar "CTAB" "HVAC_P2")
+_-EXPORT
+_PDF
+_Current
+_No
+C:/Users/Mateo/Documents/GitHub/AC---Documento/autolisp/vistas/HVAC_P2_V2.pdf
+(setvar "CTAB" "HVAC_CUBIERTA")
+_-EXPORT
+_PDF
+_Current
+_No
+C:/Users/Mateo/Documents/GitHub/AC---Documento/autolisp/vistas/HVAC_CUBIERTA_V2.pdf
+_.QUIT

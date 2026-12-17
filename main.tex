@@ -185,13 +185,13 @@ Para la estimación de las cargas térmicas del Módulo 1, se toman como referen
     \label{fig:cartas_climatologicas}
 \end{figure}
 
-A partir de una temperatura de bulbo seco de $39.12\,^\circ\mathrm{C}$ y una humedad relativa del $67\,\%$, a una presión de $101.325\,\mathrm{kPa}$, (obetnidas de la figura \ref{fig:cartas_climatologicas}) se obtuvieron las propiedades psicrométricas presentadas en la Tabla~\ref{tab:propiedades_exteriores}.
+A partir de $39.12\,^\circ\mathrm{C}$ y $67\,\%$ de humedad relativa, a una presión de referencia de $101.325\,\mathrm{kPa}$, se obtuvieron las propiedades psicrométricas de la Tabla~\ref{tab:propiedades_exteriores}. El primer valor es el promedio de los doce máximos mensuales de la fila TMAX de la Figura~\ref{fig:cartas_climatologicas}. El segundo es el promedio de la fila HUMEDAD. Estos promedios describen el clima regional y no representan necesariamente una hora simultánea de operación.
 
-El estado adoptado corresponde a aire caliente con un contenido de humedad de aproximadamente $30.4\,\mathrm{g}$ de vapor de agua por kilogramo de aire seco. Estas condiciones implican que el tratamiento del aire exterior puede requerir tanto enfriamiento sensible como deshumidificación, dependiendo de las condiciones de suministro que se establezcan.
+El estado calculado corresponde a aire caliente con un contenido de humedad de aproximadamente $30.4\,\mathrm{g}$ de vapor de agua por kilogramo de aire seco. Estas condiciones implican que el tratamiento del aire exterior puede requerir tanto enfriamiento sensible como deshumidificación, dependiendo de las condiciones de suministro que se establezcan.
 
 El punto de rocío de $31.8\,^\circ\mathrm{C}$ indica que puede producirse condensación sobre superficies cuya temperatura sea inferior a este valor y que estén en contacto con dicho aire. Por tanto, este parámetro resulta relevante para evaluar el aislamiento térmico y la barrera de vapor de ductos y tuberías frías.
 
-La temperatura de bulbo seco y la humedad relativa empleadas proceden de promedios independientes de la información climatológica de referencia de la figura \ref{fig:cartas_climatologicas}.
+La Tabla~\ref{tab:propiedades_exteriores} caracteriza el estado cálido y húmedo formado con esos dos promedios. La corrida de cargas en CHVAC emplea la pareja exterior definida en la Sección~\ref{sec:chvac_indoor_outdoor}.
 
 \begin{figure}[H]
     \centering
@@ -229,7 +229,7 @@ La temperatura de bulbo seco y la humedad relativa empleadas proceden de promedi
             Volumen específico & $0.92790\,\mathrm{m^3/kg_{aire\,seco}}$ \\
             \hline
         \end{tabularx}
-        \captionof{table}{Propiedades del estado exterior adoptado, calculadas mediante Psychrometric Analyzer.}
+        \captionof{table}{Propiedades del estado construido con promedios climatológicos, calculadas mediante Psychrometric Analyzer.}
         \label{tab:propiedades_exteriores}
     \end{minipage}
 \end{figure}
@@ -439,7 +439,7 @@ La Figura~\ref{fig:p1_areas} relaciona los identificadores del informe con la ge
 
 \subsection{Planta P2}
 
-Los contornos originales de P2 agrupan varios recintos y parte de sus núcleos de apoyo. Se muestran en la Figura~\ref{fig:p2_areas} para distinguirlos de los módulos individuales utilizados en el levantamiento interior.
+Los contornos originales de P2 agrupan varios recintos y parte de sus núcleos de apoyo. 
 
 La planta permite delimitar dieciséis módulos principales: catorce con mesones de laboratorio y dos con puestos de cómputo. Cada módulo mide $7.44\times10.70\,\mathrm{m}$ según los límites geométricos indicados, por lo que su superficie es $A_{\mathrm{mod}}=7.44(10.70)=79.608\,\mathrm{m^2}\simeq79.61\,\mathrm{m^2}$. La Figura~\ref{fig:p2_modulos} muestra la identificación individual.
 
@@ -574,7 +574,11 @@ Los perfiles 1, 2 y 3 determinan la variación horaria de personas, luminarias y
 \subsection{Configuración de condiciones de diseño en CHVAC}
 \label{sec:chvac_indoor_outdoor}
 
-La Figura~\ref{fig:chvac_indoor_outdoor} registra la configuración de la ventana \textit{Indoor/Outdoor Design Conditions} en unidades SI. La condición interior de $24\,^\circ\mathrm{C}$ y $50\,\%$ de humedad relativa corresponde al punto de diseño evaluado mediante PMV en la sección~\ref{sec:confort_pmv}. La captura muestra marzo como mes de cálculo por ser el mas caluroso y temperaturas exteriores de bulbo seco y húmedo de $36$ y $25\,^\circ\mathrm{C}$, respectivamente.
+La Figura~\ref{fig:chvac_indoor_outdoor} registra la configuración de \textit{Indoor/Outdoor Design Conditions} en unidades SI. La condición interior de $24\,^\circ\mathrm{C}$ y $50\,\%$ de humedad relativa corresponde al punto evaluado mediante PMV en la Sección~\ref{sec:confort_pmv}.
+
+La corrida de refrigeración se fija en marzo. La carta de la Figura~\ref{fig:cartas_climatologicas} indica $35.8\,^\circ\mathrm{C}$ para el máximo medio mensual (TM-MÁX), redondeado a $36\,^\circ\mathrm{C}$ de bulbo seco en CHVAC. La misma carta indica para marzo una temperatura media de $30.0\,^\circ\mathrm{C}$ y una humedad relativa media de $59\,\%$. Su combinación psicrométrica da un bulbo húmedo aproximado de $24\,^\circ\mathrm{C}$. Se adopta $25\,^\circ\mathrm{C}$ de bulbo húmedo para la corrida de diseño. La carta no publica bulbo húmedo horario coincidente con el máximo seco, por lo que este valor es una entrada calculada y redondeada del proyecto.
+
+La pareja $36/25\,^\circ\mathrm{C}$ determina las cargas y la selección de equipos de este informe. Los $39.12\,^\circ\mathrm{C}$ y $67\,\%$ se mantienen como caracterización regional y evaluación psicrométrica independiente. No se atribuye coincidencia horaria a esos dos promedios.
 
 \begin{figure}[H]
     \centering
@@ -911,6 +915,17 @@ Cada laboratorio, total coincidente en horas activas & 3980.40 & Combinado \\
 Se conserva en cero la entrada general \textit{Equipment Watts per Square Meter}; las cargas anteriores se introducirán por zona, representando separadamente sus perfiles.
 
 Para esta base se tratan las potencias indicadas como ganancias sensibles liberadas al recinto. 
+
+\subsection{Caudales de ventilación y extracción}
+\label{sec:caudales_ventilacion}
+
+Para el aire exterior se aplica el método por ocupación y área de ASHRAE 62.1: $V_{bz}=R_pP_z+R_aA_z$. La tabla de la norma asigna a laboratorios universitarios $R_p=5\,\mathrm{L/(s\,persona)}$ y $R_a=0.9\,\mathrm{L/(s\,m^2)}$. Para aulas de cómputo asigna $R_p=5\,\mathrm{L/(s\,persona)}$ y $R_a=0.6\,\mathrm{L/(s\,m^2)}$ \cite{ashrae_621_adenda_w}. Se utiliza el aforo de proyecto y el área interior de cada zona.
+
+En cada laboratorio de P2, $V_{bz}=5(22)+0.9(79.608)=181.65\,\mathrm{L/s}$. Se ingresan $182\,\mathrm{L/s}$ de ventilación exterior por zona en CHVAC. En cada aula de cómputo de P2, $V_{bz}=5(25)+0.6(79.608)=172.76\,\mathrm{L/s}$, redondeados a $173\,\mathrm{L/s}$. En cada aula de P1, con $82.44\,\mathrm{m^2}$, resultan $174.46\,\mathrm{L/s}$, redondeados hacia arriba a $175\,\mathrm{L/s}$. Así se obtienen $14(182)=2548\,\mathrm{L/s}$ para UTA-01 y $2(173)+2(175)=696\,\mathrm{L/s}$ para UTA-02. Son los caudales de toma exterior introducidos en CHVAC. El ajuste de ventilación para un sistema multizona requiere comprobar la eficiencia de distribución de ASHRAE 62.1 antes de fijar el caudal de compra de cada UTA.
+
+Se fija una extracción general de $182\,\mathrm{L/s}$ en cada laboratorio, igual al aire exterior aportado a la zona. EX-LN reúne seis recintos y conduce $1092\,\mathrm{L/s}$. EX-LS reúne ocho y conduce $1456\,\mathrm{L/s}$. El aire restante del suministro vuelve por el retorno de UTA-01. Esta extracción corresponde al uso docente sin campanas ni emisiones de proceso definidas en el proyecto. Una práctica con contaminantes específicos requiere extracción localizada propia.
+
+Cada batería sanitaria de P1 ocupa $42\,\mathrm{m^2}$ y se calcula con $2.50\,\mathrm{m}$ de altura, para $105\,\mathrm{m^3}$. Como criterio de proyecto se toman diez renovaciones de extracción por hora, equivalentes a $292\,\mathrm{L/s}$. Se seleccionan $315\,\mathrm{L/s}$ por batería, que proporcionan $10.8\,\mathrm{h^{-1}}$. Dos rejillas conducen $157.5\,\mathrm{L/s}$ cada una. Este caudal se asigna a EX-S1 y EX-S2, con reposición desde la circulación abierta y sin retorno sanitario a las UTAs.
 
 \subsection{Zones: configuración de recintos}
 \label{sec:zones}
@@ -1463,6 +1478,8 @@ El inventario resultante es de 72 difusores de suministro, 36 rejillas de retorn
 
 Se selecciona el difusor comercial \textbf{Price SCD de módulo $600\times600\,\mathrm{mm}$ y cuello de 10 pulgadas}, con descarga horizontal de cuatro vías; el catálogo agrupa esta cara con la versión de $24\times24$ pulgadas \cite{price_scd_catalogo}. Los $167$--$176.5\,\mathrm{L/s}$ de P2 equivalen a aproximadamente $354$--$374\,\mathrm{cfm}$ por difusor; los $195.3\,\mathrm{L/s}$ de P1 equivalen a $414\,\mathrm{cfm}$. En la tabla vigente de esta configuración, $382\,\mathrm{cfm}$ corresponden a $NC\,17$ y $0.060\,\mathrm{in.WC}$ ($14.9\,\mathrm{Pa}$) de presión total, mientras que $436\,\mathrm{cfm}$ corresponden a $NC\,21$ y $0.078\,\mathrm{in.WC}$ ($19.4\,\mathrm{Pa}$). La presión y el NC unitarios de todos los puntos de diseño quedan acotados por estos datos.
 
+Para esa misma cara y cuello, el catálogo publica un alcance horizontal de $3$--$5$--$9\,\mathrm{ft}$ a $327\,\mathrm{cfm}$, $4$--$6$--$10\,\mathrm{ft}$ a $382\,\mathrm{cfm}$ y $4$--$6$--$11\,\mathrm{ft}$ a $436\,\mathrm{cfm}$ \cite{price_scd_catalogo}. Las tres cifras corresponden a velocidades terminales de 150, 100 y $50\,\mathrm{ft/min}$, respectivamente. Los caudales de proyecto quedan entre los puntos tabulados de 327 y $436\,\mathrm{cfm}$: el alcance a $100\,\mathrm{ft/min}$ es de $1.52$ a $1.83\,\mathrm{m}$ por dirección, y el de $50\,\mathrm{ft/min}$ es de $2.74$ a $3.35\,\mathrm{m}$. El fabricante declara estos alcances para descarga horizontal isotérmica con difusor montado en cielo raso. La retícula propuesta deja $1.86\,\mathrm{m}$ desde cada difusor hasta el muro lateral más próximo.
+
 Para las 36 rejillas de retorno se selecciona \textbf{Price 80 de $610\times610\,\mathrm{mm}$ nominales, marco F}, sin filtro ni compuerta integrada. Su núcleo de $0.327\,\mathrm{m^2}$ da velocidades de $0.75$ a $1.19\,\mathrm{m/s}$ con los caudales de diseño de $246$ a $391\,\mathrm{L/s}$. En ese intervalo, el catálogo indica menos de $3\,\mathrm{Pa}$ de presión estática negativa y un nivel inferior a NC 15 para una rejilla individual \cite{price_80_catalogo}. La compuerta de balance se sitúa en el ramal de ducto.
 
 Para las 14 tomas de extracción de laboratorio y las cuatro sanitarias se selecciona \textbf{Price 80 de $405\times305\,\mathrm{mm}$ nominales, marco F}. Su núcleo publicado de $0.119\,\mathrm{m^2}$ produce $1.53\,\mathrm{m/s}$ a $182\,\mathrm{L/s}$ y $1.32\,\mathrm{m/s}$ a $157.5\,\mathrm{L/s}$. Ambos puntos cumplen el límite de $2.0\,\mathrm{m/s}$ fijado para estas tomas.
@@ -1504,6 +1521,12 @@ Presión total presupuestada del circuito, Pa & 968.3 & 697.6 \\
 \end{table}
 
 Para alimentar las baterías se selecciona como referencia una \textbf{enfriadora de aire Carrier AquaSnap 30RB, tamaño 110}, con $372.8\,\mathrm{kW}$ nominales publicados en condiciones AHRI \cite{carrier_30rb}. La carga simultánea calculada de las dos UTAs es $295.62\,\mathrm{kW}$. Se fija agua fría de proyecto a $7/12\,^\circ\mathrm{C}$; con $c_p=4.18\,\mathrm{kJ/(kg\,K)}$, el caudal conjunto es aproximadamente $14.15\,\mathrm{L/s}$, distribuido en $10.99\,\mathrm{L/s}$ para UTA-01 y $3.16\,\mathrm{L/s}$ para UTA-02. El tamaño 110 se conservará si su selección corregida acredita al menos $295.62\,\mathrm{kW}$ a $36\,^\circ\mathrm{C}$, con el caudal y las temperaturas de agua definidos.
+
+\subsubsection{Circuito de agua fría}
+
+Se plantea un circuito cerrado de impulsión y retorno entre la 30RB y las dos baterías de las UTAs. El colector común se predimensiona en DN100 para $14.15\,\mathrm{L/s}$. Los ramales de UTA-01 y UTA-02 se predimensionan en DN100 y DN50 para $10.99$ y $3.16\,\mathrm{L/s}$. Con diámetros interiores de referencia de 100 y $50\,\mathrm{mm}$, las velocidades resultan $1.80$, $1.40$ y $1.61\,\mathrm{m/s}$, respectivamente. Cada ramal incorpora válvulas de aislamiento y balance, filtro, purga, drenaje y medición de temperatura. Las válvulas de tres vías de las baterías mantienen el retorno de agua al circuito cuando disminuye la demanda.
+
+Se preselecciona una bomba centrífuga en línea de caudal constante para $14.15\,\mathrm{L/s}$ y $150\,\mathrm{kPa}$ de presión diferencial, equivalentes a $15.3\,\mathrm{m}$ de columna de agua. El presupuesto hidráulico asigna $40\,\mathrm{kPa}$ al evaporador, $50\,\mathrm{kPa}$ a la batería del camino crítico, $30\,\mathrm{kPa}$ a tuberías y accesorios y $30\,\mathrm{kPa}$ a válvulas y filtro. Son reservas de predimensionamiento. La curva de bomba y las pérdidas reales se cerrarán con las fichas de la 30RB y de las baterías seleccionadas. El diseño detallado de tuberías, soportes y expansión hidráulica queda fuera del enfoque principal de esta memoria, centrada en cargas térmicas y distribución de aire.
 
 Para extracción general se selecciona la familia comercial de ventilador centrífugo de descarga vertical \textbf{Greenheck CUE}, apta para montaje en cubierta y con rango de caudal y presión que engloba los cuatro puntos de la Tabla~\ref{tab:extraccion_presiones} \cite{greenheck_cue}. El cuadro de compra exige una unidad EX-LN a $1092\,\mathrm{L/s}$ y $200\,\mathrm{Pa}$, una EX-LS a $1456\,\mathrm{L/s}$ y $200\,\mathrm{Pa}$, y dos unidades EX-S1/EX-S2 a $315\,\mathrm{L/s}$ y $100\,\mathrm{Pa}$ cada una.
 
@@ -1582,61 +1605,11 @@ Este apartado fija la implantación y la topología de las redes. Las secciones,
 \section{Criterios y comprobación acústica (Noise Criteria)}
 \label{sec:noise_criteria}
 
-\subsection{Objetivos por recinto}
+Se adopta \textbf{NC~35} para los laboratorios docentes y \textbf{NC~30} para las salas de cómputo. Los valores corresponden al ruido de fondo del sistema en el recinto ocupado, de acuerdo con el uso de cada espacio \cite{ashrae_educational_acoustics,ashrae_noise_control}.
 
-El ruido de fondo del sistema HVAC se limita a \textbf{NC~35} en los 14 laboratorios docentes de P2 y \textbf{NC~30} en las cuatro salas de cómputo, utilizadas como aulas. El primer objetivo toma el extremo inferior del intervalo NC/RC 35--50 indicado por ASHRAE para laboratorios de ciencias \cite{ashrae_educational_acoustics,ashrae_noise_control}. Los objetivos comprenden el ruido de suministro, retorno, extracción y equipos exteriores transmitido a los recintos; no incluyen la actividad docente ni los computadores.
+\textbf{No se pudo comprobar el cumplimiento de NC con la información disponible.} Las Carrier 39HQ y los Greenheck CUE están definidos por familia y punto de trabajo, sin una configuración fabricada ni espectros de potencia sonora por bandas de octava. Tampoco se dispone de la atenuación real de los silenciadores, conductos y recintos. La Carrier 30RB requiere su dato de emisión exterior para evaluar la transmisión desde cubierta. Los NC de catálogo de Price SCD y Price 80 corresponden a terminales individuales y no al ruido combinado de los cuatro difusores, dos retornos y demás fuentes de cada sala \cite{price_scd_catalogo,price_80_catalogo}.
 
-\begin{table}[H]
-\centering\small
-\begin{tabularx}{\linewidth}{|X|r|X|}
-\hline
-\rowcolor{black!10}\textbf{Espacios} & \textbf{Objetivo} & \textbf{Condición de aceptación} \\
-\hline
-14 laboratorios docentes P2 & NC 35 & Nivel combinado de cuatro difusores, dos rejillas de retorno, extracción y ruido propagado desde UTA-01 y cubierta. \\
-\hline
-4 salas de cómputo P1 y P2 & NC 30 & Nivel combinado de cuatro difusores, dos rejillas de retorno y ruido propagado desde UTA-02 y cubierta. \\
-\hline
-\end{tabularx}
-\caption{Objetivos de ruido de fondo HVAC para los recintos acondicionados.}
-\label{tab:noise_criteria}
-\end{table}
-
-\subsection{Fuentes acústicas de los equipos seleccionados}
-
-La selección comercial de la Sección~\ref{sec:seleccion_comercial} fija las familias de equipos, caudales y presiones de trabajo, pero no una curva sonora de una configuración fabricada. La Tabla~\ref{tab:acustica_equipos} separa los datos acústicos ya publicados de los que debe aportar cada hoja de selección. En particular, el NC de catálogo de un terminal es \emph{unitario} y no equivale al NC del aula con varios terminales funcionando a la vez.
-
-\begin{table}[H]
-\centering\scriptsize
-\begin{tabularx}{\linewidth}{|p{2.5cm}|X|X|}
-\hline
-\rowcolor{black!10}\textbf{Equipo y punto de diseño} & \textbf{Dato disponible} & \textbf{Dato exigido para verificar el recinto} \\
-\hline
-Carrier 39HQ, UTA-01: $9564\,\mathrm{L/s}$; UTA-02: $2898\,\mathrm{L/s}$ & Familias y presupuestos de presión de $968.3$ y $697.6\,\mathrm{Pa}$, respectivamente. & Potencia sonora por octava de cada ventilador en descarga, retorno y radiación de carcasa, a la velocidad y presión de la configuración elegida; atenuación real de sus secciones \cite{carrier_39hq}. \\
-\hline
-Carrier 30RB tamaño 110 & Enfriadora de condensación por aire ubicada en cubierta; no alimenta la red de ductos. & Potencia sonora exterior de la unidad y su configuración de ventiladores/compresores a la condición de diseño, para comprobar transmisión aérea y estructural hacia aulas y entorno \cite{carrier_30rb}. \\
-\hline
-Greenheck CUE: EX-LN, EX-LS, EX-S1 y EX-S2 & Cuatro extractores de descarga vertical; caudales y presiones de la Tabla~\ref{tab:extraccion_presiones}. & Espectro certificado por octavas de la variante seleccionada en cada punto, junto con la contribución a ductos de extracción, fachadas y tomas exteriores \cite{greenheck_cue}. \\
-\hline
-Price SCD: cuatro por sala & El catálogo tabula NC~17 a $382\,\mathrm{cfm}$ y NC~21 a $436\,\mathrm{cfm}$ para la cara y el cuello adoptados; los puntos de diseño están entre $354$ y $414\,\mathrm{cfm}$ por difusor. & Potencia sonora por octava de cada difusor a su caudal y con caja/conexión real; suma de cuatro fuentes en el punto ocupado \cite{price_scd_catalogo}. \\
-\hline
-Price 80: dos retornos por sala y tomas de extracción & La tabla de retorno consultada indica NC menor de 15 para una rejilla de $610\times610\,\mathrm{mm}$ en el intervalo considerado. & Espectro de los retornos y de las tomas $405\times305\,\mathrm{mm}$ a sus caudales; efecto de compuertas y conexiones \cite{price_80_catalogo}. \\
-\hline
-\end{tabularx}
-\caption{Información acústica aplicable a los equipos elegidos y datos necesarios para comprobar el NC de los recintos.}
-\label{tab:acustica_equipos}
-\end{table}
-
-\subsection{Método de cálculo y medidas de control}
-
-Se evaluarán las bandas de octava de 63 a $4000\,\mathrm{Hz}$ en el punto ocupado de cada tipo de sala. Para cada banda $b$, la potencia sonora certificada de cada fuente se corrige por atenuación del conducto, accesorios, silenciador, terminal y efecto de sala. Las contribuciones que llegan al recinto se suman energéticamente:
-\begin{equation}
-L_{p,\Sigma,b}=10\log_{10}\!\left(\sum_j 10^{L_{p,j,b}/10}\right).
-\end{equation}
-El espectro combinado se compara con la curva NC; gobierna la banda que alcance la curva más alta \cite{ashrae_noise_control}. Se calcula por separado el camino de suministro, el de retorno, la extracción y la transmisión por cubierta o fachada desde la 30RB y los CUE. El NC unitario de Price SCD o Price 80 no se suma aritméticamente ni demuestra por sí solo el cumplimiento de la Tabla~\ref{tab:noise_criteria}.
-
-Como medidas de diseño se mantienen velocidades máximas de $4.0\,\mathrm{m/s}$ en conexiones finales y $7.5\,\mathrm{m/s}$ en troncales, transiciones suaves, compuertas de balance fuera de las caras terminales y retorno conducido. Las dos 39HQ y la 30RB se apoyarán sobre aisladores de vibración; los cuatro CUE tendrán base y unión al conducto que limiten transmisión estructural. Las penetraciones de cubierta se sellarán y los ventiladores quedarán separados de ventanas y tomas de aire. El presupuesto de $60\,\mathrm{Pa}$ por silenciador de cada UTA es una reserva de presión.
-
-La aceptación acústica exige verificar $NC\leq35$ en laboratorios y $NC\leq30$ en cómputo con todos los equipos del escenario de diseño en funcionamiento, y medir el resultado durante la puesta en marcha. Mientras no se disponga de los espectros y configuraciones definitivas de 39HQ, 30RB y CUE, el informe establece objetivos y procedimiento de selección.
+El diseño limita las conexiones finales a $4.0\,\mathrm{m/s}$ y los troncales a $7.5\,\mathrm{m/s}$. Se prevén aisladores de vibración para las UTAs y la enfriadora, bases para los extractores y una reserva de $60\,\mathrm{Pa}$ por silenciador de UTA. La comprobación de NC se efectuará con los espectros certificados de los equipos seleccionados, las pérdidas acústicas reales de cada camino y la medición en las salas durante la puesta en marcha \cite{ashrae_noise_control}.
 
 \section{Sistema de control de ventilación y aire acondicionado}
 \label{sec:control_hvac}
